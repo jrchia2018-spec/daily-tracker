@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T07:14:00+08:00",
+ "coverage": {
+  "from": "2026-11-28T07:00:00+08:00",
+  "to": "2026-11-29T07:00:00+08:00",
+  "label": "Saturday 28 November 2026, 0700 SGT → Sunday 29 November 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "CENTCOM SAYS IRAN HAS NO NAVY LEFT, AND TEHRAN SAYS MINES SET TWO TANKERS ALIGHT",
+   "breaking": true,
+   "summary": [
+    "US Central Command dismissed as \"another fabricated lie\" the Iranian navy's claim to have recaptured two tankers seized by the United States, said \"Iran no longer has a navy\", and denied that any ship is charged a transit toll. It put the blockade's total at six vessels disabled and 158 redirected since July, after Thursday's strike on the propulsion of the Palau-flagged M/V Pacific Archer. Rear Admiral Farhad Fattahi, operational deputy commander of Iran's navy, said the armed forces had plans to break the blockade and awaited only the order.",
+    "The IRGC navy said two oil tankers exploded and caught fire after striking mines, one off the Omani port of Khasab and one in the strait's eastern reach; neither was named, no independent confirmation was offered, and CENTCOM has rejected earlier mine reports as false. Accounts on Saturday put about 300 ships waiting at either end. Front-month Brent settled Friday at US$95.44, down 1.2 per cent on the day but up about 3 per cent on the week, its first weekly gain of November; WTI settled at US$83.08. OPEC+ meets Sunday, with three people telling Reuters it has agreed in principle to leave first-quarter 2027 targets unchanged."
+   ],
+   "geopolitical": "Washington has stopped arguing about the blockade and begun describing it as settled fact. Tehran answers with a recapture its adversary calls invented and an operation it says needs only an order, so the two now contest not terms but whether events happened at all.",
+   "socioeconomic": "An unclaimed mine hazard does what a blockade cannot: it prices the whole corridor rather than the act of defying one navy, because no underwriter can route around a danger nobody admits laying."
+  },
+  {
+   "headline": "NETANYAHU OFFERS TO GO SECOND, PUTTING HIS OWN PREMIERSHIP ON THE TABLE",
+   "breaking": true,
+   "summary": [
+    "Benjamin Netanyahu said on Saturday he would relinquish the premiership for the first half of a rotation with Gadi Eisenkot, in a proposed unity government between Likud and Eisenkot's Yashar party. He said he should lead, but that \"given the magnitude of the existential threat and the possibility that a government could be formed that isn't able to deal with this danger\", his \"responsibility as a leader\" required him to \"put everything aside\". It abandons the argument he pressed until Saturday, that the largest party should govern: Likud took 27 seats to Yashar's 21 at the inconclusive 27 October election.",
+    "Eisenkot, asked by President Herzog to form a government, signed coalition agreements this week with one left-wing and one right-wing partner that bring him close to a majority; a Yashar spokesperson did not respond to a request for comment. Israeli reports said Naftali Bennett had pressed Netanyahu to make the offer by Sunday or B'Yachad would drop unity and sign with Yashar; that Eisenkot is sceptical and intends to swear in a government next week; and that Avigdor Lieberman reads it as a device to force another election. Yair Lapid called it a \"transparent con\"."
+   ],
+   "geopolitical": "Israel's longest-serving leader has conceded the one thing he withheld through four weeks of coalition arithmetic — the chair itself — the clearest sign yet that the parties counting seats think Eisenkot can reach a majority without him. Whoever is sworn in inherits the chemical-weapons claims against Iran and the American aid memorandum due to lapse on 31 December.",
+   "socioeconomic": "A rotation signed under an ultimatum is the weakest form of Israeli government, and its first task is a budget for a war economy that has not had a stable one since the campaign began. Markets priced the deadlock as the risk; a dated handover turns that into a timetable."
+  },
+  {
+   "headline": "UKRAINE'S DEEP STRIKES REACH TWO MORE RUSSIAN ENERGY NODES AS MOSCOW CLAIMS A NEAR-RECORD NIGHT",
+   "breaking": true,
+   "summary": [
+    "At least nine civilians were reported killed across Ukraine on Saturday: seven died and seven were wounded at an enterprise in Nizhyn, Chernihiv region, where rescue work finished after Friday's attack, and a woman was killed with at least four wounded in Kyiv. Ukraine's air force said it stopped 141 of 162 incoming Russian drones; Russia's defence ministry said it downed 1,246 Ukrainian drones overnight, among the highest counts it has claimed in the war, without saying how many were launched. In occupied Zaporizhzhia, Russian-installed authorities said a Ukrainian drone hit a Vasylivka district hospital vehicle, killing a nurse and the driver.",
+    "Rostov governor Yury Slyusar said more than 50 drones were downed over the region, including over Novoshakhtinsk about 20km from the border, where Telegram channels claimed the refinery — a major supplier of petroleum products across southern Russia, already hit overnight into Wednesday — caught fire. Samara governor Vyacheslav Fedorishchev said an attack on \"industrial facilities\" was repelled, hours after claims that drones struck the junction of four pipelines at the Samara dispatch station on Transneft's network, said to be targeted for the second time this month. The New York Times reported the campaign to deprive Moscow of fuel, weapons and money is growing in scale and scope, and that Washington has criticised it."
+   ],
+   "geopolitical": "The one Ukrainian capability that imposes a cost inside Russia is the one Washington objects to while pressing Kyiv on territory, which tells Moscow that the pressure it feels most is also the pressure its counterpart may trade away.",
+   "socioeconomic": "Novoshakhtinsk and the Samara junction are refining and transport, not wellheads, so repeated hits surface as fuel shortages in southern Russia and in export volumes rather than in production — the slower route to Russian revenue, and the harder to repair under sanctions on refinery equipment."
+  },
+  {
+   "headline": "A US$6 BILLION INDIANA LENDER FAILS, THE COSTLIEST FOR THE DEPOSIT FUND SINCE 2023",
+   "breaking": false,
+   "summary": [
+    "The Office of the Comptroller of the Currency closed United Fidelity Bank of Evansville, Indiana on Friday, finding it in an unsafe or unsound condition, and appointed the FDIC receiver. First Citizens Bank & Trust agreed to assume substantially all deposits and assets, and the 22 branches across Indiana, Illinois, Florida, Colorado and the US Virgin Islands reopen as First Citizens. The bank held about US$5.9bn (S$7.6bn) of assets and US$5.4bn (S$6.9bn) of deposits as at 30 September. Certain brokered deposits were excluded from the transfer, with no count or reason given; depositors keep their money and their insurance coverage.",
+    "The FDIC put the cost to the Deposit Insurance Fund at US$1.83bn (S$2.3bn), more than the 2024 Republic First failure and, by recovery losses, the most expensive since First Republic in 2023, whose cost exceeded US$15.5bn. By assets it is the largest American bank failure since Republic First of Philadelphia in April 2024, and the seventh insured-bank failure of 2026 — the highest annual count since 2017."
+   ],
+   "geopolitical": "A supervisor that declared a US$6bn lender unsafe and sold it inside a day with every depositor whole is the part of the American system still working as designed, while its regulators are the subject of an open fight over who writes rules.",
+   "socioeconomic": "US$1.83bn of fund losses on a US$5.9bn balance sheet implies assets worth far less than their carrying value — the signature of a loan book marked at pre-rate-rise prices. Banks this size are where small businesses and commercial property borrow, and each absorption removes a local source of credit."
+  },
+  {
+   "headline": "TAIWAN'S RULING PARTY DOUBLES ITS LOCAL TALLY BUT LOSES TAIPEI TO THE KMT",
+   "breaking": false,
+   "summary": [
+    "In Saturday's elections for Taiwan's 22 city and county leaderships, early counts gave the Kuomintang 11, the ruling Democratic Progressive Party 10 and an independent one, against the KMT's 14 in 2022; the Central Election Commission has not certified the results and totals moved through the evening, some outlets reporting 10 apiece. The DPP flipped Taichung, KMT-held for eight years and the only one of the six special municipalities to change hands, and took Hsinchu County, Yilan, Changhua, Chiayi City and Yunlin, where the margin was 173 votes and the KMT candidate is seeking a recount. The KMT held Taipei, New Taipei and Taoyuan and flipped the offshore county of Penghu.",
+    "Taipei mayor Chiang Wan-an held the capital for a second term against the DPP's Puma Shen, a campaigner against Chinese influence operations whom Beijing has sanctioned; Shen telephoned to concede, as did the DPP's Su Chiao-hui in New Taipei. One analyst put the night at no worse than a slight setback for the KMT and called the DPP's advance narrow. The results are being read as an early marker for the 2028 presidential race."
+   ],
+   "geopolitical": "Beijing's least preferred outcome — a sanctioned critic of its influence operations running the capital — did not happen, and the KMT kept the three largest northern municipalities. The DPP still doubled its mayoralties and broke into central Taiwan, so 2028 is not settled.",
+   "socioeconomic": "Taichung and Hsinchu County hold much of the supply chain behind Taiwan's roughly US$134bn of two-way trade with Singapore, its largest trading partner, and mayors control the land, water and power permissions those plants need. Both changing party at once puts those decisions in new hands as export controls redraw where advanced chips may go."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "SINGAPORE WILL RUN 170 FAKE CHILD ACCOUNTS AT FIVE PLATFORMS TO TEST THEIR AGE GUESSES",
+   "breaking": false,
+   "summary": [
+    "Tender documents seen by The Straits Times show the Infocomm Media Development Authority recruiting mystery shoppers to assess how well Facebook, Instagram, TikTok, X and YouTube detect users who lie about their age. The tender, published on 17 November and closing at 4pm on 7 December, requires at least 180 accounts — 170 for the study, 10 spare — in English or Singlish from a Singapore IP address, impersonating no real person or organisation, run over six weeks with the report due between January and March 2027. The 170 split four ways: 45 under-13s claiming to be 13 to 17 at sign-up, 45 under-13s claiming 18 or older, 45 teens aged 13 to 17 claiming to be adults, and 35 registering as teens then raising their age later.",
+    "Testers must propose what the accounts search for and how they drop age clues — PSLE revision tips, Children's Day photographs, being tagged by peers — then record whether the platform disables the account, demands verification, or restricts features such as direct messaging. IMDA said the aim is an independent assessment of the platforms' age-inference methods, which estimate age from behaviour, ahead of 2027 legislation enforcing their own minimum age of 13. In September the Ministry of Digital Development and Information said designated services must stop under-13s holding accounts, and that it is weighing limits for 13- to 17-year-olds on stranger messages, daily time and autoplay."
+   ],
+   "geopolitical": "Several jurisdictions legislated age limits and then found they could not tell whether platforms complied; Singapore is buying the evidence before writing the duty. Published results would be a measurement other regulators can copy and platforms will find harder to dispute than self-reported compliance.",
+   "socioeconomic": "Age inference reads a child's behaviour to guess their age, so a rule enforced this way makes the platforms' profiling of minors the instrument of protecting them. In separate tests IMDA analysts reported more than 800 items of harmful content across six platforms and TikTok acted on a quarter, down from 39 per cent."
+  },
+  {
+   "headline": "NUS WEAVES A STETHOSCOPE INTO CLOTHING, AND HEARS WHAT A SMARTWATCH CANNOT",
+   "breaking": false,
+   "summary": [
+    "National University of Singapore researchers have built FiWAS, an all-fibre wireless auscultation system that sews hair-thin sensor fibres into clothing to listen continuously to the heart and lungs. The contact microphone measures 0.15mm, about the width of a human hair, sensing vibrations through the skin while rejecting outside noise, and feeds a flexible \"fibre computer\" that digitises the signal and sends it to a phone over Bluetooth. A prototype runs about 40 hours on a coin-cell battery and survives washing-machine and dryer cycles. The findings were published in Nature Cardiovascular Research in October.",
+    "With the National Heart Centre Singapore it was tested on 10 patients hospitalised with heart failure, recording murmurs, the faint S3 gallop associated with the condition, lung crackles indicating fluid build-up, and one patient's episode of atrial fibrillation — an arrhythmia a routine electrocardiogram, recording for up to 30 seconds, can miss. At KK Women's and Children's Hospital it was built into infant onesies and bedding for 20 newborns, including babies born before 28 weeks, and caught one premature infant's heart rate slowing. Assistant Professor Tural Khudiyev, who led the work, said sound quality matches digital stethoscopes but movement still degrades it, and that larger trials and a spin-off company are planned."
+   ],
+   "geopolitical": "Consumer wearables measure pulse and rhythm; nobody has put auscultation — what a doctor actually does with a stethoscope — into a garment at this scale, and the capability now sits with a Singapore university and the hospitals that trialled it.",
+   "socioeconomic": "Derek Hausenloy of the National Heart Research Institute Singapore put the case plainly: \"by the time it's been detected and a patient's short of breath, that means they're nearly going to end up in hospital.\" Catching decompensation at home is the only intervention that reduces heart-failure readmissions rather than shifting them; in neonatal care it also removes adhesive pads from premature skin."
+  }
+ ],
+ "word": {
+  "word": "primus inter pares",
+  "pos": "noun phrase (Latin)",
+  "pronunciation": "PREE-mus IN-ter PAH-rayz",
+  "definition": "First among equals: one holding precedence within a body of nominally equal members by seniority, size or convention rather than by superior authority.",
+  "etymology": "Latin, from primus, first, inter, among, and pares, equals; used in English since the 19th century of a prime minister's standing in cabinet and of the Archbishop of Canterbury among Anglican primates.",
+  "example": "Netanyahu argued from 27 October that Likud's 27 seats made him primus inter pares among the parties bargaining over a government; on Saturday he offered to go second in a rotation with Eisenkot and set that claim aside."
+ }
+}
