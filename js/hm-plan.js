@@ -30,6 +30,10 @@
 // Saturday, then missed). It takes Tue 24 Nov's hard slot instead, replacing
 // the 3×1.6 km reps: same 8 km, same kind of session, so the planner slots
 // stay as they are and no migration is needed.
+// 30 Nov 2026: not run on 24 Nov either (own interval sessions instead, "just
+// mixing it up"), and no long run since 14 Nov. The trial takes Tue 1 Dec's
+// slot in place of the 25 min tempo, whose pace is one the trial will reset
+// anyway; that Saturday's long run is 12 km, not 14. Text only, as before.
 //
 // The owner's, plus any friend who switches on a copy. A friend can instead
 // load a plan of their own from a file: that lives only on their phone (see
@@ -110,9 +114,10 @@ const HM_WEEKS = [
   { mon: '2026-11-09', phase: 'Comeback', note: 'Back from being sick: rest until Wednesday. Run only once you\'ve had a full day without symptoms (48 h after any fever). Everything this week is easy; the 5k trial moves to Tue 17 Nov.',
     sessions: [lower(2), thu('5 km easy — first run back, at a pace you could chat at'), S(4, 'night', 'push', 'Push — moved from Monday, keep it light'), sat('10 km easy')] },
   { mon: '2026-11-16', phase: 'Base', note: 'The 5k trial wasn\'t run this week: it moves to Tue 24 Nov.', sessions: [push(), tue(`5k TIME TRIAL (moved from 10 Nov): 2 km easy + 4 strides, then 5 km all-out at even pace (first km no faster than the rest), 1 km easy — 8 km. ${TT_NOTE}`), lower(3), thu('7 km easy + 6 strides (20 s relaxed-fast, 60–90 s walk)'), sat('12 km easy')] },
-  { mon: '2026-11-23', phase: 'Base', note: 'The 5k trial moved here from last week. Slept under ~5 h the night before? Swap it with this week\'s easy run.',
+  { mon: '2026-11-23', phase: 'Base', note: 'The 5k trial moved here from last week, and wasn\'t run this week either: it moves to Tue 1 Dec.',
     sessions: [push(), tue(`5k TIME TRIAL (moved from 17 Nov): 2 km easy + 4 strides, then 5 km all-out at even pace (first km no faster than the rest), 1 km easy — 8 km. ${TT_NOTE}`), lower(3), thu('7 km easy'), sat('13 km easy')] },
-  { mon: '2026-11-30', phase: 'Build', sessions: [push(), tue('25 min tempo @ 4:50 — 8 km'), lower(3), thu('7 km easy + 6 strides (20 s relaxed-fast, 60–90 s walk)'), sat('14 km easy')] },
+  { mon: '2026-11-30', phase: 'Build', note: 'Mix up the other hard days as you like, but the trial and the Saturday long run can\'t be swapped: the paces come from one, and the race is built on the other. Long run 12 km, not 14: it\'s three weeks since the last one. Slept under ~5 h the night before the trial? Swap it with this week\'s easy run.',
+    sessions: [push(), tue(`5k TIME TRIAL (moved from 24 Nov): 2 km easy + 4 strides, then 5 km all-out at even pace (first km no faster than the rest), 1 km easy — 8 km. ${TT_NOTE}`), lower(3), thu('7 km easy + 6 strides (20 s relaxed-fast, 60–90 s walk)'), sat('12 km easy')] },
   { mon: '2026-12-07', phase: 'Lighter week', note: 'Lighter on purpose: with no off weeks before January, this is the breather. Don\'t add to it.',
     sessions: [push(), tue('6×400m @ 4:25, 90 s rest — 6 km'), lower(2), thu('6 km easy'), sat('11 km easy')] },
   { mon: '2026-12-14', phase: 'Build', sessions: [push(), tue('3×10 min @ 4:50, 2 min jog — 9 km'), lower(3), thu('7 km easy'), sat('16 km easy — practise a gel')] },
