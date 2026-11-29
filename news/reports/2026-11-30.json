@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T07:12:00+08:00",
+ "coverage": {
+  "from": "2026-11-29T07:00:00+08:00",
+  "to": "2026-11-30T07:00:00+08:00",
+  "label": "Sunday 29 November 2026, 0700 SGT → Monday 30 November 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "SPAIN'S RIGHT WINS ON RECORD TURNOUT AND VOX BECOMES THE KINGMAKER",
+   "breaking": true,
+   "summary": [
+    "The Popular Party won Sunday's Spanish general election but fell short of a majority, leaving the far-right Vox holding the balance in the 350-seat Congress. Provisional tallies differ: at 93.96 per cent counted, PP 133 and Vox 52; at 96.76 per cent, PP 134, the Socialists 115 and Vox 51. Either way the two clear the 176-seat threshold. Vox took about 16 per cent of the vote, at or above its best previous general-election result; both big parties lost votes and seats. The formal count begins 4 December and parliament votes on a government next month.",
+    "Pedro Sanchez conceded, telephoned Alberto Nunez Feijoo to congratulate him and called it \"a sad day for our country\", ending eight years in power. Turnout passed 79 per cent of more than 38 million eligible voters, the highest since Spain's return to democracy and nearly 13 points above 2023. Sanchez had called the early election after parliament rejected his housing decrees, amid protests over the eviction of an 87-year-old woman in Madrid; two rail disasters this year and corruption cases around his associates also told against him. Trump called the result \"great news\"."
+   ],
+   "geopolitical": "Spain was the last large European government led by the centre-left and the loudest EU critic of Washington's Middle East policy and of US platform power; a PP government dependent on a party campaigning against an \"Islamist invasion\" removes that voice from the European Council as the bloc tries to agree its 2028-2034 budget and the EUR45bn Ukraine loan by year-end.",
+   "socioeconomic": "Vox's price is deep spending cuts and the deportation of foreign convicts, which collides with the regularisation of migrant workers that underwrote Spain's growth and minimum-wage rises; Feijoo ran on cutting taxes and fixing housing, the one problem neither position solves."
+  },
+  {
+   "headline": "SPACEX CALLS A STARLINK-IRAN REPORT FALSE AS OPEC+ FREEZES QUOTAS AND HORMUZ STAYS SHUT",
+   "breaking": true,
+   "summary": [
+    "SpaceX called \"patently false\" on Sunday a Washington Post report that Iran used Starlink in attacks on US forces, posting that \"we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces. Because it never happened\", and saying the paper had been told weeks ago the story was wrong. The Post reported on Saturday, citing two people familiar with internal discussions, that Musk was enraged on learning of two unauthorised Starlink uses his team tied to Iran's efforts against US forces, that the US military had flown one-way drones on the militarised Starshield service on a cheaper ground-operations plan, and that a classified report describing Iranian military use went to Defence Secretary Pete Hegseth. The Defence Department said it \"is not aware of the report\". Starlink is unlicensed in Iran but Musk has said it is active there, and thousands of terminals were smuggled in after January's protests.",
+    "Iran's army chief Amir Hatami said Hormuz stays closed until Washington accepts Tehran's terms, per Tasnim, hardening Saturday's line from navy deputy commander Farhad Fattahi. CENTCOM's total stands at six vessels disabled and 158 redirected since July's reimposition of the blockade, and one monitor put daily deadweight tonnage through the strait near half of normal. OPEC+ met online on Sunday and, delegates said, agreed in principle to hold first-quarter 2027 quotas flat; the published statement named no quotas at all, a break with practice, after Iraq rejected the consultants' assessment of its capacity. Baselines for 2027 were deferred to 6 June, the consultant reviews to end-March. Alexander Novak called the market unstable, citing Hormuz flows that have not normalised."
+   ],
+   "geopolitical": "A satellite operator publicly contradicting a classified-report account, with the Pentagon saying only that it is unaware of the document, leaves unresolved who may use the orbital network this war runs on.",
+   "socioeconomic": "A statement with no quotas in it signals that OPEC+ cannot price a market whose supply route is set by CENTCOM and the IRGC rather than by production decisions, pushing adjustment onto freight and insurance."
+  },
+  {
+   "headline": "PAKISTAN SENDS TROOPS TO DEFEND SAUDI ARABIA AS THE HOUTHIS AIM AT JEDDAH",
+   "breaking": true,
+   "summary": [
+    "Pakistan's military said on Sunday it will deploy troops to strengthen Saudi Arabia's defences against Houthi strikes, operating inside Saudi territory under existing defence-cooperation arrangements, and reaffirmed its commitment to protecting the two holy mosques at Mecca and Medina. It is the first known deployment under the trilateral pact Saudi Arabia signed with Islamabad and Ankara in August, under which an attack on one member is treated as an attack on all three. The statement gave no troop numbers, duties, arrival date or duration, and Riyadh did not immediately comment. A senior Houthi official criticised both Pakistan and Turkey over the alliance.",
+    "The Saudi-led coalition told civilians to leave the Ras Isa oil port in Hodeidah province, the main fuel-import point for Houthi-held areas, then struck it; spokesman Turki al-Malki was reported as saying 19 Houthi missile and drone launch targets and five points at the port were hit. The Houthis answered by threatening Jeddah and every Saudi Red Sea port, telling shipping companies to withdraw vessels and nearby workers and civilians to leave, and claimed attacks on Jeddah port, a gas processing plant in Al-Ahsa, the Shedgum gas plant in the Eastern Province, a National Guard unit in Riyadh and a radar station at Khamis Mushait. Riyadh confirmed none of those claims and said its air defences downed missiles on Saturday and Sunday."
+   ],
+   "geopolitical": "A nuclear-armed state putting soldiers on Saudi soil turns the August pact from paper into a tripwire and makes Pakistan a party to the Iran war's Yemeni front — the escalation the Houthis invited by naming Jeddah, in a conflict Islamabad has spent a decade avoiding.",
+   "socioeconomic": "Threatening every Saudi Red Sea port while Hormuz runs near half capacity attacks the kingdom's only export corridor that does not pass Iran, and the warning to shipping does the damage whether or not a missile lands."
+  },
+  {
+   "headline": "EISENKOT REBUFFS NETANYAHU'S ROTATION OFFER AFTER TWO HOURS IN TEL AVIV",
+   "breaking": true,
+   "summary": [
+    "Gadi Eisenkot played down a unity government with Benjamin Netanyahu after the two met for two hours in Tel Aviv on Sunday, a day after Netanyahu offered to go second in a rotation. Their joint statement said the discussion \"was businesslike, with both sides seeking to bridge the substantial differences between them\". Channel 12 then reported that no further meetings are planned and quoted Eisenkot telling Netanyahu: \"I'm committed to my partners in the (opposition) bloc. You're welcome to join after the government is formed.\" His spokesperson confirmed that account. Eisenkot went on to meet Naftali Bennett of B'Yachad, whose teams are still negotiating without a signed agreement.",
+    "Mandated by President Herzog after the inconclusive 27 October election, Eisenkot has until 6 December to form a government, with a possible 14-day extension. He signed deals last week with the left-wing Democrats and the right-wing Yisrael Beiteinu, but his bloc including B'Yachad holds 48 of the Knesset's 120 seats against 53 for Likud and its far-right and ultra-Orthodox allies. The two Arab parties, representing Israel's 21 per cent Arab minority, took 19 seats, and Joint List leader Yousef Jabareen said on X he is ready to join an Eisenkot coalition and that there should be no unity talks with Netanyahu; some of Eisenkot's allies oppose governing with certain Arab lawmakers. The ultra-Orthodox route is blocked by conscription: his bloc backs drafting ultra-Orthodox men at 18, United Torah Judaism wants the exemption extended, and parliament last week defeated a UTJ bill to freeze arrests of draft dodgers, Netanyahu's side voting for it."
+   ],
+   "geopolitical": "Netanyahu's offer was the last route to a government excluding the Arab parties, so its rejection leaves the next administration resting either on Arab votes or on a conscription deal with the ultra-Orthodox — each constraining a war cabinet that must decide the chemical-weapons file and the Gaza ceasefire.",
+   "socioeconomic": "The draft question is a fiscal one: extending the exemption preserves a transfer-dependent cohort outside both the labour force and the army, and the bloc closest to power has made ending it a condition."
+  },
+  {
+   "headline": "SWISS VOTERS AGREE TO SELL WEAPONS TO COUNTRIES AT WAR",
+   "breaking": true,
+   "summary": [
+    "Switzerland voted on Sunday to loosen its arms-export rules, accepting an amendment to the War Materiel Act that allows exports to 36 named partner countries even when they are in an armed conflict, provided the materiel confers no military advantage. Direct deliveries to a country at war, Ukraine among them, remain prohibited. Counts reported during the evening differed: the Federal Statistical Office's provisional figure was about 54.3 per cent yes to 45.7 per cent no, which President Guy Parmelin cited, while an intermediate update on the official dashboard showed 55.3 to 55.5 per cent yes and UPI reported 52.3 per cent from the official tally. As an optional referendum on a federal law it needed only a popular majority, so cantonal majorities decided nothing.",
+    "The change answers years of complaint from European buyers that Swiss re-export conditions made Swiss components unusable, most visibly when Bern blocked onward transfer of Swiss-made ammunition and parts to Ukraine. Opponents argued it hollows out the neutrality underpinning Swiss foreign policy since 1815 by letting the country supply belligerents at one remove. It follows a December 2025 law that first created a named list of partner states, and is the first time Swiss voters have ruled directly on the question."
+   ],
+   "geopolitical": "A neutral state asking its electorate for permission to arm belligerents, and getting it by a few points, shows how far European rearmament reaches into constitutional self-definition, and removes the excuse NATO members used for designing Swiss content out of their supply chains.",
+   "socioeconomic": "Swiss manufacturers have lost orders to competitors able to guarantee delivery, and a list of 36 buyers restores access to Europe's fastest-growing procurement market; the narrow margin shows how thin the domestic licence is."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "A TAIWANESE BROADCASTER BUILT 186 FALSE VIDEOS ABOUT SINGAPORE AND ITS PRIME MINISTER",
+   "breaking": false,
+   "summary": [
+    "A CNA Verify investigation published on Monday found that half the CTi News output it examined carried untrue claims about Singapore: an AI-assisted analysis of 370 videos on five CTi YouTube channels between November 2025 and September 2026 found 186 — including repackaged and reposted items — with at least one false, misleading or unsubstantiated claim about Singapore, Prime Minister Lawrence Wong or both, drawing millions of views. At least 50 recycled claims already circulating on mainland Chinese social media and self-media sites, sometimes in near-identical wording. The lead example: the talk show \"Spicy Evening News\" told viewers on 28 December 2025 that Wong had told the Canadian Broadcasting Corporation on 21 December that China would not get \"a single extra chip\" from Singapore. The CBC confirmed no such interview took place, and the PMO website, which publishes all Wong's transcripts, lists none. The claim first appeared in an anonymous Weibo post on 24 December and on NetEase's Wangyihao the next day, illustrated with uncredited photographs from an unrelated November 2025 Singapore event.",
+    "The falsehoods sat in the \"visual surfaces\": titles, thumbnails, chyrons and studio bulletin boards, some on screen as long as five minutes. From 22 January CTi ran 11 videos presenting an Asia Times commentary, written in a personal capacity, as government policy: that Singapore could use its Project Starlight training programme in Taiwan as leverage against pro-independence rhetoric. Six appeared after MINDEF's 24 January clarification and none referenced it; one carried the caption \"Lawrence Wong decides to withdraw Project Starlight from Taiwan\" for three minutes. Four videos on Vivian Balakrishnan's May visit to Beijing carried a fabricated claim that Singapore had committed to cutting ties with Japan. CTi lost its Taiwanese broadcast licence six years ago but still airs here on the subscription channel CTi Asia, and had not replied after more than three weeks."
+   ],
+   "geopolitical": "A laundering route rather than a propaganda channel: NUS political scientist Chong Ja Ian said that by \"appearing like a separate, Taiwanese source\" CTi makes PRC narratives \"appear more credible\" than they are — and the files chosen, chip controls, Project Starlight and Japan, are those on which Singapore's neutrality costs most.",
+   "socioeconomic": "An outlet that lost its Taiwan licence still reaches Singapore homes by subscription channel and YouTube: POFMA directions address individual falsehoods, not a producer of hundreds of videos a day."
+  },
+  {
+   "headline": "ONE IN SIX TEENAGERS AT KKH'S EMERGENCY ROOM IS THERE BECAUSE OF STRESS",
+   "breaking": false,
+   "summary": [
+    "About 17 per cent of adolescents treated at KK Women's and Children's Hospital's Children's Emergency now present with psychosomatic symptoms — abdominal pain, headaches, chest pain tied to emotional distress — up from roughly 12 per cent in 2023, said senior emergency medicine consultant Angelina Ang, at a department seeing about 2,000 patients aged 10 to 18 a month. Clinicians link them to academic pressure, family conflict, bullying, body-image concerns and identity issues. The department now runs an average of 118 youth well-being assessments a month, rising to 190 during major examinations or the move from primary to secondary school; they were introduced in 2021. Patients typically undergo blood tests, electrocardiograms and MRI scans to exclude anything life-threatening, which Ang said means unnecessary procedures, higher bills, side effects and lost school attendance and grades.",
+    "The cost of missing the signal is documented: in 2021 roughly 20 per cent of young people admitted to KKH for self-harm or a suicide attempt had sought treatment within SingHealth for medically unexplained symptoms in the preceding year, having reported stomachaches and headaches that were medicalised rather than read as distress. A 2024 survey of 601 Singaporean adolescents aged 12 to 19, published in the Annals of General Psychiatry in 2025, found 32.3 per cent with clinically significant somatic symptoms, said Vicknesan Marimuttu, head of KKH's Department of Psychological Medicine. KKH's Recap programme, piloted in late 2020 and launched in 2021, took 1,750 referrals from the Children's Emergency between July 2021 and June 2026, of whom 420 were offered outpatient intervention; NHG Polyclinics has worked on detection with the hospital since early 2025. Vicknesan said adult patients' onset is usually at 15 or younger and the average duration 18 years."
+   ],
+   "geopolitical": "Little direct bearing abroad, though few advanced-economy public systems publish such a share at all, which makes Singapore's figures the regional reference set.",
+   "socioeconomic": "A 10-to-18 cohort arriving repeatedly for pain with no physical cause is buying scans instead of counselling, and an average 18-year duration from onset at 15 prices the alternative: screening costs a questionnaire, the status quo buys MRIs."
+  }
+ ],
+ "word": {
+  "word": "investiture",
+  "pos": "noun",
+  "pronunciation": "in-VES-ti-cher",
+  "definition": "The formal act of installing someone in office or conferring a rank; in Spanish parliamentary practice, the confirmation vote by which the Congress of Deputies makes a candidate prime minister.",
+  "etymology": "From medieval Latin investitura, from Latin investire, to clothe, from in-, into, and vestire, to clothe — the office conceived as a garment put on its holder; the 11th-century Investiture Controversy fixed the word in European political vocabulary.",
+  "example": "Winning the most seats on Sunday did not make Alberto Nunez Feijoo prime minister: with the PP short of 176, his investiture next month depends on the price Vox sets for its 51 or 52 votes."
+ }
+}
