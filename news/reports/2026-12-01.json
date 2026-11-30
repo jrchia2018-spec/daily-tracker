@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T07:20:00+08:00",
+ "coverage": {
+  "from": "2026-11-30T07:00:00+08:00",
+  "to": "2026-12-01T07:00:00+08:00",
+  "label": "Monday 30 November 2026, 0700 SGT → Tuesday 1 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "TEHRAN NAMES AMERICA'S AI DATA CENTRES AS TARGETS; US SINKS A MINE-LAYING DRONE",
+   "breaking": true,
+   "summary": [
+    "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, told CNN that if Trump restarts the war Tehran will strike the data centres American companies are building across the region to power artificial intelligence. \"The heart of the US economy is now right under our feet,\" he said, promising \"the greatest economic crisis of the century ... one even worse than the 1929 crisis\" and a \"massive collapse\" of the US capital market. In his first interview with an international outlet since his August appointment, he said Iran has prepared to break the blockade reimposed four months ago, working both to neutralise it and to pass through it. He never answered JD Vance's letter: Trump \"disregarded his signature, tearing it up\" after Islamabad, then sidelined him. Iran's seven conditions for reopening Hormuz still stand, and he conceded the currency crisis and record inflation.",
+    "US Central Command said a military aircraft destroyed an IRGC unmanned surface vessel with a precision munition in the strait on Sunday, after watching it launch and before any mines entered the water; infrared footage followed on Monday. It is the second Iranian mine-laying asset struck since August, and CENTCOM maintains the primary transit routes are mine-free, against the IRGC navy's claim that two tankers have struck mines."
+   ],
+   "geopolitical": "Naming civilian data centres moves the target set off warships and tankers and onto the infrastructure the Gulf states sell themselves as a safe home for, making their security an American corporate problem rather than a military one.",
+   "socioeconomic": "The threat is aimed at the one asset class already repriced this quarter: a strike on regional compute would hit the AI capital spending that has carried the market, while Iran's answer to the blockade remains a promise rather than a sailing."
+  },
+  {
+   "headline": "NETANYAHU ASKED HIS RIVAL TO BACK AN IRAN STRIKE THIS WEEK, AND UNITY TALKS COLLAPSED",
+   "breaking": true,
+   "summary": [
+    "Two sources told CNN that Iran dominated the first part of Sunday's two-hour meeting at the Kirya in Tel Aviv, called at Netanyahu's request: \"Netanyahu tried to convince Eisenkot to support an attack on Iran this week,\" one said; he offered to set up a joint call with Trump and asked for a few more months as prime minister so he could \"finish the job\". Eisenkot repeated that there is no urgent need to strike and opposed unilateral action without Washington. Netanyahu's office called the account \"completely false\".",
+    "On Monday Eisenkot refused Saturday's rotation offer as one \"that anyone who sees themselves as part of change cannot accept\": Netanyahu would not split from his far-right allies, wanted to finish the judicial overhaul and set no timelines or guarantees. \"That is not unity.\" Talks ended over \"significant gaps on substantive issues\", a source said, with Likud free to join later if it accepts the new government's basic principles, among them a state commission of inquiry into 7 October. Trump told Axios on Sunday evening that \"you have to find out who the government is before you go on a strike against Iran\", and said he had given no green light. Eisenkot's mandate expires on 6 December, with a possible 14-day extension."
+   ],
+   "geopolitical": "The decision to restart a war now runs through Israeli coalition arithmetic: by making a settled government the precondition, Trump has handed Eisenkot's 6 December deadline a veto over the strike Netanyahu wants.",
+   "socioeconomic": "A third election inside two years is back in view, and with it the premium that held Brent near US$96 last week: the war's cost now turns on who holds the chair in Jerusalem rather than on anything Tehran does."
+  },
+  {
+   "headline": "ISRAEL LETS A FOREIGN FORCE INTO GAZA, WITH ONE MISSION AND A BASE IN RAFAH",
+   "breaking": true,
+   "summary": [
+    "An Israeli security official and two others briefed on the matter told Reuters on Monday that peacekeepers backed by Trump's Board of Peace are expected to enter Gaza as soon as January, after Netanyahu and a group of ministers approved an \"initial pilot\" deployment of the International Stabilisation Force. A Board of Peace official said the first troops would secure designated locations and roads, prepare infrastructure for demilitarisation and work from a temporary base in Rafah, which the Israeli military controls; the force is expected to collect weapons from Hamas. Agreements are signed with Morocco, Kosovo and Albania; Kazakhstan, Uganda and Burundi are still in discussion.",
+    "Israel limited the mandate to \"one defined mission: disarming Hamas\" — narrower than the 2025 Security Council resolution, which also had the force securing borders, protecting aid and training a replacement Palestinian police. Hamas's Hazem Qassem reaffirmed commitment to the ceasefire and said the decision should not distract from Israel's other obligations. Three Palestinians were killed on Monday, including a three-year-old girl hit with a relative by tank fire in Khan Younis, and 15 were wounded by helicopter gunfire nearby. More than 1,700 Palestinians and five Israeli soldiers have died since the ceasefire began. The Board of Peace, which told the Security Council this month that both sides were failing their commitments, called the approval a turning point."
+   ],
+   "geopolitical": "Foreign troops in Gaza for the first time, but on Israel's terms: a disarmament-only mandate run from inside Israeli-held Rafah makes the force an instrument of one party's war aim rather than the neutral administration the resolution described.",
+   "socioeconomic": "Reconstruction money has been waiting on demilitarisation and this is the first mechanism for it — which also leaves the aid, policing and border work the resolution ordered with nobody assigned to do it."
+  },
+  {
+   "headline": "DUTERTE PLEADS NOT GUILTY AS THE FIRST ASIAN EX-PRESIDENT GOES ON TRIAL AT THE ICC",
+   "breaking": true,
+   "summary": [
+    "Rodrigo Duterte, 81, pleaded not guilty at the International Criminal Court on Monday to three counts of crimes against humanity covering at least 76 murders between 2013 and 2018, as mayor of Davao and then as president. Deputy prosecutor Nazhat Shameem Khan said the trial shows \"no one is above the law ... regardless of their position\" and that the evidence would show he did exactly what he had said he would. Prosecutors said he used police and paid killers, played a montage of his own speeches, and told the court he is charged over a fraction of his overall criminality. Rights groups put the drug war's dead as high as 30,000.",
+    "The defence, led by Peter Haynes, opens on Tuesday and will argue that the prosecution cherry-picked his rhetoric and that the killings do not meet the threshold for crimes against humanity. The Philippines left the Rome Statute in 2019 on Duterte's own instruction, but the court holds jurisdiction over offences committed there between 2011 and 2019; charges were confirmed on 23 April. He faces life imprisonment and remains popular at home."
+   ],
+   "geopolitical": "Withdrawal buys no immunity for what came before it — the point every government that has left the court or threatened to will read, and why the trial matters beyond its 76 counts.",
+   "socioeconomic": "Charging 76 deaths out of an estimated tens of thousands marks the practical ceiling of international criminal justice: the families of the rest have no forum, and the Philippine cases that would give them one were never brought."
+  },
+  {
+   "headline": "INDIA MOVES TO ADD 270 SEATS TO ITS PARLIAMENT AND RESERVE A THIRD FOR WOMEN",
+   "breaking": false,
+   "summary": [
+    "The Constitution (132nd Amendment) Bill was introduced in the Lok Sabha on Monday alongside the Delimitation (Second) Bill and a union territories bill. It lifts the lower house's ceiling from 550 seats to 850 and raises every state's and union territory's allotment by 50 per cent, taking the chamber from 543 to roughly 815; assemblies rise to 650. One third of seats would be reserved for women from the 2029 general election, with scheduled-caste and tribe seats also up by half and women from those groups inside the one third. A delimitation commission would redraw boundaries on 2011 census data.",
+    "The bill amends Article 81 to freeze each state's share of seats until the first census after 2051 — the concession that answers the southern states' objection that reapportionment on population would transfer power to the faster-growing north. The cabinet cleared it on 27 November. Its predecessor, the 131st Amendment, failed in April for want of a two-thirds majority; this time the DMK backs it, saying its demands are written into the revised bills, which splits the opposition INDIA bloc while Congress and Trinamool object on representation and federalism."
+   ],
+   "geopolitical": "A quarter-century freeze on inter-state shares is the price of southern consent, converting India's federal bargain from a demographic formula into a fixed settlement that outlasts five parliaments.",
+   "socioeconomic": "A third of 815 seats is about 270 for women against roughly 75 now, and the expansion multiplies constituency offices, staff and assembly seats — a permanent rise in the cost and reach of elected government."
+  },
+  {
+   "headline": "AN ANTIBODY BEATS KEYTRUDA HEAD TO HEAD IN UNTREATED LUNG CANCER",
+   "breaking": false,
+   "summary": [
+    "Summit Therapeutics said on Monday that the squamous cohort of its global phase 3 HARMONi-3 trial met its primary endpoint: ivonescimab with chemotherapy cut the risk of disease progression or death by 30 per cent against pembrolizumab, sold as Keytruda, with chemotherapy in previously untreated metastatic squamous non-small-cell lung cancer. The hazard ratio was 0.70 and median progression-free survival improved by 4.0 months across 603 patients, consistently across predefined subgroups. Ivonescimab is a PD-1/VEGF bispecific from China's Akeso, licensed to Summit.",
+    "Overall survival is not yet statistically significant, showing only a favourable trend at the prespecified interim analysis, and serious treatment-related adverse events were more common on ivonescimab, 30.6 per cent against 23.1. The separately powered non-squamous cohort of about 1,000 patients has not reported. Summit will discuss a marketing application with regulators including the US Food and Drug Administration, which two weeks ago refused the drug in previously treated EGFR-mutated disease precisely for want of a survival benefit."
+   ],
+   "geopolitical": "The first global phase 3 to beat the world's best-selling cancer medicine rests on a molecule discovered in China and run by an American company — the clearest sign yet that originating oncology drugs is no longer a Western monopoly.",
+   "socioeconomic": "Lung cancer kills more people than any other, and four months in first-line treatment is the kind of gain that resets a standard of care; but without the survival benefit the regulator has already once called decisive, approval is not assured."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "WONG CALLS THE PROPOSED 20 PER CENT AMERICAN TARIFF UNJUSTIFIED AND WILL CONTEST IT",
+   "breaking": true,
+   "summary": [
+    "Prime Minister Lawrence Wong said on Monday that Singapore will vigorously contest the US Trade Representative's proposed duty of up to 20 per cent through the formal process, while exploring an Agreement on Reciprocal Trade — but only on terms that serve Singapore's interests, and not by trading away its economic autonomy. He called the proposal disappointing and unjustified, and said the finding that Singapore contributes to structural excess manufacturing capacity reflects a superficial understanding of how the economy works.",
+    "Wong set out the sequence: a 10 per cent baseline, then a 12.5 per cent forced-labour duty after the Supreme Court ruling, now up to 20 per cent on excess-capacity grounds. \"The reasons keep changing but the tariffs keep going up.\" Under the two-decade-old bilateral free-trade agreement the rate should be zero. Comments on the Section 301 determination close on 5 January and hearings sit on 25 January, with the rate falling to 10 per cent under a reciprocal-trade agreement. Gan Kim Yong put the exposure last week at about a third of direct exports to the United States, some S$9.4bn (US$7.2bn)."
+   ],
+   "geopolitical": "The first head-of-government rejection of the American case, aimed at the premise rather than the rate: if a free-trade partner's industrial policy and pension system can be causes of excess capacity, no agreement caps a tariff.",
+   "socioeconomic": "Contesting and negotiating at once is the only move open to an economy this size, and Wong named the cost of the second route: what Washington asks of domestic policy in exchange for ten points of duty."
+  },
+  {
+   "headline": "SINGAPORE LAUNCHES ITS FIRST ISLAMIC COLLEGE, WITH ACADEMIC AUTONOMY AND A STATE FRAME",
+   "breaking": false,
+   "summary": [
+    "PM Wong launched the Singapore College of Islamic Studies at the National Gallery on Monday with Mufti Nazirudin Mohd Nasir and Zaqy Mohamad, acting minister-in-charge of Muslim affairs. Its first cohort, drawn from graduates of local full-time madrasahs, enters in 2028 at an interim Bencoolen Street campus; the permanent campus, on the former Rochor Centre site beside the Singapore University of Social Sciences, is expected in the mid-2030s. Monday's first prospectus sets out a four-year BA (Honours) in Islamic Studies, with counselling, psychology and social work coming through the SUSS partnership.",
+    "The college holds autonomy over academic policy and curriculum under its board of governors, guided by the Mufti and MUIS. Wong said religious leaders must distinguish fundamental practice from what can change with circumstance, citing the community's inclusion under the Human Organ Transplant Act after a 2007 fatwa, and called the balance Singapore has reached \"precious, but it is also fragile\". Nazirudin said the college exists to \"advance something new and fresh\" rather than reproduce other Islamic universities. It was mooted in 2016 and announced at the 2024 National Day Rally."
+   ],
+   "geopolitical": "Training asatizah at home rather than abroad is religious-security policy by another name: a domestic institution substituted for foreign seminaries whose curricula the state cannot see, a question several neighbours also face.",
+   "socioeconomic": "Pairing theology with counselling and social work gives graduates careers outside the mosque and fills a gap the social service sector has named: officers trained in both."
+  }
+ ],
+ "word": {
+  "word": "malapportionment",
+  "pos": "noun",
+  "pronunciation": "mal-uh-POR-shun-muhnt",
+  "definition": "A distribution of legislative seats that leaves voters unequally represented, because districts or states hold populations of very different size for the same number of seats.",
+  "etymology": "From Latin malus, bad, prefixed to apportionment, from Old French aportioner, to divide into shares, ultimately from Latin portio, a share — the word entered political science in the mid-20th century as courts began measuring representation arithmetically.",
+  "example": "India's new amendment would add 270 seats yet freeze each state's share until after the 2051 census, preserving the malapportionment that favours the south rather than letting population alone redraw the balance."
+ }
+}
