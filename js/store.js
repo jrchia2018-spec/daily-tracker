@@ -11,7 +11,7 @@ function defaults() {
     targets: null,        // {calories, protein, carbs, fat, mode: 'auto'|'manual', updatedAt}
     targetHistory: [],    // [ {from: 'YYYY-MM-DD', targets: {...}} ] — superseded target sets, oldest first
     meals: {},            // { 'YYYY-MM-DD': [ {id, name, brand, grams, per100, kcal, protein, carbs, fat, fibre, sodium} ] }
-    runs: [],             // [ {id, date, km, min, notes, where?, kcal?, hr?, splits?: [{reps, km, pace: s/km|null, hr?}], icu?} ]
+    runs: [],             // [ {id, date, km, min, notes, where?, kcal?, hr?, splits?, icu?} ] — splits: sets {km?, pace?: s/km, secs?: the watch's lap time, hr?} and rests {rest: true, secs, km?, hr?}; rows before 30 Nov 2026 may carry reps > 1
     icuSeen: [],          // intervals.icu activity ids already reviewed (taken or skipped), newest 300. See garmin.js.
     activities: [],       // [ {id, date, name, kcal, steps?} ] — anything logged by active calories alone (a hike, a swim). See activitiesOn().
     gym: [],              // [ {id, date, minutes, type: 'push'|'pull'|'legs'|'upper'} ] (pre-PPL entries have exercises: [{name, sets: [{w, r}]}] instead)
@@ -39,6 +39,13 @@ function defaults() {
     migrations: {},       // { name: true } — one-time data corrections already applied. See migrate().
   };
 }
+
+// A stretch of a run slower than 12:00/km is a rest — standing, walking or a
+// shuffle between reps — not running (30 Nov 2026). Rests are kept as time,
+// because a pace for standing still means nothing: 70 m in 3 minutes read as
+// 42:52/km, and the run form couldn't save it. Up here because migrate() runs
+// at load, before anything declared further down exists.
+export const REST_PACE = 720;
 
 export const state = load();
 if (migrate(state)) { try { save(); } catch { /* storage blocked — re-migrates next load */ } }
@@ -211,6 +218,24 @@ function migrate(s) {
       }
     }
     s.migrations.noOffWeeks2026 = true;
+    changed = true;
+  }
+
+  // Sets and rests (30 Nov 2026, the owner's request). Splits imported from
+  // Garmin before this held the rests between reps as very slow "splits"
+  // (42:52/km), which the run form refused, so the run couldn't be edited.
+  // Each such row becomes a rest of the same length. Its distance is kept, so
+  // the old pace can still be worked out.
+  if (!s.migrations.splitRests) {
+    for (const r of s.runs || []) {
+      for (const [i, x] of (r.splits || []).entries()) {
+        if (x.rest || (x.reps || 1) !== 1 || !(x.km > 0) || !(x.pace > REST_PACE)) continue;
+        const rest = { rest: true, secs: Math.round(x.km * x.pace), km: x.km };
+        if (x.hr) rest.hr = x.hr;
+        r.splits[i] = rest;
+      }
+    }
+    s.migrations.splitRests = true;
     changed = true;
   }
   return changed;

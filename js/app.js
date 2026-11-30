@@ -2075,11 +2075,26 @@ function impossiblePace(min, km) {
 
 // A pace typed the way the owner writes them in notes: "4:59", "4.59" (two
 // digits after the dot are seconds), or "4'59". Seconds per km, or null.
-function parsePace(str) {
+// A whole run slower than 15:00/km is a typo; a set (max) can be slower.
+function parsePace(str, max = 900) {
   const x = /^(\d{1,2})[:.'](\d{2})$/.exec(String(str).trim());
   if (!x || Number(x[2]) >= 60) return null;
   const secs = Number(x[1]) * 60 + Number(x[2]);
-  return secs >= 150 && secs <= 900 ? secs : null;
+  return secs >= 150 && secs <= max ? secs : null;
+}
+
+// A rest's length as typed: "1:30", "1.30", "90s", "2m", "2m30", or a bare
+// number — under 10 is minutes ("2", "1.5"), 10 and over is seconds ("90").
+// Seconds, or null. The box shows how it was read once you leave it.
+function parseRestTime(str) {
+  const s = String(str).trim().toLowerCase().replace(/\s+/g, '');
+  if (!s) return null;
+  let x, secs = null;
+  if ((x = /^(\d{1,2})[:.'](\d{2})$/.exec(s))) secs = Number(x[2]) < 60 ? Number(x[1]) * 60 + Number(x[2]) : null;
+  else if ((x = /^(\d{1,2})m(?:(\d{1,2})s?)?$/.exec(s))) secs = Number(x[1]) * 60 + Number(x[2] || 0);
+  else if ((x = /^(\d{1,4})s$/.exec(s))) secs = Number(x[1]);
+  else if (/^\d+(\.\d)?$/.test(s)) { const n = Number(s); secs = Math.round(n < 10 ? n * 60 : n); }
+  return secs > 0 && secs <= 3600 ? secs : null;
 }
 
 // A split's distance: "800m" or "800" (no run has an 800 km split) is metres,
@@ -2100,10 +2115,12 @@ function parseHr(str) {
   return String(str).trim() && n >= 30 && n <= 230 ? n : null;
 }
 
-// "1 km @ 7:00 · 3 km @ 4:59 ♥168 · 2×400 m @ 3:55" — how a run's splits read in history.
-function splitsText(splits, max = 6) {
-  const parts = (splits || []).map(s =>
-    `${s.reps > 1 ? `${s.reps}×` : ''}${fmtSplitKm(s.km)}${s.pace ? ` @ ${secsPace(s.pace)}` : ''}${s.hr ? ` ♥${s.hr}` : ''}`);
+// "2 km @ 7:00 · 400 m @ 4:25 ♥176 · rest 1:30 ♥150" — how a run's sets and
+// rests read in history. A treadmill set nobody typed a pace for shows its time.
+function splitsText(splits, max = 8) {
+  const parts = (splits || []).map(s => (s.rest
+    ? `rest ${secsPace(s.secs)}${s.hr ? ` ♥${s.hr}` : ''}`
+    : `${s.reps > 1 ? `${s.reps}×` : ''}${s.km ? fmtSplitKm(s.km) : secsPace(s.secs || 0)}${s.km && s.pace ? ` @ ${secsPace(s.pace)}` : ''}${s.hr ? ` ♥${s.hr}` : ''}`));
   return parts.length > max ? `${parts.slice(0, max).join(' · ')} · +${parts.length - max} more` : parts.join(' · ');
 }
 
@@ -2111,15 +2128,16 @@ function splitsText(splits, max = 6) {
 // so a typo meant delete and re-log). Where it was run is recorded too: a
 // treadmill and the Singapore heat give very different paces for the same
 // effort, and a bare pace can't tell them apart.
-// draft = a Garmin treadmill run: its time and calories come in, and the
-// belt's pace and the heart rate are typed (7 Nov 2026, owner's rule).
+// draft = a Garmin treadmill run: its time, calories and heart rate come in
+// (heart rate since 30 Nov 2026), and the belt's pace is typed (7 Nov 2026,
+// owner's rule).
 function openRunModal(existing = null, draft = null) {
   const ex = existing;
   const src = ex || draft || {};
   let where = ex ? (ex.where || '') : draft ? 'treadmill' : (state.lastRunWhere || 'outdoor');
   const m = openModal(`
     <h2>${ex ? 'Edit run' : draft ? '⌚ Treadmill run from Garmin' : 'Log a run'}</h2>
-    ${draft ? '<p class="small muted" style="margin:0 0 10px">Garmin brought the time and calories. Add the belt\'s pace (or distance) and your heart rate — on a treadmill the watch only guesses the distance.</p>' : ''}
+    ${draft ? `<p class="small muted" style="margin:0 0 10px">Garmin brought the time, calories and heart rate. Add the belt's pace (or distance)${draft.splits ? ', for the run and for each set below: a set\'s distance works itself out from its lap time' : ''}. On a treadmill the watch only guesses the distance.</p>` : ''}
     <label class="field"><span>Date</span><input id="r-date" type="date" value="${src.date || dateKey()}"></label>
     <div class="row" style="gap:6px;margin:0 0 10px">
       <button type="button" class="btn small" data-where="outdoor">☀️ Outdoor</button>
@@ -2133,8 +2151,12 @@ function openRunModal(existing = null, draft = null) {
     <p class="small muted" style="margin:-6px 0 4px">Fill in time <b>or</b> pace: the other works itself out.</p>
     <p class="small" id="r-echo" style="margin:0 0 8px;min-height:16px"></p>
     <div id="r-splits"></div>
-    <button type="button" class="btn small" id="r-split-add" style="margin:0 0 4px">+ Add a split</button>
-    <p class="small muted" id="r-split-hint" style="margin:0 0 10px">Pace changed a lot? Add each part, e.g. <b>1</b> km @ <b>7:00</b>, then <b>3</b> km @ <b>4:59</b>. Reps go in the first box: <b>4</b> × <b>400</b> @ <b>3:55</b>. Heart rate per split is optional.</p>
+    <div class="row" style="gap:6px;flex-wrap:wrap;margin:0 0 4px">
+      <button type="button" class="btn small" id="r-add-set">+ Set</button>
+      <button type="button" class="btn small" id="r-add-rest">+ Rest</button>
+      <button type="button" class="btn small" id="r-repeat">⧉ Repeat last</button>
+    </div>
+    <p class="small muted" id="r-split-hint" style="margin:0 0 10px">Intervals? Add each <b>set</b> (distance and pace) and each <b>rest</b> (time, like 1:30). <b>Repeat last</b> copies the last set and the rest after it. From Garmin the heart rates fill themselves; tap <b>Set</b> or <b>Rest</b> to switch a row.</p>
     <div class="grid2">
       <label class="field"><span>Active calories</span>
         <input id="r-kcal" type="number" inputmode="numeric" placeholder="optional" value="${src.kcal ?? ''}"></label>
@@ -2222,64 +2244,160 @@ function openRunModal(existing = null, draft = null) {
   kmIn.addEventListener('input', () => { if (timeFixed) lead = 'km'; sync(); paintEcho(); paintSplits(); });
   paintEcho();
 
-  // Splits, for a run whose pace changed a lot. Each row: reps (blank = 1),
-  // distance, pace. If the distance or time box is empty, the splits fill
-  // it; if both are filled (off the watch), the splits are kept as the
-  // detail and can cover less than the whole run — recoveries, say.
+  // Sets and rests (30 Nov 2026, the owner's design; replaced 7 Nov's
+  // "reps × distance @ pace" splits). A set has a distance, a pace and a
+  // heart rate; a rest has a time and a heart rate. From Garmin each watch lap
+  // arrives as one or the other with its heart rate, and tapping the chip
+  // switches a row. A set carrying a lap time (secs) holds that time fixed:
+  // typing its pace works out its distance and the other way round, which is
+  // how a treadmill set gets its distance from the belt's pace. If the run's
+  // distance or time box is empty, the rows fill it on save; if both are
+  // filled (off the watch), the rows are the detail.
+  // Each row keeps what was typed (…T) beside what it was read as, so a
+  // half-typed value survives the rows being redrawn.
   const splitsBox = m.querySelector('#r-splits');
-  const splitRow = (s = {}) => `
-    <div class="split-row" style="display:grid;grid-template-columns:44px 1fr 1fr 56px 34px;gap:5px;margin-bottom:6px;align-items:center">
-      <input data-s="reps" type="number" inputmode="numeric" min="1" placeholder="1×" value="${s.reps > 1 ? s.reps : ''}">
-      <input data-s="km" type="text" inputmode="decimal" placeholder="km / 400m" value="${s.km ? (s.km < 1 ? Math.round(s.km * 1000) : s.km) : ''}">
-      <input data-s="pace" type="text" inputmode="decimal" placeholder="pace 4:59" value="${s.pace ? secsPace(s.pace) : ''}">
-      <input data-s="hr" type="number" inputmode="numeric" placeholder="♥" value="${s.hr ?? ''}" aria-label="Heart rate">
-      <button type="button" class="btn small" data-s-del aria-label="Remove split">✕</button>
-    </div>`;
-  const readSplits = () => [...splitsBox.querySelectorAll('.split-row')].map(r => ({
-    reps: Math.max(1, Math.round(Number(r.querySelector('[data-s="reps"]').value) || 1)),
-    km: parseSplitKm(r.querySelector('[data-s="km"]').value),
-    pace: parsePace(r.querySelector('[data-s="pace"]').value),
-    hr: parseHr(r.querySelector('[data-s="hr"]').value),
-    blankPace: !r.querySelector('[data-s="pace"]').value.trim(),
-  })).filter(s => s.km != null);
+  const r2 = x => Math.round(x * 100) / 100;
+  const kmText = km => (km == null ? '' : km < 1 ? String(Math.round(km * 1000)) : String(km));
+  const rows = [];
+  for (const s of (ex || draft)?.splits || []) {
+    for (let n = 0; n < Math.max(1, s.reps || 1); n++) { // rows before 30 Nov could say "4 ×"
+      rows.push(s.rest
+        ? { rest: true, secs: s.secs ?? null, km: s.km ?? null, hr: s.hr ?? null }
+        : { rest: false, km: s.km ?? null, pace: s.pace ?? null, secs: s.secs ?? null, hr: s.hr ?? null });
+    }
+  }
+  const val = (t, v) => esc(t ?? v ?? '');
+  const hrBox = r => `<input data-f="hr" type="text" inputmode="numeric" placeholder="♥" value="${val(r.hrT, r.hr)}" aria-label="Heart rate" style="padding-left:6px;padding-right:6px;text-align:center">`;
+  const delBtn = '<button type="button" class="btn small" data-del aria-label="Remove row" style="padding:4px 0">✕</button>';
+  const rowHtml = (r, i) => (r.rest ? `
+    <div class="split-row" data-i="${i}" style="display:grid;grid-template-columns:50px 1fr 52px 30px;gap:5px;margin-bottom:6px;align-items:center">
+      <button type="button" class="btn small" data-kind style="padding:4px 0">Rest</button>
+      <input data-f="time" type="text" inputmode="decimal" placeholder="time, like 1:30" value="${val(r.timeT, r.secs ? secsPace(r.secs) : '')}" aria-label="Rest time" style="padding-left:8px;padding-right:8px">
+      ${hrBox(r)}${delBtn}
+    </div>` : `
+    <div class="split-row" data-i="${i}" style="display:grid;grid-template-columns:50px 1fr 1fr 52px 30px;gap:5px;margin-bottom:6px;align-items:center">
+      <button type="button" class="btn small primary" data-kind style="padding:4px 0;line-height:1.1">Set${r.secs ? `<br><span style="font-size:10px">${secsPace(r.secs)}</span>` : ''}</button>
+      <input data-f="km" type="text" inputmode="decimal" placeholder="km / 400m" value="${val(r.kmT, kmText(r.km))}" aria-label="Set distance" style="padding-left:8px;padding-right:8px">
+      <input data-f="pace" type="text" inputmode="decimal" placeholder="pace 4:59" value="${val(r.paceT, r.pace ? secsPace(r.pace) : '')}" aria-label="Set pace" style="padding-left:8px;padding-right:8px">
+      ${hrBox(r)}${delBtn}
+    </div>`);
   const splitHint = m.querySelector('#r-split-hint');
   const hintHelp = splitHint.innerHTML;
+  // The first row whose typing can't be read, as a sentence, or null.
+  const rowProblem = () => {
+    for (const [i, r] of rows.entries()) {
+      const n = `Row ${i + 1}`;
+      if (r.rest && r.timeT?.trim() && r.secs == null) return `${n}: rest time not understood — try 1:30 or 90`;
+      if (!r.rest && r.kmT?.trim() && r.km == null) return `${n}: distance not understood — try 3, 0.4 or 400m`;
+      if (!r.rest && r.paceT?.trim() && r.pace == null) return `${n}: pace not understood — try 4:59 or 4.59`;
+      if (r.hrT?.trim() && r.hr == null) return `${n}: heart rate looks off — beats per minute, like 165`;
+      if (!r.rest && r.pace && !r.km && !r.secs) return `${n}: add the set's distance`;
+    }
+    return null;
+  };
   const paintSplits = () => {
-    const rows = splitsBox.querySelectorAll('.split-row').length;
-    const ss = readSplits();
-    if (!rows) { splitHint.innerHTML = hintHelp; return; }
-    const km = ss.reduce((t, s) => t + s.reps * s.km, 0);
-    const timed = ss.every(s => s.pace != null);
-    const secs = ss.reduce((t, s) => t + s.reps * s.km * (s.pace || 0), 0);
-    const bad = ss.some(s => s.pace == null && !s.blankPace);
-    const total = Number(kmIn.value);
-    splitHint.innerHTML = bad ? '<span style="color:var(--orange)">A pace isn\'t understood — try 4:59 or 4.59</span>'
-      : ss.length ? `Splits: <b>${Math.round(km * 100) / 100} km</b>${timed && km ? ` in <b>${fmtRunTime(secs / 60)}</b> (avg ${secsPace(Math.round(secs / km))} /km)` : ''}${total > 0 && Math.abs(total - km) > 0.05 ? ` — the other ${Math.round((total - km) * 100) / 100} km was in between` : ''}.`
-        : 'Distance like 3 or 400m, pace like 4:59.';
+    if (!rows.length) { splitHint.innerHTML = hintHelp; return; }
+    const bad = rowProblem();
+    if (bad) { splitHint.innerHTML = `<span style="color:var(--orange)">${bad}</span>`; return; }
+    const sets = rows.filter(r => !r.rest && r.km), rests = rows.filter(r => r.rest && r.secs);
+    const untyped = rows.filter(r => !r.rest && !r.km && r.secs).length;
+    const setKm = sets.reduce((t, r) => t + r.km, 0);
+    const timed = sets.filter(r => r.pace || r.secs);
+    const timedKm = timed.reduce((t, r) => t + r.km, 0);
+    const timedSecs = timed.reduce((t, r) => t + (r.secs || r.km * r.pace), 0);
+    const parts = [];
+    if (sets.length) parts.push(`${sets.length} set${sets.length === 1 ? '' : 's'}, <b>${r2(setKm)} km</b>${timedKm ? ` at <b>${secsPace(Math.round(timedSecs / timedKm))}</b> /km on average` : ''}`);
+    if (rests.length) parts.push(`${rests.length} rest${rests.length === 1 ? '' : 's'}, <b>${secsPace(Math.round(rests.reduce((t, r) => t + r.secs, 0)))}</b> in all`);
+    if (untyped) parts.push(`${untyped} set${untyped === 1 ? '' : 's'} still without a pace`);
+    const gap = Number(kmIn.value) - setKm - rests.reduce((t, r) => t + (r.km || 0), 0);
+    splitHint.innerHTML = (parts.join(' · ') || 'Set: a distance like 3 or 400m and a pace like 4:59. Rest: a time like 1:30.')
+      + (Number(kmIn.value) > 0 && sets.length && !untyped && gap > 0.05 ? `. The other ${r2(gap)} km isn't in a row.` : '.');
   };
-  const addSplit = s => {
-    splitsBox.insertAdjacentHTML('beforeend', splitRow(s));
-    const row = splitsBox.lastElementChild;
-    for (const i of row.querySelectorAll('input')) i.addEventListener('input', paintSplits);
-    row.querySelector('[data-s-del]').addEventListener('click', () => { row.remove(); paintSplits(); });
-  };
-  for (const s of ex?.splits || []) addSplit(s);
-  m.querySelector('#r-split-add').addEventListener('click', () => {
-    addSplit();
-    splitsBox.lastElementChild.querySelector('[data-s="km"]').focus();
+  const paintRows = () => { splitsBox.innerHTML = rows.map(rowHtml).join(''); paintSplits(); };
+  const box = (i, f) => splitsBox.querySelector(`.split-row[data-i="${i}"] [data-f="${f}"]`);
+  splitsBox.addEventListener('input', e => {
+    const el = e.target, f = el.dataset.f, i = Number(el.closest('.split-row')?.dataset.i), r = rows[i];
+    if (!r || !f) return;
+    const v = el.value;
+    if (f === 'hr') { r.hrT = v; r.hr = parseHr(v); }
+    if (f === 'time') { r.timeT = v; r.secs = parseRestTime(v); r.setPace = undefined; }
+    if (f === 'km') {
+      r.kmT = v; r.km = parseSplitKm(v);
+      if (r.secs && r.km) { r.pace = Math.round(r.secs / r.km); r.paceT = undefined; box(i, 'pace').value = secsPace(r.pace); }
+    }
+    if (f === 'pace') {
+      r.paceT = v; r.pace = parsePace(v, 3599);
+      if (r.secs && r.pace) { r.km = r2(r.secs / r.pace); r.kmT = undefined; box(i, 'km').value = kmText(r.km); }
+    }
     paintSplits();
   });
-  if (ex?.splits?.length) paintSplits();
+  // Leaving a box shows how it was read: "90" becomes 1:30, "4.59" 4:59.
+  splitsBox.addEventListener('change', e => {
+    const el = e.target, r = rows[Number(el.closest('.split-row')?.dataset.i)];
+    if (r && el.dataset.f === 'pace' && r.pace) { r.paceT = undefined; el.value = secsPace(r.pace); }
+    if (r && el.dataset.f === 'time' && r.secs) { r.timeT = undefined; el.value = secsPace(r.secs); }
+  });
+  // Set ↔ rest keeps what it can: a set's time becomes the rest's, and a
+  // rest the watch measured (it knows the distance) comes back as a set.
+  // A set's own time and pace ride along unseen, so a mistap and back
+  // restores it exactly rather than through rounded seconds.
+  const flip = r => (r.rest
+    ? { rest: false, km: r.km, pace: r.setPace ?? (r.km && r.secs ? Math.round(r.secs / r.km) : null), secs: r.setPace ? r.setSecs : r.secs, hr: r.hr, hrT: r.hrT }
+    : { rest: true, secs: r.secs || (r.km && r.pace ? Math.round(r.km * r.pace) : null), km: r.km, hr: r.hr, hrT: r.hrT, setPace: r.pace, setSecs: r.secs });
+  splitsBox.addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    const i = Number(b.closest('.split-row').dataset.i);
+    if (b.hasAttribute('data-del')) rows.splice(i, 1);
+    else if (b.hasAttribute('data-kind')) rows[i] = flip(rows[i]);
+    else return;
+    paintRows();
+  });
+  const addRow = r => {
+    rows.push(r);
+    paintRows();
+    box(rows.length - 1, r.rest ? 'time' : 'km').focus();
+  };
+  m.querySelector('#r-add-set').addEventListener('click', () => addRow({ rest: false, km: null, pace: null, secs: null, hr: null }));
+  m.querySelector('#r-add-rest').addEventListener('click', () => addRow({ rest: true, secs: null, hr: null }));
+  // The last set and any rest after it, once more. Heart rates and lap times
+  // belong to the laps they came from, so the copy leaves them out.
+  m.querySelector('#r-repeat').addEventListener('click', () => {
+    const last = rows.map(r => !r.rest).lastIndexOf(true);
+    if (last < 0) { toast('Add a set first'); return; }
+    for (const r of rows.slice(last)) {
+      rows.push(r.rest ? { rest: true, secs: r.secs, hr: null } : { rest: false, km: r.km, pace: r.pace || (r.km && r.secs ? Math.round(r.secs / r.km) : null), secs: null, hr: null });
+    }
+    paintRows();
+  });
+  paintRows();
 
   m.querySelector('#r-save').addEventListener('click', () => {
-    const splits = readSplits().map(({ reps, km, pace: p, hr }) => (hr ? { reps, km, pace: p, hr } : { reps, km, pace: p }));
     const hrRaw = m.querySelector('#r-hr').value;
     if (hrRaw.trim() && parseHr(hrRaw) == null) { toast('Heart rate looks off — beats per minute, like 152'); return; }
-    if (splits.some((s, i) => s.pace == null && !readSplits()[i].blankPace)) { toast("A split's pace looks off — try 4:59"); return; }
-    const splitKm = Math.round(splits.reduce((t, s) => t + s.reps * s.km, 0) * 100) / 100;
-    if (!Number(kmIn.value) && splitKm) kmIn.value = splitKm;
-    if (!durIn.value.trim() && splits.length && splits.every(s => s.pace != null)) {
-      durIn.value = fmtRunTime(splits.reduce((t, s) => t + s.reps * s.km * s.pace, 0) / 60);
+    const bad = rowProblem();
+    if (bad) { toast(bad); return; }
+    // Empty rows are dropped. A set needs a distance, or the watch's lap time
+    // (a treadmill set nobody typed a pace for still keeps its heart rate).
+    const splits = rows.flatMap(r => {
+      const o = r.rest ? { rest: true } : {};
+      if (r.rest) {
+        if (!r.secs) return [];
+        o.secs = r.secs;
+        if (r.km) o.km = r.km;
+      } else {
+        if (!r.km && !r.secs) return [];
+        if (r.km) o.km = r.km;
+        if (r.km && (r.pace || r.secs)) o.pace = r.pace || Math.round(r.secs / r.km);
+        if (r.secs) o.secs = r.secs;
+      }
+      if (r.hr) o.hr = r.hr;
+      return [o];
+    });
+    const rowKm = r2(splits.reduce((t, s) => t + (s.km || 0), 0));
+    if (!Number(kmIn.value) && rowKm) kmIn.value = rowKm;
+    if (!durIn.value.trim() && splits.length && splits.every(s => s.secs || (s.km && s.pace))) {
+      durIn.value = fmtRunTime(splits.reduce((t, s) => t + (s.secs || s.km * s.pace), 0) / 60);
     }
     const km = Number(m.querySelector('#r-km').value);
     if (!km) { toast('Distance is required'); return; }
@@ -3037,10 +3155,10 @@ function openGarminReview() {
         <span style="width:20px;margin-top:2px">🏠</span>
         <div style="flex:1">
           <div class="title">Treadmill run <span class="muted small">· ${fmtDate(w.date)}</span></div>
-          <div class="sub">${w.min ? `${fmtRunTime(w.min)} · ` : ''}${kcalText(w)}</div>
+          <div class="sub">${w.min ? `${fmtRunTime(w.min)} · ` : ''}${w.hr ? `♥ ${w.hr} · ` : ''}${kcalText(w)}${w.splits ? ` · ${w.splits.filter(s => !s.rest).length} sets` : ''}</div>
           ${twin
     ? `<div class="sub" style="color:var(--orange)">You've logged a treadmill run by hand that day (${r1(twin.km)} km), so this one is skipped.</div>`
-    : `<div class="row" style="gap:6px;margin-top:6px"><button type="button" class="btn small primary" data-typein="${i}">Add pace &amp; heart rate</button><button type="button" class="btn small" data-skip="${i}">Skip</button></div>`}
+    : `<div class="row" style="gap:6px;margin-top:6px"><button type="button" class="btn small primary" data-typein="${i}">Add the belt's pace</button><button type="button" class="btn small" data-skip="${i}">Skip</button></div>`}
         </div>
       </div>` : `
       <div class="item" style="align-items:flex-start;gap:10px">

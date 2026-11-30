@@ -14,7 +14,7 @@
 // also finds new workouts, which wait for a tap to review before anything is
 // added (see the workouts section below).
 
-import { state, save, uid, dateKey, addDays, wellnessFor } from './store.js';
+import { state, save, uid, dateKey, addDays, wellnessFor, REST_PACE } from './store.js';
 import { baseKcal, STEPS_PER_KM } from './targets.js';
 
 const CREDS = 'tracker.icu';
@@ -112,31 +112,44 @@ const RUN_TYPES = new Set(['Run', 'VirtualRun', 'TrailRun']);
 const ON_FOOT = new Set(['Walk', 'Hike']);
 const prettyType = t => (t || 'Activity').replace(/([a-z])([A-Z])/g, (_, a, b) => `${a} ${b.toLowerCase()}`);
 
-// Laps into splits. A lap within 10 s/km of the stretch before it joins it,
-// so the auto-laps of a steady run read as one split while reps, recoveries,
-// warm-up and cool-down stay apart. One split means a steady run: none kept.
-// Each split's heart rate is its laps' average, weighted by time.
-export function lapsToSplits(laps) {
+// Laps into sets and rests (30 Nov 2026, the owner's design). A lap slower
+// than 12:00/km — counting the time stood still — is a rest, kept as its
+// time; anything else is a set, with its distance, pace and time. The watch's
+// heart rate comes with each. A set within 10 s/km of the set before it joins
+// it, so the auto-laps of a steady stretch read as one set while reps,
+// warm-up and cool-down stay apart; rests next to each other join too. A rest
+// before the first set or after the last isn't part of the session. One set
+// and nothing else means a steady run: no rows kept.
+// On a treadmill (beltPace) the watch only guesses distance, so a set keeps
+// its time and heart rate and the owner types the belt's pace in the form.
+export function lapsToSplits(laps, { beltPace = false } = {}) {
   const out = [];
   for (const l of laps || []) {
-    const km = (l.distance || 0) / 1000, secs = l.moving_time || l.elapsed_time || 0;
-    if (km < 0.05 || !secs) continue;
+    const km = (l.distance || 0) / 1000;
+    const elapsed = l.elapsed_time || l.moving_time || 0, moving = l.moving_time || elapsed;
+    if (!elapsed || (km < 0.05 && elapsed < 20)) continue; // the blip when the watch stops
+    const rest = km < 0.05 || elapsed / km > REST_PACE;
+    const secs = rest ? elapsed : moving;
     const hr = l.average_heartrate > 0 ? l.average_heartrate : 0;
     const last = out[out.length - 1];
-    if (last && Math.abs(last.secs / last.km - secs / km) <= 10) {
+    if (last && last.rest === rest && (rest || Math.abs(last.secs / last.km - secs / km) <= 10)) {
       last.km += km; last.secs += secs;
       if (hr) { last.hrSum += hr * secs; last.hrSecs += secs; }
     } else {
-      out.push({ km, secs, hrSum: hr * secs, hrSecs: hr ? secs : 0 });
+      out.push({ rest, km, secs, hrSum: hr * secs, hrSecs: hr ? secs : 0 });
     }
   }
-  return out.length > 1
-    ? out.map(s => {
-      const split = { reps: 1, km: Math.round(s.km * 100) / 100, pace: Math.round(s.secs / s.km) };
-      if (s.hrSecs) split.hr = Math.round(s.hrSum / s.hrSecs);
-      return split;
-    })
-    : null;
+  while (out.length && out[0].rest) out.shift();
+  while (out.length && out[out.length - 1].rest) out.pop();
+  if (out.length < 2) return null;
+  return out.map(s => {
+    const row = s.rest ? { rest: true, secs: Math.round(s.secs) }
+      : beltPace ? { secs: Math.round(s.secs) }
+        : { km: Math.round(s.km * 100) / 100, pace: Math.round(s.secs / s.km), secs: Math.round(s.secs) };
+    if (s.rest && !beltPace && s.km >= 0.01) row.km = Math.round(s.km * 100) / 100;
+    if (s.hrSecs) row.hr = Math.round(s.hrSum / s.hrSecs);
+    return row;
+  });
 }
 
 // Found on the last check, not yet reviewed. Not stored: the next check
@@ -167,13 +180,14 @@ async function findWorkouts(creds, today) {
     };
     // Outdoors, Garmin's GPS pace and heart rate are the record. On a
     // treadmill the watch only guesses distance from the wrist, so the owner
-    // types the belt's pace and their heart rate (7 Nov 2026): a Garmin
-    // treadmill run brings its time and calories, and the run form does the rest.
-    if (w.kind === 'run' && w.where === 'treadmill') {
-      w.typeIn = true;
-    } else if (w.kind === 'run') {
+    // types the belt's pace (7 Nov 2026): a Garmin treadmill run brings its
+    // time, calories and — since 30 Nov, their call — heart rate, overall and
+    // per set, and the run form takes the pace.
+    if (w.kind === 'run') {
+      const belt = w.where === 'treadmill';
+      if (belt) w.typeIn = true;
       if (a.average_heartrate > 0) w.hr = Math.round(a.average_heartrate);
-      try { w.splits = lapsToSplits((await icuGet(creds, `${encodeURIComponent(id)}/intervals`, ACTIVITY))?.icu_intervals); } catch { /* laps are a bonus */ }
+      try { w.splits = lapsToSplits((await icuGet(creds, `${encodeURIComponent(id)}/intervals`, ACTIVITY))?.icu_intervals, { beltPace: belt }); } catch { /* laps are a bonus */ }
     }
     if (w.kind === 'other' && ON_FOOT.has(a.type) && km > 0) w.steps = Math.round(km * STEPS_PER_KM);
     out.push(w);
