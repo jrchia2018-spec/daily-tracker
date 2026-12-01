@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02T07:45:00+08:00",
+ "coverage": {
+  "from": "2026-12-01T07:00:00+08:00",
+  "to": "2026-12-02T07:00:00+08:00",
+  "label": "Tuesday 1 December 2026, 0700 SGT → Wednesday 2 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "EISENKOT SAYS HE HAS THE AGREEMENTS, AND TRUMP MAKES THE CALL",
+   "breaking": true,
+   "summary": [
+    "Gadi Eisenkot announced on Tuesday that he has reached coalition agreements with every party in his bloc, which hold 48 of the Knesset's 120 seats, and that \"my partners and I intend to move quickly to present a government to the Knesset for its approval\". Not all are formally signed, and he is still negotiating with United Torah Judaism, whose seats he needs to reach 61. A source said he aims to tell President Herzog by the end of the week that he has formed a government, and to hold the confidence vote early next week. His mandate expires on 6 December, extendable by 14 days; Netanyahu stays caretaker prime minister until a government is sworn in, and keeps the office if Eisenkot fails.",
+    "Trump telephoned Eisenkot on Monday for the first time, a 30-minute call the White House initiated on Iran, disarming Hamas and the Abraham Accords. \"Bibi is tough on Iran, but I've heard you might be even tougher,\" Trump said, per a Yashar source; Eisenkot agreed and named Iran's retention of 440kg of highly enriched uranium as the central problem. Trump said on Tuesday that Eisenkot \"has got the same views as I have\" on denying Iran a weapon and that they were \"on the same wavelength\", while cautioning the result could take the rest of the week."
+   ],
+   "geopolitical": "Washington has opened a direct channel to a man who is not yet prime minister and who refused on Monday to back the Iran strike Netanyahu wanted, moving that decision to whoever wins the confidence vote.",
+   "socioeconomic": "A government days old would inherit the US$4bn-a-year aid memorandum Trump says lapses on 31 December, and must renegotiate it without the relationship it was built on."
+  },
+  {
+   "headline": "IRAN RAISES ITS MINE CLAIM TO THREE TANKERS AS THE UN OFFERS ENRICHMENT FOR NAVIGATION",
+   "breaking": true,
+   "summary": [
+    "The IRGC navy said three oil tankers struck naval mines, exploded and caught fire while navigating out of the Strait of Hormuz, two near Oman's port of Khasab and a third north of the Musandam peninsula. No vessel was named and nothing was independently confirmed; Central Command has rejected earlier mine reports and holds the primary transit routes mine-free. Parliament speaker Mohammad Bagher Ghalibaf said in Tehran that if Iran is prevented from exporting its oil, no country will export from the Gulf, naming ships, terminals and pipelines without identifying a target, and that Tehran is ready for talks on its conditions. Brent rose 4.8 per cent to US$94.79 and the 10-year Treasury yield to 5.06 per cent from 4.93.",
+    "Antonio Guterres told the Reuters NEXT conference that the attack on Iran was \"a clear miscalculation\" that should not have taken place and that \"a deal is achievable\": limited Iranian enrichment in exchange for restored free navigation through Hormuz. He called Iran's shipping restrictions and strikes on neighbours unacceptable. There was no administration response, and Trump said separately: \"We're not looking for an agreement in any way, shape, or form.\" Guterres is in his final month and will not stay on if the Security Council fails to name a successor by the end of December."
+   ],
+   "geopolitical": "The outgoing secretary-general has put on the record the one trade neither belligerent will name aloud, enrichment for the strait, and the American refusal came the same day.",
+   "socioeconomic": "A five per cent move in crude on an unverified Iranian claim measures the premium now attached to Tehran's assertions alone, and it fed the case for a Federal Reserve rise on 9 December."
+  },
+  {
+   "headline": "THE UN FINDS WAR CRIMES ON BOTH SIDES IN LEBANON AS BEIRUT SENDS HEZBOLLAH TO COURT",
+   "breaking": true,
+   "summary": [
+    "A 188-page United Nations investigation published Tuesday found Israel has likely committed war crimes in Lebanon since its campaign resumed in March: the forcible transfer of more than a million residents, the destruction of 60 villages, indiscriminate attacks, and drone strikes on rescuers, health workers and journalists. Villages were \"systematically razed\" and mosques, churches, schools, clinics and a UNESCO-protected site \"methodically destroyed\", turning 7 per cent of Lebanon into a \"barren buffer zone\" the report calls collective punishment by scorched earth. Hezbollah's attacks on northern Israel likely amounted to war crimes too. Israeli attacks have killed at least 4,389 people and injured 12,428 to October on the health ministry's count, Hezbollah two Israeli civilians, 40 soldiers and a contractor; over 300,000 remain displaced. Israel did not engage with the three-month inquiry and called the report \"another example of UN slop\". It says \"impunity prevails\", urges criminal investigations throughout the Israeli chain of command, and notes that no Hezbollah combatant has been investigated at home.",
+    "Hours later the Lebanese cabinet referred 13 men accused of smuggling explosives for Hezbollah, seized on 5 October east of Beirut, to the Judicial Council, whose rulings cannot be appealed — the first such step taken against the group. Its two nominated ministers withdrew before the decision, one warning it \"will create more and more internal crisis\". Supporters blocked at least six points around Beirut including the airport road and burned tyres. Naim Qassem said last week the explosives were the group's; the US embassy welcomed the referral."
+   ],
+   "geopolitical": "The impunity the report names is being tested in a Lebanese court rather than an international one, which makes disarmament a domestic confrontation Hezbollah cannot answer with rockets.",
+   "socioeconomic": "Seven per cent of the country held as unusable buffer and 300,000 still displaced put reconstruction beyond Lebanon's means."
+  },
+  {
+   "headline": "CONGRESS SENDS TRUMP THE BIGGEST REWRITE OF AMERICAN ENVIRONMENTAL LAW IN A GENERATION",
+   "breaking": false,
+   "summary": [
+    "The House passed the Bipartisan American Affordability and Jobs Act 249-176 on Tuesday and sent it to Trump, who is expected to sign; the Senate passed its version earlier and the enabling rule carried 213-210. Forty-six Democrats voted for it and 165 against, with 11 Republicans opposed. It cuts the number of federal actions requiring review under the National Environmental Policy Act and sets agency deadlines for deciding permits once review ends.",
+    "Its reach is largely in the courts. Challenges must be filed within 150 days of an authorisation being published; standing is limited to parties that commented and can show direct harm; remand without vacatur becomes the only remedy for a NEPA violation; and agencies are owed substantial deference. Sponsors gain a right to sue agencies that miss deadlines — one year for an environmental assessment, two for an impact statement, 90 to 120 days for follow-on reviews — with 120 days for a court to rule. Endangered Species Act section 7(b) petitions go to the DC Circuit. Labour unions, clean-energy firms and fossil-fuel groups backed it; environmental organisations and Native American tribes opposed. House Democratic leaders said it \"guts the National Environmental Policy Act, undermines tribal sovereignty, eliminates judicial review\", and the Native American Rights Fund argues the new deadline, standing test, deference and sole remedy together make enforcement by tribes far harder."
+   ],
+   "geopolitical": "Permitting delay has been Washington's own explanation for why it cannot build grid, mines and compute at the pace it asks allies to match, and that explanation is now gone.",
+   "socioeconomic": "The cost of a bad approval shifts to the neighbourhood: every kind of project moves faster, and those living beside one lose the standing and the remedy to stop it."
+  },
+  {
+   "headline": "AN AI MODEL FINDS A CRACK IN THE CRYPTOGRAPHY BUILT TO OUTLAST QUANTUM COMPUTERS",
+   "breaking": false,
+   "summary": [
+    "Anthropic said on Monday that unreleased Claude models had found, in theory, a way to attack lattice-based cryptography — the family of schemes chosen because it was thought to resist quantum computers. \"The results do not have practical, real-world consequences for today's security systems,\" the company said, and any attack would need a quantum computer, a machine still largely confined to research laboratories. The findings went to the US government. An initial review by a group of cryptographers found that \"the new attack poses no practical threat to the post-quantum standards we're deploying today\". Jack Cable of Cognition called it \"the first of, in all likelihood, many AI-produced results exposing flaws in cryptographic systems we thought to be secure\".",
+    "It followed days of rumour that a frontier laboratory had broken the encryption protecting government, business and consumer traffic, Elon Musk posting that he had \"heard... from a few people\" of such a flaw. Ciaran Martin, former head of Britain's National Cyber Security Centre, said beforehand that \"the entire process around this has been a clown show\" and that \"wildly inaccurate and very scary messaging has gone uncorrected\". Coinbase's security chief said there is no effect on any deployed cryptography \"because quantum computers sufficient for this task do not exist\". Anthropic shares fell more than 4 per cent and closed up 4; Britain's financial regulator urged banks to prepare for AI-driven cryptography risk."
+   ],
+   "geopolitical": "A decade of state standard-setting on post-quantum encryption must be re-examined against a tool no standards body holds, and the result reached one government through a company announcement.",
+   "socioeconomic": "The disclosure was the market event: a rumour nobody official corrected moved a listed company through a round trip in its own shares and left a regulator telling banks to prepare."
+  },
+  {
+   "headline": "INDIA'S LOWER HOUSE VOTES TO ADD 270 SEATS AND RESERVE A THIRD FOR WOMEN",
+   "breaking": false,
+   "summary": [
+    "The Lok Sabha passed the Constitution (132nd Amendment) Bill on Tuesday by 363 votes to 166 with one abstention, nine above the two-thirds of members present and voting that an amendment requires, where its predecessor fell short in April. With the Delimitation (Second) Bill it raises the ceiling from 550 to 850 seats and every state's and union territory's allotment by 50 per cent — taking the chamber from 543 to roughly 815 and state assemblies to 650 — reserves a third of seats for women from 2029, and freezes each state's share until the first census after 2051. The DMK's switch supplied the margin and split the opposition bloc, whose members alleged some MPs were prevented from voting. The Rajya Sabha takes it up on Thursday."
+   ],
+   "geopolitical": "The world's largest legislature grows by half on southern consent bought with a freeze to 2051, a settlement that holds only while the fastest-growing states accept that numbers will not buy seats.",
+   "socioeconomic": "A third of a chamber of 815 is the largest single addition of women to any national legislature."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "BALAKRISHNAN CALLS THE AMERICAN TARIFF CASE SLOPPY STAFF WORK AND TELLS SINGAPORE TO CHILL",
+   "breaking": true,
+   "summary": [
+    "Singapore will negotiate on the proposed duty of up to 20 per cent \"in good faith\" without surrendering its long-term national interests, Foreign Minister Vivian Balakrishnan said on 1 December, urging calm: \"Don't panic, chill.\" The tariffs are driven by American domestic politics, he said, and Singapore was told it was not the target: the purpose is revenue. He then named an error: the American ledger showed Singapore holding a US$27bn (S$34.8bn) surplus against the US economy when the figure is in fact a US trade surplus of US$27.7bn. \"You get the sign wrong, you mischaracterise our economy, and then you invent a number, you contrive a number... We're not idiots either, so we have to call it out.\" The CPF funds housing, healthcare and education, all forms of consumption, and \"we're not going to compromise the retirement adequacy of our people... on our housing policies, on our healthcare\".",
+    "Economists told CNA the USTR's 168-page report has little basis. SMU's Yuan Mei said there is no accepted definition or measure of structural excess capacity, that it would show up as firms with persistently negative profits or heavy state aid, and that the report is inconsistent in attacking both import promotion and the current-account surplus. ISEAS's Jayant Menon read the duties as leverage to align other countries' foreign policies; OCBC's Selena Ling said export-oriented capacity in semiconductors, pharmaceuticals and chemicals is not itself evidence of non-market excess capacity. The report cites RIE2030's S$37bn research commitment, the goal of growing manufacturing by half while holding a fifth of GDP, Enterprise Singapore's risk-sharing loans, CPF savings and the failure to prohibit migrant worker recruitment fees."
+   ],
+   "geopolitical": "A minister publicly identifying an arithmetic sign error is a calculated hardening from Monday's \"disappointing and unjustified\", and tests whether a tariff built on a contested definition survives its comment period, closing 5 January.",
+   "socioeconomic": "The defence is now of the CPF, HDB and healthcare settlement rather than the export number, setting the price of a lower rate against domestic social policy instead of trade concessions."
+  },
+  {
+   "headline": "WASHINGTON ASKS SINGAPORE TO SET THE STANDARD FOR TRUSTED AI DATA CENTRES",
+   "breaking": false,
+   "summary": [
+    "The United States is \"very impressed\" with Singapore's cooperation with the new export control rules and its willingness to address security concerns, Jacob Helberg, the US Under Secretary of State for economic affairs, told reporters on 1 December, adding that the department was \"very proud\" of how it had worked with Singapore. Washington wants Singapore to \"shape the standard for trusted AI data centres\", he said: \"Knowing where a chip is installed answers only half the question. We also need to know who can use it from the other side of the world.\" The policy is a national security measure meant to deny \"untrustworthy entities\" the most sensitive American technology while \"trustworthy entities\" keep their access; he referred enforcement and ongoing investigations to Commerce and Justice.",
+    "A remote-use test goes beyond the location verification Singapore has offered since the 16 November licence rule covering it, Indonesia, Malaysia, Thailand and Brazil, and lands on an industry Gan Kim Yong says is the real concern rather than transhipment, a large share of chips booked as sales here never entering the country. The same day, Jensen Huang told two House committees behind closed doors that he did not believe Alice Huang was a Chinese intelligence asset, never gave her sensitive information, \"fell short of the standards expected of everyone at NVIDIA\", and that Nvidia has not sold restricted chips to a customer it believed would divert them to China."
+   ],
+   "geopolitical": "Being asked to write the standard is a promotion from being named on a licence list, and makes Singapore the place where who may use a chip is decided for the region.",
+   "socioeconomic": "A remote-use rule falls on the data-centre industry rather than the port: operators must vouch for every tenant's end user, a burden on the one part of the chip trade that cannot be rerouted."
+  }
+ ],
+ "word": {
+  "word": "justiciable",
+  "pos": "adjective",
+  "pronunciation": "juh-STISH-uh-buhl",
+  "definition": "Capable of being decided by a court: a question a judge has both the authority and the legal standards to settle, rather than one left to the political branches.",
+  "etymology": "From Old French justiciable, subject to jurisdiction, from justicier, to bring to trial, on Latin justitia, justice; English used it from the 15th century of a person answerable to a court, before lawyers narrowed it to the kind of question a court may hear.",
+  "example": "The permitting act Congress sent to Trump leaves environmental review in place while making much less of it justiciable: a 150-day window, standing only for those who commented and can show direct harm, and remand without vacatur as the sole remedy."
+ }
+}
