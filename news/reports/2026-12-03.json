@@ -1,0 +1,113 @@
+{
+ "schema": 1,
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T07:45:00+08:00",
+ "coverage": {
+  "from": "2026-12-02T07:00:00+08:00",
+  "to": "2026-12-03T07:00:00+08:00",
+  "label": "Wednesday 2 December 2026, 0700 SGT → Thursday 3 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "IRAN WIDENS THE STRAIT CAMPAIGN TO THE BOATS THAT MOVE THE TANKERS",
+   "breaking": true,
+   "summary": [
+    "Iran extended its Hormuz campaign on Wednesday from tankers to the tugboats that berth and manoeuvre them, and a liquefied natural gas carrier was reported struck by a projectile in the strait. American officials put the toll of the second half of November at 15 commercial ships hit by Iranian missiles and drones while transiting under US naval protection, and said eight US drones were lost over the strait during the month; CENTCOM says it intercepts about a dozen Iranian drones a day there and that the primary transit lanes remain free of mines, having destroyed an Iranian unmanned minelaying vessel on 29 November. The Revolutionary Guard's claim that three tankers struck mines on their way out of the strait was called false by a US official, and British maritime authorities issued no alert for any of them; no hull has been named.",
+    "Trump said the United States is no longer seeking an agreement to end the nine-month war, a day after refusing the formula Antonio Guterres had floated. Mohsen Rezaei told CNN that Iran would strike data centres being built in the Gulf for American companies if fighting resumes, and that the result could be worse for the US economy than the crash of 1929; six analysts consulted by the network rejected that, saying such attacks would damage regional economies without paralysing global networks. Iranian drones damaged an Amazon data centre in Bahrain and hit two more in the United Arab Emirates in March.",
+    "Brent rose 1.5 per cent to US$96.13 a barrel on Wednesday morning after gaining about 5 per cent the day before, and ING judged the attacks enough to lift the risk premium but not to force a sustained move while Gulf oil keeps flowing. Saudi Arabia and Qatar signed a defence cooperation agreement in Riyadh, announced on Tuesday, with neither government publishing its terms. In Washington, Democrats cooled on using the January funding deadline to defund the war."
+   ],
+   "geopolitical": "Hitting tugboats and gas carriers attacks the mechanics of the trade rather than its cargo, which makes convoy protection far harder to scale and leaves the US escorting ships it cannot berth.",
+   "socioeconomic": "A risk premium that holds near US$96 without a supply loss prices the threat of closure rather than closure itself, and it is the insurers and charterers, not governments, now setting what the strait costs."
+  },
+  {
+   "headline": "A DRONE LANDS AT THE GERMAN EMBASSY IN KYIV AND RUBIO TELLS NATO THE WAR IS METASTASISING",
+   "breaking": true,
+   "summary": [
+    "Russian missiles and drones struck central Kyiv on Wednesday, damaging the visa office of the German embassy and the National Opera of Ukraine across the road. Counts of the dead differ: Zelensky said eight were killed in Kyiv and its suburbs, one tally put the national toll at 17 and others at 24 or 25, including six at a bus station in Kharkiv. Germany's foreign minister, Johann Wadephul, confirmed damage including blown-out windows; the ambassador said staff had been sheltering and the mission would keep working.",
+    "At the NATO foreign ministers' meeting in Brussels, Marco Rubio said the war was increasingly at risk of spreading and that \"the only thing worse than the war that currently exists is a war that spreads into other countries\", citing missiles, drones and attacks that have crossed into allied territory and calling that \"very, very dangerous\" alongside sabotage and possible assassinations. He said NATO must extend its defences beyond conventional warfare, and that he did not oppose Poland's proposal to shoot down missiles over Ukraine provided it is coordinated with Kyiv: \"I don't know why that would be controversial.\" He did not name Russia. Estonia has closed its Russian crossings and Latvia has tightened border controls."
+   ],
+   "geopolitical": "An American secretary of state endorsing interception over Ukrainian airspace, even conditionally, moves the question from whether NATO acts outside its territory to who authorises the first shot.",
+   "socioeconomic": "Diplomatic premises and a border-state crossing regime are now treated as war infrastructure, which raises the cost of keeping embassies, consular services and freight lanes open across the whole eastern flank."
+  },
+  {
+   "headline": "WARREN BUFFETT DIES AT 96, LEAVING A FORTUNE ALREADY SIGNED AWAY",
+   "breaking": true,
+   "summary": [
+    "Berkshire Hathaway said Warren Buffett died peacefully on Tuesday at 96, announcing it after the American market closed and without giving a cause. He had stepped back from the chairmanship in September 2026, when his eldest son Howard succeeded him, and Greg Abel, chief executive since the start of the year, had been discussing business with him days before his death.",
+    "Buffett still held about 12.9 per cent of Berkshire, nearly all of a fortune put at S$203bn (US$157.5bn), with CNBC's estimate closer to US$160bn. He had pledged 99 per cent of it to philanthropy, to be directed after his death by his children Susie, Howard and Peter rather than by a foundation bearing his name. Abel wrote that \"history will record Warren as the greatest investor of all time\"; Barack Obama and Bill Clinton were among those paying tribute, and Apple, still Berkshire's largest holding, replaced its homepage with one. Tributes also ran widely in China, where his value-investing principles have a growing following."
+   ],
+   "geopolitical": "The most imitated argument for American equities as a long-term store of value loses the man who personified it, at a moment when the case for holding dollars for sixty years is being questioned on its merits.",
+   "socioeconomic": "A sum near S$200bn now moves into philanthropy on a schedule his children control, and few of the billionaires who signed the same pledge have shown any urgency to follow it."
+  },
+  {
+   "headline": "THE SUPREME COURT HEARS THE AR-15 CASE AND SPLITS ON WHAT COUNTS AS COMMON USE",
+   "breaking": false,
+   "summary": [
+    "The Supreme Court heard argument on Wednesday in the consolidated challenges to Connecticut's and Cook County's bans on AR-15-style semi-automatic rifles, its most consequential Second Amendment case since the 2022 decision that made historical tradition the test. Two questions dominated: whether the rifles are in \"common use\" and so protected, and whether the bans fit the nation's historical tradition of firearm regulation.",
+    "Accounts of where the bench landed differ. CBS read it as closely split, turning on Chief Justice John Roberts and Justice Amy Coney Barrett, who appeared to be looking for ways to limit the weapons' effects even if they cannot be banned outright. Justices Samuel Alito, Neil Gorsuch and Brett Kavanaugh pressed on why AR-15s should be treated differently from other semi-automatic firearms, while Kavanaugh also questioned grouping them with handguns rather than military rifles; Justice Sonia Sotomayor asked why a legislature may not judge a weapon too dangerous to carry. No ruling was issued, and one is unlikely before the term ends in June."
+   ],
+   "geopolitical": "A ruling against the bans would export an American constitutional standard into every jurisdiction that benchmarks firearms policy against the US, and remove the main instrument states have used since 1994.",
+   "socioeconomic": "The court's own description of the AR-15 as among the most popular rifles in the country is the argument that could make it easier to buy, since popularity is what \"common use\" measures."
+  },
+  {
+   "headline": "WASHINGTON WRITES ITS FIRST DEFINITION OF ULTRAPROCESSED FOOD",
+   "breaking": false,
+   "summary": [
+    "The Department of Health and Human Services and the Department of Agriculture proposed the first federal definition of ultraprocessed food on Wednesday, reaching foods that contain artificial dyes, non-nutritive sweeteners, chemical preservatives, or additives that modify sweetness, flavour or texture, and exempting infant formula and anything meeting the FDA's \"healthy\" criteria. Officials said the definition is for research purposes for now, with no immediate effect on what is sold; comments close in 30 days. Robert F. Kennedy Jr had promised a definition by April.",
+    "A separate 180-page rule would cap added sugar in school meals, ban artificial sweeteners outright, and push whole milk, wholly whole-grain products, locally sourced ingredients and cooking from scratch. Agriculture Secretary Brooke Rollins said the school rules are unlikely to take effect for about a year. The Consumer Brands Association said the definition captures more than 70 per cent of the American food supply without a credible scientific basis, and manufacturers argue it would raise grocery prices."
+   ],
+   "geopolitical": "A research definition is still the reference other regulators copy, and a US list of disqualifying additives would travel into export specifications long before it changes an American label.",
+   "socioeconomic": "If the threshold really covers 70 per cent of the food supply, reformulating to stay outside it is a cost reaching every grocery shelf, while the school rule changes what children are served first."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "ONE IMMIGRATION HALL FOR TWO COUNTRIES AT WOODLANDS NORTH",
+   "breaking": true,
+   "summary": [
+    "The Land Transport Authority opened the Woodlands North station of the Johor Bahru-Singapore Rapid Transit System link to view on Wednesday, confirming that travellers will clear both Singapore and Malaysian immigration inside the departure station, ride about five minutes to Bukit Chagar and walk out with no further checks. Both countries' customs, immigration and quarantine facilities are co-located at each departure station, so the arrangement works in both directions.",
+    "The station has 62 automated immigration lanes and 21 body scanners for departures, 1,400 solar panels and a direct link to the Thomson-East Coast Line. Passenger service is expected to begin in February 2027."
+   ],
+   "geopolitical": "Hosting Malaysian immigration officers on Singapore soil, and the reverse at Bukit Chagar, is a concession of sovereign function neither side made at the land checkpoints, and it sets the template for anything built across the strait next.",
+   "socioeconomic": "Clearance moves off the causeway and into a fixed-capacity hall, which converts the daily queue from a traffic problem into a scheduling one and puts a hard ceiling on how many commuters the link can absorb."
+  },
+  {
+   "headline": "SIA PUTS ANOTHER S$1.2 BILLION INTO AIR INDIA AND ITS SHARES FALL",
+   "breaking": false,
+   "summary": [
+    "Singapore Airlines' board approved an investment of up to 87 billion rupees (S$1.21 billion) in Air India to hold its 25.1 per cent stake through a new fundraising, of which S$1.04 billion is the minimum needed to avoid dilution. The round is part of a plan to raise up to S$4.2 billion from Air India's two shareholders, SIA and Tata Sons. SIA said that even if it invests the full amount before its financial year ends on 31 March 2027 it expects no material effect on earnings or net tangible assets per share.",
+    "Air India lost S$3 billion (US$2.33 billion) in the financial year to March, and SIA's cumulative cash investment stands at S$988.9 million. Reports of the market reaction differ, from a fall of about 3 per cent at the open to 5.3 per cent over Wednesday. Temasek, SIA's majority shareholder, endorsed the strategy in August."
+   ],
+   "geopolitical": "Doubling the cash in a loss-making Indian carrier keeps Singapore's aviation position inside the fastest-growing large market rather than competing with it for transfer traffic through Changi.",
+   "socioeconomic": "The outlay exceeds everything SIA has put into Air India to date, and shareholders marked the stock down because the turnaround now needs more capital than the original deal assumed."
+  },
+  {
+   "headline": "THE GOVERNMENT KEEPS PRIVATE HOUSING LAND AT A HIGH LEVEL FOR EARLY 2027",
+   "breaking": false,
+   "summary": [
+    "The Ministry of National Development will release sites for about 4,760 private homes on the Confirmed List of the first-half 2027 Government Land Sales programme, with a further 4,440 units on the Reserve List for developers to trigger, for a total of 9,200 units that matches the second half of 2026. The Confirmed List supply is about 50 per cent above the 2021 to 2023 average of roughly 3,190 units.",
+    "Executive condominium supply falls to 650 units from 735, with a single EC site at Upper Changi Link to be tendered after the tighter EC rules of May 2026, and prime-district supply drops to 455 units from 720. Including private redevelopment, the pipeline to be completed over the next four to five years rises to around 63,000 units."
+   ],
+   "geopolitical": "Holding supply steady while the Iran war keeps construction and financing costs elevated is a statement that Singapore will not let an external shock set its housing pipeline.",
+   "socioeconomic": "A 63,000-unit pipeline is the clearest signal available that completions, not demand curbs, are meant to hold prices, while the cuts to EC and prime-district land squeeze the two segments buyers compete hardest for."
+  },
+  {
+   "headline": "A S$433 MILLION CONTRACT STARTS THE TUNNELS TO TERMINAL 5",
+   "breaking": false,
+   "summary": [
+    "The LTA awarded a S$433.14 million design-and-build contract to Shanghai Tunnel Engineering (Singapore) for twin tunnels of about 3.5km each between Sungei Bedok and the future Changi Airport Terminal 5 station, together with an escape and ventilation shaft and its facility building. Work starts in the second quarter of 2027, and passenger service is expected in the mid-2030s with T5 itself.",
+    "The 14km Thomson-East Coast Line extension will add interchanges at Expo and Tanah Merah. The LTA says this is its first contract under a collaborative framework that shares cost savings and overruns between client and contractor, with the lessons meant to shape later projects."
+   ],
+   "geopolitical": "Fixing the rail connection a decade before the terminal opens commits Singapore to the T5 timetable at a point when competing hubs are still revising theirs.",
+   "socioeconomic": "Sharing overruns rather than pricing them into a fixed bid changes who carries construction-cost risk on public infrastructure, and this contract is the test case for every tender that follows."
+  }
+ ],
+ "word": {
+  "word": "metastasise",
+  "pos": "verb",
+  "pronunciation": "muh-TAS-tuh-size",
+  "definition": "Of a disease, to spread from its original site to distant parts of the body; of a conflict or problem, to spread beyond the place it began and take root elsewhere.",
+  "etymology": "From Greek metastasis, a removal or change of position, from meta-, across, and stasis, a standing. Medicine borrowed it in the 19th century for cancer spreading through the body, and the political use follows that image rather than the older sense of mere movement.",
+  "example": "Rubio told NATO's foreign ministers that the war in Ukraine is metastasising across Europe, pointing to missiles and drones crossing allied borders on the day a Russian drone landed at the German embassy in Kyiv."
+ }
+}
