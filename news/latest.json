@@ -1,113 +1,102 @@
 {
  "schema": 1,
- "date": "2026-12-03",
- "generatedAt": "2026-12-03T07:45:00+08:00",
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T07:30:00+08:00",
  "coverage": {
-  "from": "2026-12-02T07:00:00+08:00",
-  "to": "2026-12-03T07:00:00+08:00",
-  "label": "Wednesday 2 December 2026, 0700 SGT → Thursday 3 December 2026, 0700 SGT"
+  "from": "2026-12-03T07:00:00+08:00",
+  "to": "2026-12-04T07:00:00+08:00",
+  "label": "Thursday 3 December 2026, 0700 SGT → Friday 4 December 2026, 0700 SGT"
  },
  "global": [
   {
-   "headline": "IRAN WIDENS THE STRAIT CAMPAIGN TO THE BOATS THAT MOVE THE TANKERS",
+   "headline": "HUANG ADMITS THE CHIPS REACHED CHINA, AND HIS OWN LAWYER UNPICKS THE REST",
    "breaking": true,
    "summary": [
-    "Iran extended its Hormuz campaign on Wednesday from tankers to the tugboats that berth and manoeuvre them, and a liquefied natural gas carrier was reported struck by a projectile in the strait. American officials put the toll of the second half of November at 15 commercial ships hit by Iranian missiles and drones while transiting under US naval protection, and said eight US drones were lost over the strait during the month; CENTCOM says it intercepts about a dozen Iranian drones a day there and that the primary transit lanes remain free of mines, having destroyed an Iranian unmanned minelaying vessel on 29 November. The Revolutionary Guard's claim that three tankers struck mines on their way out of the strait was called false by a US official, and British maritime authorities issued no alert for any of them; no hull has been named.",
-    "Trump said the United States is no longer seeking an agreement to end the nine-month war, a day after refusing the formula Antonio Guterres had floated. Mohsen Rezaei told CNN that Iran would strike data centres being built in the Gulf for American companies if fighting resumes, and that the result could be worse for the US economy than the crash of 1929; six analysts consulted by the network rejected that, saying such attacks would damage regional economies without paralysing global networks. Iranian drones damaged an Amazon data centre in Bahrain and hit two more in the United Arab Emirates in March.",
-    "Brent rose 1.5 per cent to US$96.13 a barrel on Wednesday morning after gaining about 5 per cent the day before, and ING judged the attacks enough to lift the risk premium but not to force a sustained move while Gulf oil keeps flowing. Saudi Arabia and Qatar signed a defence cooperation agreement in Riyadh, announced on Tuesday, with neither government publishing its terms. In Washington, Democrats cooled on using the January funding deadline to defund the war."
+    "In three hours of public testimony to the Senate Banking Committee on Thursday, Jensen Huang said Nvidia's advanced processors have been smuggled into China inside complete computers — the first such admission after months of denial — while refusing responsibility: the \"large and complex\" supply chain is to blame, and Nvidia follows American export rules but cannot control where its parts go once sold. He was first told \"sometime in 2024\" that Megaspeed was under investigation for diverting chips to Chinese firms, and his relationship with its executive Alice Huang continued after that; his written testimony said he \"did not believe Megaspeed was diverting chips to China\". Elizabeth Warren, the committee's ranking Democrat, said he had \"repeatedly lied to the American people\".",
+    "Hours later Nvidia's general counsel Tim Teter gave a closed-door House interview that lawmakers said contradicted him. Brian Mast said the accounts conflicted \"in a number of places\"; Teter said he does not run Nvidia's export compliance, a day after Huang named him as the person who does; Gregory Meeks said Teter testified that Alice Huang had asked Huang for a job at Nvidia. Nvidia said Teter's account \"builds upon\" Huang's. Trump said congressional Republicans should feel free to investigate, and that for now he need not think about a pardon."
    ],
-   "geopolitical": "Hitting tugboats and gas carriers attacks the mechanics of the trade rather than its cargo, which makes convoy protection far harder to scale and leaves the US escorting ships it cannot berth.",
-   "socioeconomic": "A risk premium that holds near US$96 without a supply loss prices the threat of closure rather than closure itself, and it is the insurers and charterers, not governments, now setting what the strait costs."
+   "geopolitical": "The denial that held the export-control regime's premise together — that licensed sales can be policed at the border — has been withdrawn by the only man whose word sustained it, handing Cotton's chip location-verification bill the testimony it lacked.",
+   "socioeconomic": "Nvidia's exposure moves from diplomatic to legal with no insulation left: its own general counsel has undercut the compliance defence in the Justice Department's widening smuggling investigation, and the company has no named successor to the man giving the evidence."
   },
   {
-   "headline": "A DRONE LANDS AT THE GERMAN EMBASSY IN KYIV AND RUBIO TELLS NATO THE WAR IS METASTASISING",
+   "headline": "EIGHT COMPANIES AND THE NSA TELL THE WORLD TO REPLACE ITS ENCRYPTION, AND BITCOIN BREAKS",
    "breaking": true,
    "summary": [
-    "Russian missiles and drones struck central Kyiv on Wednesday, damaging the visa office of the German embassy and the National Opera of Ukraine across the road. Counts of the dead differ: Zelensky said eight were killed in Kyiv and its suburbs, one tally put the national toll at 17 and others at 24 or 25, including six at a bus station in Kharkiv. Germany's foreign minister, Johann Wadephul, confirmed damage including blown-out windows; the ambassador said staff had been sheltering and the mission would keep working.",
-    "At the NATO foreign ministers' meeting in Brussels, Marco Rubio said the war was increasingly at risk of spreading and that \"the only thing worse than the war that currently exists is a war that spreads into other countries\", citing missiles, drones and attacks that have crossed into allied territory and calling that \"very, very dangerous\" alongside sabotage and possible assassinations. He said NATO must extend its defences beyond conventional warfare, and that he did not oppose Poland's proposal to shoot down missiles over Ukraine provided it is coordinated with Kyiv: \"I don't know why that would be controversial.\" He did not name Russia. Estonia has closed its Russian crossings and Latvia has tightened border controls."
+    "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a rare joint statement urging organisations to adopt the algorithms in NIST's post-quantum standards as soon as possible. It followed a National Security Agency advisory ordering owners, operators and vendors of National Security Systems to accelerate their transition immediately, citing the CNSA 2.0 acquisition mandate that starts on 1 January 2027, and a separate NSA, CISA and Office of the National Cyber Director statement that recent AI advances \"do not present an immediate and widespread threat to cryptography\" while urging expeditious upgrades. Neither names quantum computers as the trigger. The sequence began with Monday's disclosure that unreleased Claude models had produced a theoretical attack on the lattice mathematics beneath two of those standards.",
+    "Bitcoin fell to its lowest in more than two years, about US$51,400 (S$65,800) at the low on The Hill's count, a drop put variously between 10 and 14 per cent and at 12 by CNBC. Cloudflare's Matthew Prince said encrypted systems must move to post-quantum — \"maybe more appropriately called post-AI\" — standards; Michael Saylor said bitcoin can upgrade its cryptography. Cybersecurity shares rose while the market closed mixed: S&P 500 +0.06 per cent at 7,405.98, Nasdaq +0.34 at 24,773.02, Dow -0.20 at 51,156.87."
    ],
-   "geopolitical": "An American secretary of state endorsing interception over Ukrainian airspace, even conditionally, moves the question from whether NATO acts outside its territory to who authorises the first shot.",
-   "socioeconomic": "Diplomatic premises and a border-state crossing regime are now treated as war infrastructure, which raises the cost of keeping embassies, consular services and freight lanes open across the whole eastern flank."
+   "geopolitical": "Washington is asking for a migration it can compel only inside national security systems, and the capability it cites as the reason sits in private laboratories, not a foreign state programme — cryptographic policy set by what a company disclosed about its own unreleased model.",
+   "socioeconomic": "An asset class resting entirely on one cryptographic assumption has been repriced by a warning containing no attack, the cheapest available demonstration that the post-quantum migration will be paid for first by whoever cannot upgrade in place."
   },
   {
-   "headline": "WARREN BUFFETT DIES AT 96, LEAVING A FORTUNE ALREADY SIGNED AWAY",
+   "headline": "THE STRAIT NAMES ITS FIRST HULL AS AMERICA'S OWN RESERVE FALLS TO A 1982 LEVEL",
    "breaking": true,
    "summary": [
-    "Berkshire Hathaway said Warren Buffett died peacefully on Tuesday at 96, announcing it after the American market closed and without giving a cause. He had stepped back from the chairmanship in September 2026, when his eldest son Howard succeeded him, and Greg Abel, chief executive since the start of the year, had been discussing business with him days before his death.",
-    "Buffett still held about 12.9 per cent of Berkshire, nearly all of a fortune put at S$203bn (US$157.5bn), with CNBC's estimate closer to US$160bn. He had pledged 99 per cent of it to philanthropy, to be directed after his death by his children Susie, Howard and Peter rather than by a foundation bearing his name. Abel wrote that \"history will record Warren as the greatest investor of all time\"; Barack Obama and Bill Clinton were among those paying tribute, and Apple, still Berkshire's largest holding, replaced its homepage with one. Tributes also ran widely in China, where his value-investing principles have a growing following."
+    "The Liberian-flagged liquefied natural gas carrier MT Glasgow was struck by an unidentified projectile outbound through Hormuz, India's shipping minister Sarbananda Sonowal said, all crew safe including two Indian seafarers — the first vessel named after a fortnight of unattributed claims, a day after the Liberia-flagged crude tanker Leader was reported hit by a drone leaving the strait. The Revolutionary Guard navy said four \"non-compliant\" tankers caught fire on striking naval mines within 24 hours, one trying to slip out by the southern route under American air cover; the United States rejects such claims and holds the primary lanes mine-free. CENTCOM's total rose to 163 commercial vessels redirected, from 158 a week earlier, with six disabled, and Trump called it \"the best Blockade in Naval history\". Iran says the strait stays shut while the blockade stands. The International Maritime Organization counts about 150 ship incidents and 26 seafarer deaths since 28 February.",
+    "The Strategic Petroleum Reserve fell to 270.5 million barrels in the week to 27 November, the lowest since weekly records began, against 270.455 million in August 1982. The drawdown runs under a commitment to release 172 million barrels against war-driven price spikes; the statutory operational minimum is 252.4 million, and the administration says it will buy back about 200 million within a year at no cost to taxpayers."
    ],
-   "geopolitical": "The most imitated argument for American equities as a long-term store of value loses the man who personified it, at a moment when the case for holding dollars for sixty years is being questioned on its merits.",
-   "socioeconomic": "A sum near S$200bn now moves into philanthropy on a schedule his children control, and few of the billionaires who signed the same pledge have shown any urgency to follow it."
+   "geopolitical": "A named hull and an IMO death toll give the campaign the evidentiary record a fortnight of claim and counter-claim has lacked, and they land on the side Tehran did not choose: a gas carrier hit under American protection, not a minefield nobody can photograph.",
+   "socioeconomic": "The reserve that exists to absorb the next shock has about 18 million barrels of headroom above the floor Congress set, so the instrument holding American pump prices down through nine months of war is nearly spent with the strait still closed."
   },
   {
-   "headline": "THE SUPREME COURT HEARS THE AR-15 CASE AND SPLITS ON WHAT COUNTS AS COMMON USE",
+   "headline": "A SHOPPING CENTRE, TWO SUMMONED AMBASSADORS AND A THIRD DAY OVER KYIV",
+   "breaking": true,
+   "summary": [
+    "A missile hit the roof of a shopping centre in Obolon, northern Kyiv, setting it alight minutes after an air-raid alert had been lifted, Mayor Vitali Klitschko said, on a third consecutive day of strikes on the capital. Tolls differ: at least four killed and 12 injured on one count, five killed and 19 hospitalised on another.",
+    "Germany summoned Russia's ambassador, its second protest in a week, over Wednesday's drone strike on parked vehicles across the street from its Kyiv embassy, which shattered windows and damaged the facade. Defence Minister Boris Pistorius called it \"dangerous, that is provocative and that is unacceptable\"; Foreign Minister Johann Wadephul said it was unclear whether the embassy was deliberately targeted but insisted on a response. Britain summoned Russia's ambassador in London after shrapnel from the same wave damaged its envoy's residence in Kyiv. Maria Zakharova answered that Russia \"is not responsible and cannot be held responsible for the operations of Ukrainian air defence systems or their consequences\"."
+   ],
+   "geopolitical": "The diplomatic premises of two NATO states were damaged within a week and the answer in both capitals was a summons, a day after Marco Rubio told NATO's foreign ministers the worst outcome available is a war that spreads.",
+   "socioeconomic": "Hitting a mall minutes after the all-clear moves the risk from infrastructure to ordinary commerce in the war's third winter, and retail footfall is the part of Kyiv's economy that cannot be hardened, dispersed or run off a generator."
+  },
+  {
+   "headline": "TWO G7 GOVERNMENTS PUT THE BUILD-OUT AHEAD OF THE REVIEW",
    "breaking": false,
    "summary": [
-    "The Supreme Court heard argument on Wednesday in the consolidated challenges to Connecticut's and Cook County's bans on AR-15-style semi-automatic rifles, its most consequential Second Amendment case since the 2022 decision that made historical tradition the test. Two questions dominated: whether the rifles are in \"common use\" and so protected, and whether the bans fit the nation's historical tradition of firearm regulation.",
-    "Accounts of where the bench landed differ. CBS read it as closely split, turning on Chief Justice John Roberts and Justice Amy Coney Barrett, who appeared to be looking for ways to limit the weapons' effects even if they cannot be banned outright. Justices Samuel Alito, Neil Gorsuch and Brett Kavanaugh pressed on why AR-15s should be treated differently from other semi-automatic firearms, while Kavanaugh also questioned grouping them with handguns rather than military rifles; Justice Sonia Sotomayor asked why a legislature may not judge a weapon too dangerous to carry. No ruling was issued, and one is unlikely before the term ends in June."
+    "Mark Carney said Canada will miss its 2030 emissions target, projecting a cut of about 25 per cent below 2005 levels against the 40 to 45 per cent the Trudeau government pledged, calling the goals \"well-intentioned\" but unsuited to present conditions and promising incentives for clean energy rather than bans and regulation. Hours earlier the House of Commons passed Bill C-39 by 169 votes to 153, Liberal MPs whipped in favour and every opposition party against; it sets a one-year federal review timeline for projects designated in the national interest and goes to the Senate. Greenpeace Canada's Keith Stewart called the climate plan released alongside it \"an attempt to distract attention\" from the vote.",
+    "In Washington, Trump signed the Bipartisan American Affordability and Jobs Act at the Interior Department, promising US$1.5 trillion (S$1.92 trillion) of investment. It cuts the federal actions needing review under the 1970 National Environmental Policy Act, sets agency permit deadlines and narrows challenges to a 150-day window with standing only for parties that commented and can show direct harm. Its certainty provisions reach about 200 wind farms awaiting Defense Department clearance, though the Natural Resources Defense Council, which opposed it, notes the administration is still holding up wind approvals and delaying solar permits."
    ],
-   "geopolitical": "A ruling against the bans would export an American constitutional standard into every jurisdiction that benchmarks firearms policy against the US, and remove the main instrument states have used since 1994.",
-   "socioeconomic": "The court's own description of the AR-15 as among the most popular rifles in the country is the argument that could make it easier to buy, since popularity is what \"common use\" measures."
-  },
-  {
-   "headline": "WASHINGTON WRITES ITS FIRST DEFINITION OF ULTRAPROCESSED FOOD",
-   "breaking": false,
-   "summary": [
-    "The Department of Health and Human Services and the Department of Agriculture proposed the first federal definition of ultraprocessed food on Wednesday, reaching foods that contain artificial dyes, non-nutritive sweeteners, chemical preservatives, or additives that modify sweetness, flavour or texture, and exempting infant formula and anything meeting the FDA's \"healthy\" criteria. Officials said the definition is for research purposes for now, with no immediate effect on what is sold; comments close in 30 days. Robert F. Kennedy Jr had promised a definition by April.",
-    "A separate 180-page rule would cap added sugar in school meals, ban artificial sweeteners outright, and push whole milk, wholly whole-grain products, locally sourced ingredients and cooking from scratch. Agriculture Secretary Brooke Rollins said the school rules are unlikely to take effect for about a year. The Consumer Brands Association said the definition captures more than 70 per cent of the American food supply without a credible scientific basis, and manufacturers argue it would raise grocery prices."
-   ],
-   "geopolitical": "A research definition is still the reference other regulators copy, and a US list of disqualifying additives would travel into export specifications long before it changes an American label.",
-   "socioeconomic": "If the threshold really covers 70 per cent of the food supply, reformulating to stay outside it is a cost reaching every grocery shelf, while the school rule changes what children are served first."
+   "geopolitical": "In one day both North American members of the G7 subordinated environmental review to construction speed, leaving the 2030 Paris-era targets without a major Western sponsor a fortnight after COP31 broke over the same language.",
+   "socioeconomic": "Shorter reviews and narrower standing cut the cost of capital for anything with a queue in front of it — pipelines, power plants and data centres alike — and the test of deregulation against selection is whether those 200 stalled wind farms clear at the same speed."
   }
  ],
  "singapore": [
   {
-   "headline": "ONE IMMIGRATION HALL FOR TWO COUNTRIES AT WOODLANDS NORTH",
+   "headline": "A BROKERAGE, A BOND HOUSE AND A TELCO LOSE CUSTOMER DATA ON THE SAME DAY",
    "breaking": true,
    "summary": [
-    "The Land Transport Authority opened the Woodlands North station of the Johor Bahru-Singapore Rapid Transit System link to view on Wednesday, confirming that travellers will clear both Singapore and Malaysian immigration inside the departure station, ride about five minutes to Bukit Chagar and walk out with no further checks. Both countries' customs, immigration and quarantine facilities are co-located at each departure station, so the arrangement works in both directions.",
-    "The station has 62 automated immigration lanes and 21 body scanners for departures, 1,400 solar panels and a direct link to the Thomson-East Coast Line. Passenger service is expected to begin in February 2027."
+    "UOB Kay Hian said an unauthorised party may have reached personal and account information belonging to about 85,000 people, after it detected an intrusion on 30 November affecting its account-opening and e-statement systems. Most of those affected are e-statement clients; for about 2,400 account applicants the exposed data may include names, NRIC or FIN and passport numbers and contact details. Azalea Investment Management separately reported unauthorised access to information on about 87,000 investors and bondholders, taking the day's total to roughly 172,000 people across two financial institutions.",
+    "The Monetary Authority of Singapore said it is working with both firms on root causes and stronger safeguards. Both have assured the regulator that customer assets remain safe and no unauthorised transactions have been detected so far, and MAS flagged the risk of the stolen data being used for scams and fraud. The same evening the mobile provider Zero1 reported a breach involving personal information of its own."
    ],
-   "geopolitical": "Hosting Malaysian immigration officers on Singapore soil, and the reverse at Bukit Chagar, is a concession of sovereign function neither side made at the land checkpoints, and it sets the template for anything built across the strait next.",
-   "socioeconomic": "Clearance moves off the causeway and into a fixed-capacity hall, which converts the daily queue from a traffic problem into a scheduling one and puts a hard ceiling on how many commuters the link can absorb."
+   "geopolitical": "Two supervised financial institutions losing client identity data in one day is the test case for the accountability MAS fixed on the deploying institution in October, phased from 2027: the obligation sits here even where the intrusion, the vendor and the attacker do not.",
+   "socioeconomic": "A name with an NRIC or passport number and a confirmed brokerage relationship is precisely what impersonation scams need, and unlike a password it cannot be rotated — which is why it lands hardest against the move to full NRIC numbers from 1 December."
   },
   {
-   "headline": "SIA PUTS ANOTHER S$1.2 BILLION INTO AIR INDIA AND ITS SHARES FALL",
+   "headline": "SINGAPORE SELLS VIETNAM A SECOND-GENERATION INDUSTRIAL PARK AFTER THIRTY YEARS OF THE FIRST",
    "breaking": false,
    "summary": [
-    "Singapore Airlines' board approved an investment of up to 87 billion rupees (S$1.21 billion) in Air India to hold its 25.1 per cent stake through a new fundraising, of which S$1.04 billion is the minimum needed to avoid dilution. The round is part of a plan to raise up to S$4.2 billion from Air India's two shareholders, SIA and Tata Sons. SIA said that even if it invests the full amount before its financial year ends on 31 March 2027 it expects no material effect on earnings or net tangible assets per share.",
-    "Air India lost S$3 billion (US$2.33 billion) in the financial year to March, and SIA's cumulative cash investment stands at S$988.9 million. Reports of the market reaction differ, from a fall of about 3 per cent at the open to 5.3 per cent over Wednesday. Temasek, SIA's majority shareholder, endorsed the strategy in August."
+    "Prime Minister Lawrence Wong was in Ho Chi Minh City on Thursday for the 30th anniversary of the Vietnam-Singapore Industrial Park and the third Singapore-Vietnam Annual Leaders' Meeting, co-chaired with Prime Minister Le Minh Hung. He put VSIP's record at more than 1,000 companies, US$32 billion (S$41 billion) of cumulative investment and more than a million jobs, across more than 30 projects in 19 provinces, with General Secretary To Lam aiming for at least one in each of Vietnam's 34 provinces and four more launched during his May state visit to Singapore. The network began as a Sembcorp Industries joint venture with the state-owned Becamex in Binh Duong, two years after Goh Chok Tong's 1994 visit raised the idea.",
+    "Wong backed VSIP 2.0 — smart infrastructure, data connectivity and sustainable urban development aimed at advanced manufacturing and the digital economy — and Becamex and A*STAR have set up a Vietnam Advanced Manufacturing Research Centre. The leaders reviewed the plan of action under last year's Comprehensive Strategic Partnership, Singapore's first with an ASEAN member state, now extending into energy connectivity, technology, agrifood and skills. No new agreements were announced. Wong travels to Ipoh on Friday for the Malaysia-Singapore Leaders' Retreat."
    ],
-   "geopolitical": "Doubling the cash in a loss-making Indian carrier keeps Singapore's aviation position inside the fastest-growing large market rather than competing with it for transfer traffic through Changi.",
-   "socioeconomic": "The outlay exceeds everything SIA has put into Air India to date, and shareholders marked the stock down because the turnaround now needs more capital than the original deal assumed."
+   "geopolitical": "A park franchise in 19 of 34 provinces is the most durable instrument Singapore carries into its ASEAN chairmanship on 1 January, because it is embedded in another member state's industrial policy rather than dependent on a consensus Singapore must win each time.",
+   "socioeconomic": "The parks sit on the wrong side of the tariff line: USTR has proposed 35 per cent on Vietnam against 20 on Singapore, so Singapore-built capacity serving America from Vietnamese soil carries the higher rate, and VSIP 2.0 bets the quality premium survives it."
   },
   {
-   "headline": "THE GOVERNMENT KEEPS PRIVATE HOUSING LAND AT A HIGH LEVEL FOR EARLY 2027",
+   "headline": "HDB WILL UPGRADE THE SAME FLAT TWICE",
    "breaking": false,
    "summary": [
-    "The Ministry of National Development will release sites for about 4,760 private homes on the Confirmed List of the first-half 2027 Government Land Sales programme, with a further 4,440 units on the Reserve List for developers to trigger, for a total of 9,200 units that matches the second half of 2026. The Confirmed List supply is about 50 per cent above the 2021 to 2023 average of roughly 3,190 units.",
-    "Executive condominium supply falls to 650 units from 735, with a single EC site at Upper Changi Link to be tendered after the tighter EC rules of May 2026, and prime-district supply drops to 455 units from 720. Including private redevelopment, the pipeline to be completed over the next four to five years rises to around 63,000 units."
+    "Flats aged about 60 to 70 years will qualify for a second round of comprehensive upgrading under HIP 2, the Housing Board announced, extending a programme that has so far given each block one pass. The works go deeper than the first round: checks and repairs to spalling concrete, windows, gas risers and pipes, microwave scanning after positive trials to find subsurface hollowness in kitchen and toilet floors and walls, and corrosion-resistant repairs. Town councils will handle common areas such as corridors and void decks.",
+    "Essential improvements are fully government-funded. Optional items carry a co-payment of about S$1,000 for a one- to three-room flat taking the full range, rising to about S$2,500 for an executive flat. The first batch of blocks will be named in 2027, chosen on block age, time since the last upgrading and a spread across the island; MND and HDB are still studying the polling structure by which residents vote on it."
    ],
-   "geopolitical": "Holding supply steady while the Iran war keeps construction and financing costs elevated is a statement that Singapore will not let an external shock set its housing pipeline.",
-   "socioeconomic": "A 63,000-unit pipeline is the clearest signal available that completions, not demand curbs, are meant to hold prices, while the cuts to EC and prime-district land squeeze the two segments buyers compete hardest for."
-  },
-  {
-   "headline": "A S$433 MILLION CONTRACT STARTS THE TUNNELS TO TERMINAL 5",
-   "breaking": false,
-   "summary": [
-    "The LTA awarded a S$433.14 million design-and-build contract to Shanghai Tunnel Engineering (Singapore) for twin tunnels of about 3.5km each between Sungei Bedok and the future Changi Airport Terminal 5 station, together with an escape and ventilation shaft and its facility building. Work starts in the second quarter of 2027, and passenger service is expected in the mid-2030s with T5 itself.",
-    "The 14km Thomson-East Coast Line extension will add interchanges at Expo and Tanah Merah. The LTA says this is its first contract under a collaborative framework that shares cost savings and overruns between client and contractor, with the lessons meant to shape later projects."
-   ],
-   "geopolitical": "Fixing the rail connection a decade before the terminal opens commits Singapore to the T5 timetable at a point when competing hubs are still revising theirs.",
-   "socioeconomic": "Sharing overruns rather than pricing them into a fixed bid changes who carries construction-cost risk on public infrastructure, and this contract is the test case for every tender that follows."
+   "geopolitical": "A second state-funded overhaul at 60 to 70 years commits the government to carrying flats to the end of a 99-year lease in liveable condition — the practical answer to the question SERS was once expected to settle, and an obligation no later administration withdraws easily.",
+   "socioeconomic": "Households in the oldest blocks are least able to commission spalling-concrete or window repairs themselves, so moving those works to the state's bill is a transfer aimed at elderly residents ageing in place, with the co-payment set low enough not to deter the poll."
   }
  ],
  "word": {
-  "word": "metastasise",
-  "pos": "verb",
-  "pronunciation": "muh-TAS-tuh-size",
-  "definition": "Of a disease, to spread from its original site to distant parts of the body; of a conflict or problem, to spread beyond the place it began and take root elsewhere.",
-  "etymology": "From Greek metastasis, a removal or change of position, from meta-, across, and stasis, a standing. Medicine borrowed it in the 19th century for cancer spreading through the body, and the political use follows that image rather than the older sense of mere movement.",
-  "example": "Rubio told NATO's foreign ministers that the war in Ukraine is metastasising across Europe, pointing to missiles and drones crossing allied borders on the day a Russian drone landed at the German embassy in Kyiv."
+  "word": "palinode",
+  "pos": "noun",
+  "pronunciation": "PAL-in-ode",
+  "definition": "A statement retracting or recanting something the same person said earlier; originally a poem written to take back the sentiment of an earlier one.",
+  "etymology": "From Greek palinoidia, from palin, again, and oide, song — literally a singing-again. It entered English in the sixteenth century through Late Latin palinodia, naming the formal act of unsaying rather than a simple admission of error.",
+  "example": "Jensen Huang's palinode to the Senate Banking Committee — that Nvidia's chips had after all been smuggled into China inside complete computers — undid months of denial, and his own general counsel contradicted the rest of it that afternoon."
  }
 }
