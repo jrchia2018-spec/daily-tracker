@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T07:30:00+08:00",
+ "coverage": {
+  "from": "2026-12-04T07:00:00+08:00",
+  "to": "2026-12-05T07:00:00+08:00",
+  "label": "Friday 4 December 2026, 0700 SGT → Saturday 5 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "NVIDIA TELLS THE SEC ITS OWN AUDIT CAN NO LONGER BE RELIED ON",
+   "breaking": true,
+   "summary": [
+    "Nvidia told the Securities and Exchange Commission on Friday that it is investigating chief executive Jensen Huang over conflicts of interest, is delaying its next quarterly report, and that its auditor's report in February's annual accounts \"can no longer be relied upon\". Senior management failed to report relationships as its code of conduct and conflict-of-interest policy require; details of certain relationships never reached senior financial and accounting executives or the disclosure committee in time for them to weigh the accounting consequences; leadership \"failed to set an appropriate tone at the top\". It also needs more time to re-examine whether shipments intended for Taiwan complied with American export rules, and to review earlier disclosures after this week's hearings.",
+    "Trump stood by him — \"Nvidia is all about Jensen, it's all about him\" — saying he had seen no evidence of criminal conduct and \"I'd like to see the hearings end\", a day after Republican senators savaged Huang, Pete Ricketts telling him \"you don't have credibility here, I don't believe a single word that you say\". Nvidia fell 7.8 per cent and 2 per cent more after hours. The S&P 500 lost 1.47 per cent to 7,297.07, the Nasdaq 2.37 per cent to 24,186.78, the Dow 0.77 per cent to 50,760.79; the PHLX chip index dropped 6.4 per cent, still up 32 per cent this year, Oracle fell 9.5 per cent to a three-year low after a Wall Street Journal report that OpenAI is behind its fourth-quarter revenue targets, and CoreWeave, Nebius and IREN each lost over 11 per cent."
+   ],
+   "geopolitical": "The Taiwan-shipment review opens a compliance front Nvidia does not get to settle: an export question put in writing to its own regulator is harder to answer with a White House endorsement than a hearing is.",
+   "socioeconomic": "Withdrawing reliance on a signed audit is an accounting event, not a reputational one, and every index fund holding the S&P 500's largest weight now carries restatement risk it had not priced."
+  },
+  {
+   "headline": "AMERICA SHED JOBS IN NOVEMBER AND THE FED IS STILL EXPECTED TO RAISE RATES",
+   "breaking": true,
+   "summary": [
+    "The United States lost 6,000 jobs in November against expectations of about 90,000 gained, the Bureau of Labor Statistics said on Friday, the second monthly contraction since July. Revisions took 78,000 off the two preceding months: October's gain fell from 165,000 to 144,000 and September's from 60,000 to 3,000. Unemployment nonetheless fell to 4.0 per cent from 4.1, because the labour force shrank by 178,000 and participation slipped to 61.8 per cent from 61.9. Retail and hospitality cut jobs; healthcare and social assistance supplied most of the growth, with small gains in manufacturing and construction helped by data-centre building. \"It was no-hire November,\" said Heather Long of Navy Federal Credit Union.",
+    "Annual wage growth slipped to 3 per cent while inflation, pushed back to 2022 levels by war-driven energy costs, runs nearer 4; pay has trailed prices since April. Markets still expect the Federal Reserve to raise rates a quarter point on 9 December, but traders cut their bets on further increases through 2027: \"rather than raising rates at every meeting, it may choose to skip a meeting or two,\" said Chris Zaccarelli of Northlight Asset Management. Consumer sentiment improved again in December on a separate survey."
+   ],
+   "geopolitical": "This is the Strait of Hormuz arriving in American mortgage rates: the Fed is tightening into a shrinking labour market because the inflation it is fighting comes from a blockade it does not control.",
+   "socioeconomic": "An unemployment rate that falls because people stop looking is not an improvement, and households face the same arithmetic from the other side — wages up 3 per cent, prices up 4."
+  },
+  {
+   "headline": "THE STRAIT'S WAR REACHES A SHIP AT ANCHOR WHILE TEHRAN HOSTS A SUMMIT",
+   "breaking": true,
+   "summary": [
+    "British maritime authorities reported an engine-room fire aboard a tanker about nine nautical miles east of Fujairah on Friday and reclassified it as an attack after confirming an unidentified projectile caused it. The security firm Vanguard said three crew of the Panamanian-flagged vessel were injured and evacuated and that the fire began while she lay at anchor; no hull was named and no environmental damage reported. A ship struck at rest in an Emirati anchorage widens a campaign fought so far against vessels in transit. The Revolutionary Guard separately claimed three tankers hit mines overnight in the strait, with no alert issued and no vessel identified, while American forces destroyed a second Iranian mine-laying unmanned surface vessel in a week, launched on 3 December from Iran's central coast, and maintain the main lanes are mine-free with 163 ships redirected.",
+    "Masoud Pezeshkian hosted the 18th Economic Cooperation Organisation summit in Tehran, ten months into the war, calling for collective cooperation against sanctions and security threats and urging the nine other members to act on a Tehran declaration. Pakistan's prime minister Shehbaz Sharif used it to renew his offer to host American-Iranian talks — \"we once again offer our brotherly country, Iran, and, of course, the United States, to come to Islamabad\" — and Pezeshkian welcomed the effort. Brent eased, quoted between US$90.44 and US$92.27 in differing intraday accounts against Thursday's close of US$92.94, analysts citing Gulf export flows recovering towards pre-war levels."
+   ],
+   "geopolitical": "Islamabad is the only live channel left, with Trump saying he is not seeking an agreement and Washington having rejected the UN's enrichment-for-navigation formula; that ten states convened in Tehran at all answers the claim that Iran is isolated.",
+   "socioeconomic": "War-risk cover was priced on the transit, and an attack at anchor off Fujairah extends it to the anchorages either side of the strait, where the tonnage waiting out the blockade actually sits."
+  },
+  {
+   "headline": "TAIWAN'S CHIPMAKER PUTS ANOTHER US$100 BILLION INTO ARIZONA",
+   "breaking": false,
+   "summary": [
+    "TSMC's chief executive C.C. Wei announced an additional US$100bn (S$128bn) of American investment on Friday at the groundbreaking of the fifth phase of the company's Phoenix campus, with Trump in attendance. That lifts its planned United States spending to US$365bn (S$467bn) from the US$265bn reached with a US$100bn expansion agreed in July, and no timetable was given for the new money. Wei put the campus at 18,000 direct jobs with TSMC, about 20,000 indirect and roughly 40,000 in construction.",
+    "TSMC said in October it was assessing expansion beyond Arizona, with Texas the leading candidate, after large American customers asked it to add local capacity. Its advanced plants in Taiwan still make the processors the rest of the industry designs, Nvidia's included."
+   ],
+   "geopolitical": "Taiwan's deterrent rests partly on the argument that nobody can afford to break its fabs, and each Phoenix phase moves a slice of that leverage onto American soil — voluntarily, under no treaty at all.",
+   "socioeconomic": "One desert metropolis is becoming the second home of leading-edge logic, with the water, power and labour that implies; the jobs figures are the inducement and the concentration risk is the bill."
+  },
+  {
+   "headline": "AI AGENTS BECOME THE ROUTE INTO AMERICAN GOVERNMENT NETWORKS",
+   "breaking": false,
+   "summary": [
+    "American officials believe hackers tied to China used Artex — an open-source artificial-intelligence framework built for cyberdefence and adapted for attack, named by Canada's Cyber Centre on 2 December — to breach an unclassified intelligence-analysis system used by the CIA, the FBI's National Crime Information Center and Agriculture Department systems, the New York Times reported on Friday. How far the intruders got, and what if anything they took, is not known; the attribution is an assessment rather than a finding, and China's embassy called the accusations politically motivated disinformation. The Cybersecurity and Infrastructure Security Agency had warned on 30 November that such tools let attackers automate their work and raise the speed and scale of intrusions.",
+    "DoorDash disclosed this week that intruders used \"AI tools\" to take customers' names, email addresses, telephone numbers and delivery addresses across the United States, Canada, Australia and New Zealand, found in November, with no passwords or payment details involved and no figure for those affected. The Financial Times reported that Anthropic's and OpenAI's own systems sit at or just below level three of the five-level RAND security scale; neither company confirmed it."
+   ],
+   "geopolitical": "Artex is open-source, so the capability now attributed to a state belongs to anyone who downloads it — which weakens attribution and deterrence together, since no government can threaten retaliation over a tool it cannot prove who ran.",
+   "socioeconomic": "Across a federal criminal database, a delivery platform and the labs selling the tools, the assurance standard is nowhere near the capability standard, and in the labs' case the disclosure came through a newspaper."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "A SILO EXPLOSION ON JURONG ISLAND KILLS A WORKER AND HALTS THE BIOMASS LINE",
+   "breaking": true,
+   "summary": [
+    "One of seven people taken to hospital after an explosion and fire in a biomass silo at the Tembusu Multi-Utilities Complex on Jurong Island has died, the Manpower Ministry said on Friday. He was 24 and was carried out unconscious; five others aged 25 to 60 remain in hospital in stable condition and one has been discharged. The blast at 20 Tembusu Crescent, reported to police and the civil defence force at 3.05am on 3 December, dislodged the silo cover, and police do not suspect foul play. The fire is contained but deep-seated, and the civil defence force expects a prolonged damping-down with two water monitors to stop it rekindling.",
+    "The occupier is TP Utilities, a subsidiary of Tuas Power, which confirmed on Friday that all biomass-related work at the complex has stopped and that its own emergency team acted before the civil defence force arrived. The ministry, which is investigating, ordered that halt and restated that employers and occupiers handling combustible materials must assess fire and explosion risks. The man who died worked for China International Water and Electric Corporation (S), which is not unionised; the injured work for it and for Tuas Power Generation, and the Union of Power and Gas Employees is assisting."
+   ],
+   "geopolitical": "Biomass is part of how Singapore means to take coal and some gas out of a power system running almost wholly on imported fuel, so a fatal explosion in that fuel chain is a cost the energy transition has to absorb.",
+   "socioeconomic": "The stop-work order reaches an operating utility's fuel line, not a construction site, and it lands on a workforce split between a unionised generator and an unorganised contractor."
+  },
+  {
+   "headline": "PRIVATE PRE-SCHOOL FEES GET A CEILING, AND A GRANT TO MAKE IT HOLD",
+   "breaking": false,
+   "summary": [
+    "The Early Childhood Development Agency announced a Transformation Grant on Friday for private pre-schools outside the anchor and partner operator schemes, running from mid-2027 to the end of 2030. Participating centres will cap monthly full-day childcare fees at S$1,200 from mid-2027, falling to S$600 by 2030, and infant care at S$1,900 falling to S$1,150, all before GST and subsidies; the caps cover Singaporean children, whose enrolment alone counts towards the grant. An operating grant paid monthly on enrolment will defray rent and salaries. Neither the total funding nor per-operator amounts were disclosed, and applications open in early January 2027 for about three weeks.",
+    "The scheme is meant to carry smaller operators towards the next term of the partner operator scheme, which begins in 2031, on lighter requirements than that scheme imposes; joining neither guarantees admission nor obliges it, and operators who do not qualify keep the money if they met the conditions. The number of pre-school operators has fallen from 408 in 2023 to 296 this year, across 1,753 licensed pre-schools as at May. Prime Minister Lawrence Wong said in August that fees at government-supported pre-schools would fall to S$150 a month by 2030, and infant care to S$300."
+   ],
+   "geopolitical": "A country with a total fertility rate of 0.87 is buying down the price of raising a child through the private sector it had been slowly displacing, and the method travels: subsidise the operator, cap the fee, keep the choice.",
+   "socioeconomic": "A family paying S$1,500 a month would pay at most S$1,200 from mid-2027 and S$600 by 2030 — but only if their centre joins, and that ceiling stays four times the S$150 promised at government-supported centres."
+  },
+  {
+   "headline": "A THIRD BREACH IN A WEEK, AND TWO REGULATORS TELLING FIRMS TO MOVE FASTER",
+   "breaking": false,
+   "summary": [
+    "The Catalist-listed co-living operator The Assembly Place said on Friday that an unauthorised party had accessed the website of Campus, its 109-room student hostel of about 426 beds near Joo Chiat, with no NRIC or passport numbers, dates of birth or financial information involved, no evidence of misuse and no sign its properties' systems were touched. It follows UOB Kay Hian, which said on 3 December that trading account numbers, balances, holdings and transaction details of about 82,600 clients may have been exposed, and Azalea Investment Management's breach of about 87,000 users disclosed on 1 December. The Monetary Authority of Singapore has put the financial sector on heightened alert, saying it is working with both firms and warning that attackers using artificial intelligence can strike at greater speed and scale. The mobile provider Zero1 restored its website and app on Friday after more than a week down, reporting a data incident of its own.",
+    "The Cyber Security Agency separately told organisations on Friday to finish migrating to post-quantum encryption ahead of the national deadlines where they can — end-2031 for critical information infrastructure, 2035 for other bodies at risk — while leaving those dates unchanged. It endorsed the American finding that the newly disclosed weaknesses are not an immediate and widespread threat, noting the method Anthropic published on 30 November \"requires far more computational resources than the best-known attacks in the past, which are themselves already far beyond practical computational reach\"."
+   ],
+   "geopolitical": "Singapore is answering a capability shift it cannot influence with timetables rather than prohibitions, holding its own deadlines while telling firms to beat them — the posture available to a centre that regulates users, not developers.",
+   "socioeconomic": "Four incidents in a week hit a brokerage, a fund manager, a telecoms provider and a student hostel, none of them banks: the exposure is identity data accumulating in small firms with no supervisory relationship, just as the public sector moves to treat full NRIC numbers as non-secret."
+  }
+ ],
+ "word": {
+  "word": "fiduciary",
+  "pos": "noun and adjective",
+  "pronunciation": "fih-DOO-shee-air-ee",
+  "definition": "A person or body trusted to act in another's interest rather than their own; as an adjective, of or relating to that duty — the strictest standard of loyalty the law imposes outside the family.",
+  "etymology": "From Latin fiducia, trust, by way of fiduciarius, held in trust. English borrowed it in the seventeenth century for property held on another's behalf, and lawyers later moved it from the thing held to the person holding it.",
+  "example": "Nvidia's filing describes a fiduciary failure in the plainest terms open to a company: relationships unreported under its conflict-of-interest policy, a disclosure committee left in the dark, and a leadership that \"failed to set an appropriate tone at the top\"."
+ }
+}
