@@ -15,3 +15,15 @@ Moved under the ~40 cap on 4 Dec 2026 (oldest-dated first; watch items preserved
 - 28 Nov — RETN must be removed from US networks by 1 January 2027: is the deadline met, does any European regulator act against the same carrier, and what does replacement Europe-Asia transit cost?
 - 28 Nov — The panel has proposed a cooling-off period, a S$30,000 tribunal limit and fining powers for the competition commission: which of the seven recommendations does the government adopt, and is the Consumer Protection (Fair Trading) Act amended in 2027?
 - 28 Nov — Inland ash scattering reached 12 per cent of cremations in 2025 and the price gap to a niche is now S$400: does the share keep rising, and is the 2027 sea-scattering ferry pilot extended?
+
+## Open questions retired 6 Dec 2026
+Moved from the rolling list to hold it near 40 questions; the oldest plain-dated entries.
+- 29 Nov — IMDA has tendered for 170 decoy child accounts with a report due January to March 2027: are the findings published, and do they set the age-assurance duty in the 2027 bill rather than a self-reported compliance regime?
+- 29 Nov — FiWAS caught an atrial-fibrillation episode a 30-second ECG would miss across 10 heart-failure patients and 20 newborns: do the larger NHCS and KKH trials begin, and is the spin-off cleared to sell here before it goes abroad?
+- 30 Nov — Does PP agree a coalition with Vox before the investiture vote, does Vox take ministries or back it from outside, and does the certified count from 4 December still clear 176?
+- 30 Nov — How many Pakistani troops arrive in Saudi Arabia, what are their duties, and is the August trilateral pact formally invoked if Saudi territory is struck again?
+- 30 Nov — Does the Washington Post stand by its Starlink reporting, and does the Pentagon locate the classified report it says it is unaware of?
+- 30 Nov — Does Iraq accept a capacity assessment before the end-March consultant deadline, or does the 6 June 2027 baseline decision slip again?
+- 30 Nov — Do the 36 partner states actually place Swiss orders, and does any Swiss export to a belligerent follow before the amendment takes effect?
+- 30 Nov — Does IMDA or MDDI act on CTi Asia's carriage in Singapore, and does CTi ever reply to CNA Verify?
+- 30 Nov — Does MOH extend front-line psychosomatic screening beyond KKH, and does NUH begin recording the same share?

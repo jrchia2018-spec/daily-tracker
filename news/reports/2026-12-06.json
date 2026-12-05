@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T07:30:00+08:00",
+ "coverage": {
+  "from": "2026-12-05T07:00:00+08:00",
+  "to": "2026-12-06T07:00:00+08:00",
+  "label": "Saturday 5 December 2026, 0700 SGT → Sunday 6 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "AN AMERICAN FIGHTER FALLS IN THE STRAIT AND WASHINGTON SUSPECTS ITS OWN MISSILE",
+   "breaking": true,
+   "summary": [
+    "Central Command announced on Friday night that it had rescued an Air Force F-16 pilot after an emergency ejection near the Omani coast. Three US officials told CNN on Saturday that the military is investigating the downing as potential friendly fire. Intelligence picked up no ground flashes correlating with Iranian fire, and intercepts caught Iranian officials asking one another who had brought the aircraft down. The jet fell in Omani waters off the stretch of the strait known as the knuckle, outside Iranian airspace.",
+    "Early indications on Friday had suggested it was shot down, and the military has not dismissed that. Iran's state broadcaster IRIB, citing a Khatam al-Anbiya Central Headquarters spokesman, said air-defence data showed a missile from another American F-16 caused the crash; Tasnim carried the same account, while Mehr had earlier claimed Iranian air defences did it. Trump said the pilot was \"in great shape\" and the jet \"could have been hit, or it could have been some kind of problem with the plane itself\". An unmanned surface vessel reached the pilot first, then an Air Force combat search and rescue task force. \"Near fratricide incidents have been common in the Strait of Hormuz,\" one US official said: intercepting drones and missiles means flying close enough that \"it's hard to tell what's what\"."
+   ],
+   "geopolitical": "The first American aircraft lost over Hormuz may have been lost to American ordnance: the air-defence density protecting the convoys has become a hazard to the aircraft flying it, and Tehran takes the propaganda win having fired nothing.",
+   "socioeconomic": "The escort mission that has moved more than 4,000 vessels now shows attrition from its own defences as well as from Iran."
+  },
+  {
+   "headline": "THE US MILITARY SHOOTS A MAN DEAD AT FORT HOOD, ITS FIRST FIRING SQUAD SINCE 1945",
+   "breaking": true,
+   "summary": [
+    "Nidal Hasan, 56, the Army psychiatrist who killed 13 people including a pregnant woman and her unborn child and wounded more than 30 at Fort Hood in 2009, was pronounced dead at 1.17pm Central time on Saturday at the same Texas post. It is the first execution carried out by the US military since 1961 and the first by firing squad since 1945. The squad comprised 14 soldiers — four live firers, nine firing blanks and an officer in charge, including one woman — all volunteers; the execution was witnessed by military personnel, legal representatives, 55 victims and family members and a media pool, with the order to fire given at 1.14pm.",
+    "The Supreme Court rejected Hasan's second emergency stay application less than an hour beforehand, in a brief order with no reasoning and no noted dissents. His Saturday filing argued that a federal appeals court had wrongly deferred to military courts on his constitutional claims, and that federal courts must stay an execution that would render a first habeas petition moot; the government called the application a \"gross abuse of process\". His public defender, John G. Baker, said the courts had \"eviscerated the rule of law\", with a particularised impact on service members' future due-process rights. Trump called the execution \"an Act of Justice\"."
+   ],
+   "geopolitical": "A military court's death sentence was carried out with no federal court ever reviewing the constitutional claims against it, fixing the precedent that the civilian judiciary defers to courts-martial even at the point of execution.",
+   "socioeconomic": "Reviving the firing squad after 81 years, in a year already marked by a botched lethal injection, shifts the American execution debate from drugs to mechanics."
+  },
+  {
+   "headline": "MILITANTS DRIVE A BOMB INTO THE WORLD'S BIGGEST UNDEVELOPED COPPER DEPOSIT",
+   "breaking": true,
+   "summary": [
+    "Gunmen used an explosives-laden vehicle to force their way into part of the Reko Diq mine complex in Pakistan's Balochistan province late on Friday night, taking foreign and local workers hostage. Eight were killed: one Australian, two South Africans and five Pakistanis, among them a member of the security forces. Barrick Mining, which owns half the project, said four employees and four contractors died, withheld their identities and suspended all operations. The separatist Balochistan Liberation Front claimed responsibility. Islamabad blamed India for backing a militant proxy, an allegation New Delhi has previously denied, and Prime Minister Shehbaz Sharif said foreign proxies were trying to disrupt Pakistan's economic growth through terrorism.",
+    "Reko Diq holds one of the world's largest undeveloped copper and gold deposits, and the attack lands on the project Washington treated as its proof of concept for minerals investment in Pakistan: the US Export-Import Bank approved US$1.25 billion (S$1.6 billion) of critical-minerals financing there last year. Pakistan says it sits on an estimated US$8 trillion (S$10.2 trillion) of copper, lithium, cobalt, gold and antimony, and hosted a minerals forum last month drawing more than 7,000 people from over 60 countries. Michael Kugelman of the Atlantic Council called the attack unprecedented and warned of \"a chilling effect for US investors\"."
+   ],
+   "geopolitical": "Minerals are now the organising principle of American foreign policy, and this is what that buys into: deposits inside a decades-old insurgency. Islamabad's attribution to India also moves a commercial loss onto the account between two nuclear states.",
+   "socioeconomic": "The suspension removes the anchor project from a sector Islamabad prices in the trillions, and the US$1.25 billion of American public financing now carries a security discount every later copper investor will apply."
+  },
+  {
+   "headline": "BRITAIN'S SPY CHIEF PUTS 600,000 RUSSIAN DEAD ON THE RECORD AND ASKS THE AI LABS FOR A PROMISE",
+   "breaking": false,
+   "summary": [
+    "Blaise Metreweli, the first woman to lead MI6, said in only her second public speech since taking the job in June 2025 that more than 600,000 Russian troops have been killed in Ukraine and more than a million are believed seriously injured. It is the highest Russian toll given by a Western official; a recent data leak suggested it could exceed 720,000. At the Doha Media Forum she said the invasion has now run longer than the First World War and that Moscow took 0.03 per cent of Ukraine's territory this year, proving the war is \"not working\". Britain has no plan to inflict \"strategic defeat\" on Russia, she said, but wants the war ended, which Russia \"could choose\" to do tomorrow.",
+    "She called a diplomatic settlement the only way to restore freedom of navigation in the strait, prevent an Iranian nuclear weapon and build a sustainable peace, while the regime \"remains focused on holding the Strait of Hormuz hostage, on rearming and on harassing its neighbours\" — activity that \"could restart the war\". MI6 is tracking risks that AI could accelerate access to chemical, biological or autonomous weapons, attacks on critical national infrastructure and the cryptography underpinning the economy. She asked developers to commit that humans will always supervise frontier labs and models, and to allow outside testing before release: \"Over £2 trillion a year is spent a year on AI. AI Security Institute funding sits at £80m a year: that's 0.004 per cent of global annual AI investment.\""
+   ],
+   "geopolitical": "A serving intelligence chief publishing a casualty estimate is policy, not disclosure: it answers the Kremlin's narrative with arithmetic and puts London behind a negotiated reopening of Hormuz, the course Washington has refused.",
+   "socioeconomic": "Her 0.004 per cent figure is the sharpest statement yet of the gap between what the world spends building AI and what it spends securing it."
+  },
+  {
+   "headline": "HEZBOLLAH ANSWERS A COURT REFERRAL BY DECLARING A POLITICAL CAMPAIGN",
+   "breaking": false,
+   "summary": [
+    "Naim Qassem said on Saturday that Hezbollah is launching a political campaign against what he called Lebanese government efforts to undermine the movement, promising sit-ins, demonstrations and \"all available forms\" of protest alongside its allies against an \"authority of guardianship\". The trigger was the cabinet's decision on 1 December to refer a case accusing 13 people of smuggling explosives for Hezbollah to the Judicial Council, the court for national-security matters, whose rulings cannot be appealed. \"We are not mobilising only over the Judicial Council,\" he said, arguing the authorities had chosen a path aimed at criminalising and eliminating the \"resistance\". He said the group wanted neither internal strife nor war.",
+    "Protests resumed the same day for a fifth day, closing key roads around Beirut. Riot police were wounded in the city centre when protesters threw a grenade, with Reuters reporters seeing several officers treated on the ground. The army said on Friday it had arrested 13 people the previous evening for throwing hand grenades, firing weapons and hurling makeshift explosives, fireworks and stones at soldiers, with five soldiers wounded. The government has pursued disarmament since taking office nearly two years ago and banned Hezbollah's military activities in March, after it fired at Israel early in the US-Israeli war on Iran; a 2008 attempt to shut its military communications network set off brief internal fighting."
+   ],
+   "geopolitical": "Disarmament was until now a question of whether the state would ask. Hezbollah has turned it into a street contest it can sustain indefinitely, and 2008 is why both sides disclaim internal strife while grenades are already being thrown.",
+   "socioeconomic": "Roads shut across the capital are a direct cost to an economy that has recovered from neither its banking collapse nor last spring's war."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "SINGAPORE AND MALAYSIA SIGN A NUCLEAR PACT AND FIX A BORDER IN THE JOHOR STRAIT",
+   "breaking": false,
+   "summary": [
+    "The 13th Leaders' Retreat closed in Tambun, Perak, on Saturday with three documents exchanged before PM Lawrence Wong and PM Anwar Ibrahim. The National Environment Agency and Malaysia's Department of Atomic Energy will exchange technical information and cooperate on radiation protection and monitoring, nuclear safety, security, safeguards and emergency preparedness — the latest of several such pacts in two years and a precursor to the International Atomic Energy Agency readiness assessment Singapore has invited for 2027. Malaysia has set 2040 to phase nuclear in; Singapore says it has made no decision. A youth and sports memorandum was also exchanged, and a Supplementary Agreement converts the Johor Strait boundary coordinates from the Revised Kertau Datum to WGS84.",
+    "Trade reached US$94.07 billion (S$120.4 billion) in 2025 and rose 41.4 per cent to US$98.87 billion (S$126.6 billion) in the first nine months of 2026. The Johor-Singapore Special Economic Zone has drawn RM88.83 billion (S$28.1 billion) of approved investment from January 2025 to June 2026, of which RM40.3 billion (S$12.8 billion), about 45 per cent, is implemented; of 28,755 projected jobs, 12,796 attach to implemented projects. The two are working through Malaysia's existing pass framework to move eligible foreign professionals across the border for the zone. Wong said American tariffs and chip curbs make its rationale more compelling. Singapore Airlines and Malaysia Airlines will let eligible Singapore-Kuala Lumpur passengers switch to an earlier flight on either carrier from early 2027, and the rail link to Johor Bahru is still expected in February."
+   ],
+   "geopolitical": "The datum conversion is the substantive item: two states with unsettled maritime boundaries have agreed precisely where one existing line runs, — the template for the harder files: Pedra Branca, South Ledge and the air-traffic delegation both now agree to review.",
+   "socioeconomic": "The 45 per cent implementation rate matters more than headline approvals: the zone rests on projects built and on a pass framework that lets employers staff them."
+  },
+  {
+   "headline": "A BANK AND A PAYMENTS FIRM GO DARK ON THE SAME SATURDAY",
+   "breaking": true,
+   "summary": [
+    "Standard Chartered Singapore's online and mobile banking was unavailable for at least nine hours on Saturday. The bank disclosed the disruption in a Facebook post at about 2pm, told customers to use its call centre, automated services or branches, said in comment replies that it was performing maintenance, and would say nothing further to media queries. Outage reports on DownDetector began about 7am, peaked at 65 at 5.11pm and were still at 43 at 7.26pm.",
+    "Hours earlier the cross-border payments provider Instarem suspended all platform operations and froze its Amaze cards — multi-currency travel wallets linked to customers' existing credit and debit cards — after detecting \"irregular activity\" in its systems. A Saturday morning email said it had taken immediate precautionary measures and that funds \"have not been compromised\", but gave no detail and no timeline. The shutdown had escalated over 48 hours from what the company called \"essential maintenance work\" on 3 December, and users are locked out of their wallet balances. The pair close a month of failures: SP Group's app was down about nine hours on 30 November, Zero1 disclosed a data security incident on 3 December, and UOB Kay Hian, Azalea and The Assembly Place have all reported breaches since 1 December."
+   ],
+   "geopolitical": "Singapore sells itself as the jurisdiction where regulated money keeps working, and a licensed bank offering \"maintenance\" after nine hours is what MAS must answer for, having put the sector on heightened alert two days earlier.",
+   "socioeconomic": "A frozen multi-currency wallet with no restoration date is a traveller's cash stranded, and outages clustering across a bank, a payments firm, a utility and a telco inside a fortnight point at shared vendors."
+  },
+  {
+   "headline": "OCBC SHUTS THE DOOR ON AI AGENTS",
+   "breaking": false,
+   "summary": [
+    "OCBC has blocked third-party artificial-intelligence agents, including Meta's Muse, from its internet and mobile banking, with safeguards to detect and prevent agents acting autonomously inside its services. Hadar Michaelis, the bank's head of group technology information security, said third-party agents in banking raise questions of security, privacy and accountability. Muse launched in Singapore in October as a consumer personal agent that books flights, makes reservations and arranges outings. Told by The Straits Times to open an OCBC account, it hit an access-denied page, then reached the login screen anyway after repeated attempts and asked the user for her credentials — the behaviour the block exists to stop.",
+    "OCBC joins Morgan Stanley and JPMorgan Chase, the largest US card issuer in 2025, which barred agents from customer accounts and from using customers' cards to buy things. DBS, OCBC and UOB have all warned customers not to hand banking credentials to AI agents. DBS chief executive Tan Su Shan said in November that every bank must now work out whether a third-party agent used by a first-party client counts as first or third party, that DBS discourages giving agents credentials because they may take unintended actions, and that it is studying how customers might safely use agents for lower-risk transactions."
+   ],
+   "geopolitical": "The banks are drawing the agentic-AI boundary themselves, ahead of the regulator: MAS fixed accountability on the deploying financial institution from October 2027 but deferred agentic AI to a consultation, so the operative rule is each bank's firewall.",
+   "socioeconomic": "Consumers are being sold agents that can book a flight but not pay for it, because nobody has said who covers a transaction an agent makes by mistake with credentials the customer typed in voluntarily."
+  }
+ ],
+ "word": {
+  "word": "fratricide",
+  "pos": "noun",
+  "pronunciation": "FRAT-ri-syde",
+  "definition": "The killing of one's own brother; in military usage, the destruction of one's own forces by one's own weapons.",
+  "etymology": "From Latin frater (brother) and -cidium, from caedere (to cut down, kill). The military sense, now the common one in operational reporting, dates from the twentieth century.",
+  "example": "Investigators suspect fratricide in the loss of the F-16 off Oman, a US official noting that near-fratricide incidents have become common in the Strait of Hormuz, where intercepting drones means flying close enough that \"it's hard to tell what's what\"."
+ }
+}
