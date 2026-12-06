@@ -27,3 +27,15 @@ Moved from the rolling list to hold it near 40 questions; the oldest plain-dated
 - 30 Nov — Do the 36 partner states actually place Swiss orders, and does any Swiss export to a belligerent follow before the amendment takes effect?
 - 30 Nov — Does IMDA or MDDI act on CTi Asia's carriage in Singapore, and does CTi ever reply to CNA Verify?
 - 30 Nov — Does MOH extend front-line psychosomatic screening beyond KKH, and does NUH begin recording the same share?
+
+## Questions retired 7 Dec 2026
+- answered 7 Dec: Eisenkot informed Herzog on 6 December that he had formed a government, a 47-seat minority one, before the mandate lapsed; the conscription question moves to the new 7 Dec entry. 5 Dec (first asked 5 Nov) — Eisenkot says he hopes to have a government within a week, with United Torah Judaism reported offered committee chairs, a legislative veto, suspended draft-evader arrests and a Torah-study Basic Law his own legal adviser is said to call absurd: is a government sworn in before 6 December or its 14-day extension, and does the conscription exemption survive the coalition it buys?
+- answered 7 Dec: CENTCOM attributed the loss to incorrect targeting by another US aircraft; the posture question is re-asked under 7 Dec. 6 Dec — An F-16 has been lost in the strait and three US officials call friendly fire the leading explanation: is a finding published and the loss attributed, and does the escort mission's air-defence posture change?
+- Moved on 7 Dec to hold the list to about 40 after eight were added (oldest-dated first):
+  - 1 Dec — The ISF pilot is limited to disarming Hamas and based in Israeli-held Rafah: do Moroccan, Kosovan and Albanian troops deploy in January, and does the mandate widen to the aid, policing and border tasks the 2025 resolution ordered?
+  - 1 Dec — The court holds jurisdiction over a state that left the Rome Statute in 2019: does Manila cooperate with the trial, and does any other withdrawn state face a case on the same reasoning?
+  - 1 Dec — Ivonescimab beat pembrolizumab on progression-free survival but not yet on overall survival: does the non-squamous cohort read out the same way, and does the FDA accept PFS alone two weeks after refusing the drug for want of a survival benefit?
+  - 1 Dec — SCIS holds academic autonomy under a board guided by the Mufti and MUIS: how is that autonomy bounded against MUIS oversight, and does the 2028 intake hold at up to 60 students?
+  - 2 Dec — Guterres has proposed limited Iranian enrichment for restored free navigation and Trump has refused outright: does anyone pick the formula up after Guterres leaves, and does the Security Council name a successor by 31 December?
+  - 2 Dec — Helberg has asked Singapore to set the standard for trusted AI data centres, on who may use a chip remotely rather than where it sits: does MDDI or IMDA publish such a standard, and is it accepted in place of a trusted-access carve-out?
+

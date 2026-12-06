@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T07:30:00+08:00",
+ "coverage": {
+  "from": "2026-12-06T07:00:00+08:00",
+  "to": "2026-12-07T07:00:00+08:00",
+  "label": "Sunday 6 December 2026, 0700 SGT → Monday 7 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "EISENKOT TELLS HERZOG HE HAS A GOVERNMENT, AND IT IS FOURTEEN SEATS SHORT OF A MAJORITY",
+   "breaking": true,
+   "summary": [
+    "Gadi Eisenkot informed Israel's president on Sunday that he has formed a government, hours before his mandate from the 27 October election lapsed. It is a minority government: 47 seats held by his centre-right Yashar party and its allies in a 120-seat Knesset, with no agreement yet from United Torah Judaism. A confidence vote must be held within a week and needs only more votes for than against, which most of the 19 members of Israel's Arab-led parties are expected to supply from outside the cabinet. Both Arab parties congratulated him; Likud said he had chosen a government backed by Israel's enemies.",
+    "\"We have no choice but to form a new government first — an emergency government — and then continue negotiations to broaden it,\" Eisenkot said, having stated on Friday that he will call another election if he cannot widen it in office. Yashar is set to match Likud's 27 seats by absorbing a smaller allied faction. Eisenkot, 66, has pledged to curb settler violence, to work with the American postwar Gaza plan, and sees no imminent need to resume strikes on Iran."
+   ],
+   "geopolitical": "The consequence is for Iran: Netanyahu spent the past fortnight pressing Eisenkot to endorse a new strike, and a prime minister who calls the case not urgent removes Israel's most insistent voice for widening the war just as Washington weighs statutory limits on its own operations.",
+   "socioeconomic": "A government that survives on votes it cannot whip will struggle to pass a budget, so the conscription exemption, settlement spending and the aid memorandum lapsing on 31 December all become hostage to parties holding no ministries — and Eisenkot has already named a fresh election as his alternative."
+  },
+  {
+   "headline": "CENTCOM NAMES ITS OWN PILOT AS THE CAUSE WHILE CONGRESS BARGAINS OVER FENCING THE WAR",
+   "breaking": true,
+   "summary": [
+    "Central Command said on Sunday that early assessments indicate the F-16 lost near the Strait of Hormuz on Friday went down after \"incorrect targeting by another US aircraft\", confirming as a finding what three officials had given a day earlier as the leading suspicion. The incident, it said, \"occurred in a highly dynamic operating environment and followed multiple IRGC-initiated aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz\".",
+    "In Washington, senior Republicans are in talks with Democrats and White House officials to limit funding for offensive operations in Iran in exchange for tens of billions more for a Pentagon that has asked all year for munitions replenishment. Senate Majority Leader John Thune called it fencing off the war's money and \"the best way right now to get defense money\"; Senator Katie Britt said offensive capabilities are what is being discussed, and Senator Chris Coons would trade interceptors and counter-drone money for a constraint written into statute. House Majority Leader Steve Scalise wants a party-line Pentagon bill instead and said only that he has not supported restrictions before; one Republican called any limit a rhetorical win, since the administration could label continuing operations defensive."
+   ],
+   "geopolitical": "A finding that American aircraft shot down an American jet while intercepting Iranian drones concedes that the escort mission is now dangerous to its own crews, which is the strongest practical argument yet for the navigation settlement both London and the UN have urged.",
+   "socioeconomic": "The bargain is the only thing standing between Congress and a shutdown on 11 December: Democrats will not fund the government without Iran restrictions, Republicans cannot fund the Pentagon without Democratic votes, and both lose the chance once the Democratic majorities are sworn in next month."
+  },
+  {
+   "headline": "ISRAEL KILLS THE FIFTH HEAD OF HAMAS'S MILITARY WING, AND SIX PEOPLE WITH HIM",
+   "breaking": true,
+   "summary": [
+    "An overnight Israeli strike on an apartment in Gaza City killed Nafez Sabih, head of Hamas's military wing, the Israeli military said on Sunday. Netanyahu and Defence Minister Israel Katz called him the fifth holder of that post killed since October 2023, successor to Mohammed Odeh and Izz al-Din al-Haddad within the past few months, and vowed military pressure until Hamas is removed from Gaza.",
+    "Gaza's health ministry put the toll at six killed, two of them children, and 12 wounded. Israel said three other commanders died in the same strike, naming Malek Shubair, head of Hamas's military oversight body, and Mustafa Ammar, who ran Sabih's office; none of the Israeli claims could be independently verified. The strike came despite the ceasefire in place since October 2025, and while the American-chaired Board of Peace is trying to advance Hamas's disarmament and an Israeli withdrawal."
+   ],
+   "geopolitical": "Killing a fifth military chief in two years has not produced disarmament and keeps removing the interlocutor the disarmament plan requires, which makes the Board of Peace's negotiation harder just as an incoming Israeli government promises to cooperate with it.",
+   "socioeconomic": "Two children among six dead in a residential block, under a ceasefire more than a year old, is the kind of toll that keeps troop-contributing states hesitant about the stabilisation force whose pilot deployment is due in January."
+  },
+  {
+   "headline": "A HOUTHI DRONE PUTS A HOLE IN THE TOWER THAT ANNOUNCED SAUDI ARABIA'S TRANSFORMATION",
+   "breaking": true,
+   "summary": [
+    "Yemen's Houthis struck Al Faisaliah Tower in central Riyadh with a drone on Sunday, the first direct hit on the kingdom's first skyscraper and the second attack on a Riyadh high-rise in days. A blast was heard across the city centre, police let only ambulances near, and the state news agency published an image showing damage to one side. Coalition spokesman Turki al-Malki said there were no injuries. Houthi spokesman Yahya Saree said the \"precise targeting operation against the Al Faisaliah Tower in the enemy Saudi capital\" answered Saudi strikes in Yemen; the GCC's secretary-general condemned it as terrorism.",
+    "The group had threatened the tower and Aramco's Riyadh operations centre on Saturday if the kingdom carried out its warning to strike Sanaa, where the coalition had ordered a fuel depot evacuated; work-from-home measures were already in place at the tower for the week. The coalition said it shot down a ballistic missile aimed at Riyadh on Saturday. Debris from an intercepted missile tore through upper floors of Taawanyah Tower in Al-Olaya days earlier, injuring four, and the 385m Public Investment Fund Tower was hit several times last month."
+   ],
+   "geopolitical": "Riyadh's air defences are failing often enough inside the capital that the kingdom's own threatened strike on Sanaa has become a decision about whether it can absorb the reply — the first time in this war that Saudi escalation has been visibly constrained by its cities rather than its forces.",
+   "socioeconomic": "Vision 2030 was a bet on foreign money and visitors: with most of the winter's events cancelled including the flagship investment conference, flights curtailed at Riyadh's airport since October's attacks and offices telling staff to stay home, the damage is to the proposition, not the masonry."
+  },
+  {
+   "headline": "A WEAPON IN ORBIT SHOOTS DOWN A MISSILE, AND THE ADMIRAL CALLS THE VEIL LIFTED",
+   "breaking": false,
+   "summary": [
+    "China has used a weapon in space to intercept a missile launched from earth, the first such test by any country, Admiral Samuel J. Paparo Jr., head of US Indo-Pacific Command, said at the Reagan National Defense Forum on Saturday. \"I was surprised by the brazenness of China's employment of a weapon from space, the first ever, and the veil has been taken off,\" he said of the October test. \"While I wasn't necessarily surprised by the capability, I was surprised by the brazenness of it, and it presents a challenge to all of us. A challenge we must answer.\" Beijing, he said, had tried to mask the event as a surface-to-air launch.",
+    "A Pentagon official confirmed the test last week without describing the weapon. Air Force Secretary Troy Meink first acknowledged in September that the United States has \"on-orbit space control weapons\", also without specifics. China has not acknowledged the test; foreign ministry spokeswoman Mao Ning said on 2 December that Beijing opposes the weaponisation of outer space and is promoting negotiations on an arms-control instrument for it. Trump, asked about the reports, said the United States tests weapons in space and is \"leading in space\"."
+   ],
+   "geopolitical": "A demonstrated orbital intercept moves anti-satellite capability from theory to proof and makes the satellites that navigation, early warning and precision weapons depend on targetable in a way no treaty covers — and both capitals have now admitted to holding such weapons.",
+   "socioeconomic": "Everything civil riding on those constellations — shipping positions, air traffic, payment timestamps, crop and weather data — sits inside the new target set, and the insurance and redundancy costs fall on operators with no part in the contest."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "SINGAPORE AND OMAN TRADE UP TO AMBASSADORS AND SIGN SEVEN AGREEMENTS IN MUSCAT",
+   "breaking": false,
+   "summary": [
+    "President Tharman Shanmugaratnam announced on 6 December, opening a state visit to Oman that runs to 8 December, that Singapore will upgrade its representation in Muscat to a resident ambassador and that the sultanate will do the same here; both posts are held by chargés d'affaires, a rank below ambassador, and no appointee is named. The missions became embassies in 2023. Singapore already has resident ambassadors in Egypt, Israel, Qatar, Saudi Arabia and the United Arab Emirates. It is the second state visit to Oman by a Singapore president, after S R Nathan in 2009.",
+    "Tharman and Sultan Haitham bin Tarik witnessed the exchange of seven agreements. Singapore Cooperation Enterprise signed two: with Oman's commerce ministry on trade and regulatory practice, and with its special economic zones authority on planning, land use, infrastructure and investor services. MUIS and the commerce ministry will mutually recognise each other's halal certification, Singapore's seventh such agreement. ITE Education Services will advise Oman's labour ministry on vocational training, and MFA renewed its Sultan Qaboos University partnership on the Regional Institute for Infrastructure Development, set up there in 2012. Goods trade reached S$1.96 billion in 2025, over 20 per cent above 2024, petroleum products more than three-fifths of it."
+   ],
+   "geopolitical": "Oman is the one Gulf state still talking to both Washington and Tehran, and it helped repatriate Singaporeans during March's conflict; a resident ambassador there buys a channel into the Hormuz file that does not run through a belligerent.",
+   "socioeconomic": "Three-fifths of a S$1.96 billion trade relationship is petroleum, so the halal, training and economic-zone agreements are an attempt to build something in it that does not depend on the strait staying open."
+  },
+  {
+   "headline": "JETSTAR'S EXIT IS NOT ABOUT ONE AIRLINE, IT IS ABOUT WHAT THE WAR DID TO BUDGET FLYING",
+   "breaking": false,
+   "summary": [
+    "Aviation analysts told CNA on 6 December that Jetstar Airways' withdrawal from Singapore by mid-2027 reflects low-cost carriers struggling in this market rather than one company's misjudgement, and that fares need not rise if other airlines take up the capacity. The Qantas-owned carrier, flying here since 2010, confirmed on 29 November that it will end Singapore-Denpasar on 1 June 2027 and Singapore-Melbourne on 1 August, having dropped Perth on 25 October; sister airline Jetstar Asia closed in 2025 after two decades at Changi.",
+    "The cost case is wartime. IATA nearly halved its 2026 industry profit forecast in June, to US$23 billion (S$29.4 billion) from US$41 billion, which across 5.1 billion passengers is a net margin near 2 per cent and about US$4.50 (S$5.76) a passenger against US$9.10 in 2025. \"When you make US$4.50 per passenger, every aircraft has to fly the route where it earns the most,\" said advisor Priveen Raj, noting that Singapore Airlines flew at an 86.8 per cent load factor in the six months to September while its post-hedging fuel bill rose S$1.43 billion, or 56 per cent, and net profit fell 43.9 per cent. Shukor Yusof of Endau Analytics pointed to jet fuel and a weak Australian dollar for Oceania-based carriers; Brendan Sobie called Changi's taxes and fees a longstanding complaint and the exit \"more symbolic\"."
+   ],
+   "geopolitical": "A hub that loses budget carriers loses the thin point-to-point routes that make it a hub for the region rather than for its own passengers — a competitive question for Changi against Kuala Lumpur and Bangkok.",
+   "socioeconomic": "Fuel costs that halve the industry's margin get recovered from leisure travellers first, because the routes airlines abandon are the ones with no business fare to cross-subsidise them."
+  },
+  {
+   "headline": "CDAC WIDENS ITS NET AND SAYS THE MONTHLY DEDUCTION WILL HAVE TO RISE",
+   "breaking": false,
+   "summary": [
+    "Nearly 8,500 low-income families will each receive S$400 in e-vouchers for transport, school supplies and daily needs under the Chinese Development Assistance Council's 23rd Ready for School project, more than S$3 million in all, chairman and Coordinating Minister for Social Policies Ong Ye Kung said on 6 December. Eligibility requires existing beneficiary status and one child in full-time education in 2027, kindergarten to university.",
+    "CDAC will set aside S$53 million for programmes and assistance in 2027, up from S$44 million in 2026, widening its deficit to S$9 million from S$3 million. Income thresholds rise with it: households up to S$5,300 gross monthly or S$2,000 per capita qualify, against S$4,800 and S$1,400 now, which is expected to lift tuition placements 16 per cent and bursary recipients 9 per cent next year. Ong said philanthropic funding has not covered the gap because donors attach their own purposes, that the other self-help groups face the same squeeze, and that an increase in contribution rates has become \"inevitable\" — no figure or date given, nothing changing for the lowest income band, and more from higher earners. Chinese citizens and permanent residents now pay 50 cents to S$3 a month by salary deduction."
+   ],
+   "geopolitical": "Nothing direct.",
+   "socioeconomic": "This is the self-help model reaching its limit: a per-capita threshold rising from S$1,400 to S$2,000 admits a tranche of households that were not poor by the old definition, and the only funding source that scales with that is the payslip deduction of everyone in the community who earns more."
+  }
+ ],
+ "word": {
+  "word": "sufferance",
+  "pos": "noun",
+  "pronunciation": "SUFF-er-ence",
+  "definition": "Tacit permission implied by an absence of objection; the holding of a position only so long as no one chooses to end it.",
+  "etymology": "Middle English, from Old French suffrance, from Latin sufferentia, from sufferre — sub- (from below) plus ferre (to carry) — literally a bearing-up. The legal sense survives in the \"tenant at sufferance\", who stays on because the landlord has not yet moved to evict.",
+  "example": "Eisenkot's 47-seat cabinet will govern on the sufferance of Arab-led parties that have promised him votes in the confidence motion but have taken no ministries and signed no coalition agreement."
+ }
+}
