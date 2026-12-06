@@ -34,6 +34,11 @@
 // mixing it up"), and no long run since 14 Nov. The trial takes Tue 1 Dec's
 // slot in place of the 25 min tempo, whose pace is one the trial will reset
 // anyway; that Saturday's long run is 12 km, not 14. Text only, as before.
+// 6 Dec 2026, the owner's call: the lighter week of 7 Dec becomes a build
+// week. The weeks it was meant to recover from came in well under plan (5,
+// 12 and 24 km against 27–28), so there's little to recover from, and 24 →
+// 29 → 32 km is a smoother climb into 14 Dec than 24 → 23 → 32. It gets the
+// tempo the 5k trial displaced, and the long run steps 13 → 14. Text only.
 //
 // The owner's, plus any friend who switches on a copy. A friend can instead
 // load a plan of their own from a file: that lives only on their phone (see
@@ -118,8 +123,8 @@ const HM_WEEKS = [
     sessions: [push(), tue(`5k TIME TRIAL (moved from 17 Nov): 2 km easy + 4 strides, then 5 km all-out at even pace (first km no faster than the rest), 1 km easy — 8 km. ${TT_NOTE}`), lower(3), thu('7 km easy'), sat('13 km easy')] },
   { mon: '2026-11-30', phase: 'Build', note: 'Mix up the other hard days as you like, but the trial and the Saturday long run can\'t be swapped: the paces come from one, and the race is built on the other. Long run 12 km, not 14: it\'s three weeks since the last one. Slept under ~5 h the night before the trial? Swap it with this week\'s easy run.',
     sessions: [push(), tue(`5k TIME TRIAL (moved from 24 Nov): 2 km easy + 4 strides, then 5 km all-out at even pace (first km no faster than the rest), 1 km easy — 8 km. ${TT_NOTE}`), lower(3), thu('7 km easy + 6 strides (20 s relaxed-fast, 60–90 s walk)'), sat('12 km easy')] },
-  { mon: '2026-12-07', phase: 'Lighter week', note: 'Lighter on purpose: with no off weeks before January, this is the breather. Don\'t add to it.',
-    sessions: [push(), tue('6×400m @ 4:25, 90 s rest — 6 km'), lower(2), thu('6 km easy'), sat('11 km easy')] },
+  { mon: '2026-12-07', phase: 'Build', note: 'This was the lighter week. It\'s a build week now (your call, 6 Dec): the weeks before came in well under plan, so there\'s little to recover from, and it makes the step up to 32 km next week smaller. The easy run is part of the build, so run it rather than swapping it.',
+    sessions: [push(), tue('25 min tempo @ 4:50–4:55 — 8 km'), lower(3), thu('7 km easy + 6 strides (20 s relaxed-fast, 60–90 s walk)'), sat('14 km easy')] },
   { mon: '2026-12-14', phase: 'Build', sessions: [push(), tue('3×10 min @ 4:50, 2 min jog — 9 km'), lower(3), thu('7 km easy'), sat('16 km easy — practise a gel')] },
   { mon: '2026-12-21', phase: 'Build', note: 'The long run eases this week so the legs are fresh for Tuesday\'s 10k trial.',
     sessions: [push(), tue('6×800m @ 4:30, 2 min jog — 8 km'), lower(3), thu('7 km easy + 6 strides'), sat('14 km easy — practise a gel')] },
