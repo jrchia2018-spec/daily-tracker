@@ -122,7 +122,12 @@ const prettyType = t => (t || 'Activity').replace(/([a-z])([A-Z])/g, (_, a, b) =
 // and nothing else means a steady run: no rows kept.
 // On a treadmill (beltPace) the watch only guesses distance, so a set keeps
 // its time and heart rate and the owner types the belt's pace in the form.
+// That guessed pace wanders from lap to lap, so on a treadmill sets join
+// within 60 s/km, not 10: a steady run stays one block (on 5 Dec 2026 a
+// 13 km treadmill run arrived as nine), while reps against jogs, or tempo
+// against warm-up, still differ by far more and stay apart.
 export function lapsToSplits(laps, { beltPace = false } = {}) {
+  const join = beltPace ? 60 : 10;
   const out = [];
   for (const l of laps || []) {
     const km = (l.distance || 0) / 1000;
@@ -132,7 +137,7 @@ export function lapsToSplits(laps, { beltPace = false } = {}) {
     const secs = rest ? elapsed : moving;
     const hr = l.average_heartrate > 0 ? l.average_heartrate : 0;
     const last = out[out.length - 1];
-    if (last && last.rest === rest && (rest || Math.abs(last.secs / last.km - secs / km) <= 10)) {
+    if (last && last.rest === rest && (rest || Math.abs(last.secs / last.km - secs / km) <= join)) {
       last.km += km; last.secs += secs;
       if (hr) { last.hrSum += hr * secs; last.hrSecs += secs; }
     } else {

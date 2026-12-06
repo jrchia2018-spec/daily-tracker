@@ -238,6 +238,34 @@ function migrate(s) {
     s.migrations.splitRests = true;
     changed = true;
   }
+
+  // Treadmill runs from Garmin arrived split wherever the watch's guessed
+  // pace wandered (6 Dec 2026: a steady 13 km came in as nine time-only
+  // sets). Sets nobody typed a pace for, side by side on a treadmill run,
+  // become one; heart rate averaged by time. Rests and typed sets stay as
+  // they are, and a run left with a single set needs no rows at all.
+  if (!s.migrations.beltMerge) {
+    for (const r of s.runs || []) {
+      if (r.where !== 'treadmill' || !r.splits?.length) continue;
+      const out = [];
+      for (const x of r.splits) {
+        const last = out[out.length - 1];
+        const timeOnly = y => !y.rest && !y.km && y.secs > 0;
+        if (last && timeOnly(last) && timeOnly(x)) {
+          const secs = last.secs + x.secs;
+          if (last.hr && x.hr) last.hr = Math.round((last.hr * last.secs + x.hr * x.secs) / secs);
+          else if (x.hr) last.hr = x.hr;
+          last.secs = secs;
+        } else {
+          out.push({ ...x });
+        }
+      }
+      if (out.length === 1 && !out[0].rest) delete r.splits;
+      else r.splits = out;
+    }
+    s.migrations.beltMerge = true;
+    changed = true;
+  }
   return changed;
 }
 
