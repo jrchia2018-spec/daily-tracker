@@ -11,6 +11,7 @@ import {
   supplementsFor, toggleSupplement, latestWaist, bodyChange, reconcileChia, hasOwnChia,
   addCustomSupplement, removeCustomSupplement, startHmPlan, stopHmPlan, activePlan, loadPlanFile,
   PLAN_SLOTS, PLAN_KINDS, planFor, setPlanSlot, planSlotStatus, planWarnings, planCounts, planKind, planUsesUpper,
+  isBlocked, blockDay, unblockDay,
   WAIST_NOISE_CM, WEIGHT_NOISE_KG, BODY_MIN_POINTS, BODY_MIN_SPAN_DAYS, BODY_STALL_SPAN_DAYS,
 } from './store.js';
 import {
@@ -1727,7 +1728,9 @@ function renderPlan() {
       ${PLAN_SLOTS.map(s => `<span class="small muted" style="text-align:center">${s.label}</span>`).join('')}
       ${week.map(k => `
         <span class="small ${k === today ? '' : 'muted'}" style="${k === today ? 'font-weight:700;color:var(--accent)' : ''}">${fmtDate(k).slice(0, 3)}</span>
-        ${PLAN_SLOTS.map(s => cell(k, s.id)).join('')}
+        ${isBlocked(k)
+    ? `<button class="plan-cell" data-blocked="${k}" style="grid-column:span 3;color:var(--muted);background:repeating-linear-gradient(-45deg,transparent 0 6px,rgba(140,150,170,.14) 6px 12px)" aria-label="${fmtDate(k)}: can't train">⛔ Can't train</button>`
+    : PLAN_SLOTS.map(s => cell(k, s.id)).join('')}
       `).join('')}
     </div>
 
@@ -1739,7 +1742,7 @@ function renderPlan() {
     ${warnings.length ? `<div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--line)">
       ${warnings.map(w => `<p class="small" style="color:var(--orange);margin:0 0 6px">⚠️ ${w}</p>`).join('')}
     </div>` : counts.gym || counts.run ? '<p class="small" style="color:var(--green);margin:10px 0 0">✓ Nothing clashes.</p>' : ''}
-    <p class="small muted" style="margin:10px 0 0">Tap any slot to set or change it. ✓ means it was logged, <b>!</b> means the day passed without it — tap to move it.</p>
+    <p class="small muted" style="margin:10px 0 0">Tap any slot to set or change it. ✓ means it was logged, <b>!</b> means the day passed without it — tap to move it. A day you can't train at all: tap any of its slots, then <b>Block this day</b>.</p>
   </div>
   ${today > activePlan().race ? '' : hmActive() ? hmPlanCard(hm, week, today) : hmOfferCard()}
   ${treadmillCard()}`;
@@ -1779,6 +1782,18 @@ function renderPlan() {
     b.addEventListener('click', () => {
       const [k, slot] = b.dataset.plan.split('|');
       openPlanModal(k, slot);
+    });
+  }
+  for (const b of body.querySelectorAll('[data-blocked]')) {
+    b.addEventListener('click', () => {
+      const k = b.dataset.blocked;
+      const m = openModal(`
+        <h2>${fmtDate(k)}</h2>
+        <p class="small muted" style="margin-bottom:14px">Blocked: no training possible this day.</p>
+        <button class="btn primary block" id="ub-yes">Unblock this day</button>
+        <button class="btn block" id="ub-no" style="margin-top:8px">Keep it blocked</button>`);
+      m.querySelector('#ub-yes').addEventListener('click', () => { unblockDay(k); closeModal(); render(); toast(`${fmtDate(k)} is open again`); });
+      m.querySelector('#ub-no').addEventListener('click', closeModal);
     });
   }
 }
@@ -1961,6 +1976,11 @@ function openPlanModal(key, slot) {
   const slotLabel = PLAN_SLOTS.find(s => s.id === slot).label.toLowerCase();
   const current = planFor(key)[slot] || '';
   const st = planSlotStatus(key, slot);
+  // A whole day can be shut (6 Dec 2026): today or later, and not once
+  // something that day is already logged.
+  const onDay = PLAN_SLOTS.filter(s => planFor(key)[s.id])
+    .map(s => `${planKind(planFor(key)[s.id])?.label.toLowerCase() || planFor(key)[s.id]} (${s.label.toLowerCase()})`);
+  const canBlock = key >= dateKey() && !PLAN_SLOTS.some(s => planSlotStatus(key, s.id) === 'done');
   const m = openModal(`
     <h2>${fmtDate(key)} — ${slotLabel}</h2>
     ${st === 'missed' ? '<p class="small" style="color:var(--orange);margin-bottom:10px">This one was planned but never logged. Clear it, or move it by setting a different slot.</p>' : ''}
@@ -1970,6 +1990,11 @@ function openPlanModal(key, slot) {
           ${k.group === 'gym' ? '🏋️' : '🏃'} ${k.label}</button>`).join('')}
     </div>
     <button class="btn danger block" data-kind="">Clear this slot</button>
+    ${canBlock ? `
+    <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--line)">
+      <button class="btn block" id="pm-block">⛔ Block this day: can't train</button>
+      ${onDay.length ? `<p class="small muted" style="margin:6px 0 0">Takes ${esc(onDay.join(' and '))} off this day.${hmActive() ? ` The race plan lists ${onDay.length > 1 ? 'them' : 'it'} under "Not in your planner yet" until you put ${onDay.length > 1 ? 'them' : 'it'} on another day.` : ''}</p>` : ''}
+    </div>` : ''}
   `);
   for (const b of m.querySelectorAll('[data-kind]')) {
     b.addEventListener('click', () => {
@@ -1978,6 +2003,12 @@ function openPlanModal(key, slot) {
       render();
     });
   }
+  m.querySelector('#pm-block')?.addEventListener('click', () => {
+    const moved = blockDay(key);
+    closeModal();
+    render();
+    toast(moved.length ? `${fmtDate(key)} blocked · ${moved.join(' and ')} taken off it` : `${fmtDate(key)} blocked`);
+  });
 }
 
 function renderRuns() {

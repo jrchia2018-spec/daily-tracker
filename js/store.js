@@ -36,6 +36,7 @@ function defaults() {
     customPlan: null,     // a guest's own race plan, loaded from a file — on this phone only. See loadPlanFile().
     lastRunWhere: null,   // 'outdoor' | 'treadmill' — the run form starts on the last one used
     plan: {},             // { 'YYYY-MM-DD': { am: kind, pm: kind, night: kind } } — the training plan, sparse. See the planner section below.
+    blocked: {},          // { 'YYYY-MM-DD': true } — days that can't hold any training. See blockDay().
     migrations: {},       // { name: true } — one-time data corrections already applied. See migrate().
   };
 }
@@ -281,7 +282,7 @@ export function activePlan() {
 function fillHmPlanIn(s, plan) {
   if (!s.plan) s.plan = {};
   const today = dateKey();
-  const taken = new Set(Object.keys(s.plan));
+  const taken = new Set([...Object.keys(s.plan), ...Object.keys(s.blocked || {})]);
   for (const x of hmSessions(plan.weeks)) {
     if (x.date < today || taken.has(x.date)) continue;
     s.plan[x.date] = { ...s.plan[x.date], [x.slot]: x.kind };
@@ -742,6 +743,29 @@ export function setPlanSlot(key, slot, kind) {
   const day = { ...planFor(key) };
   if (kind) day[slot] = kind; else delete day[slot];
   if (Object.keys(day).length) state.plan[key] = day; else delete state.plan[key];
+  save();
+}
+
+// Days with no training possible at all (6 Dec 2026, the owner's request).
+// A blocked day can't hold a session, so blocking takes off whatever was
+// planned there and says what it was; a race plan then lists those sessions
+// under "Not in your planner yet" until they're placed on another day.
+// Unblocking leaves the day empty. Filling in a race plan skips blocked days.
+export function isBlocked(key) {
+  return !!state.blocked?.[key];
+}
+
+export function blockDay(key) {
+  if (!state.blocked) state.blocked = {};
+  const removed = PLAN_SLOTS.map(s => planFor(key)[s.id]).filter(Boolean).map(id => kindOf(id)?.label || id);
+  delete state.plan[key];
+  state.blocked[key] = true;
+  save();
+  return removed;
+}
+
+export function unblockDay(key) {
+  if (state.blocked) delete state.blocked[key];
   save();
 }
 
