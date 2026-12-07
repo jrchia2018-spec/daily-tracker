@@ -39,3 +39,13 @@ Moved from the rolling list to hold it near 40 questions; the oldest plain-dated
   - 2 Dec — Guterres has proposed limited Iranian enrichment for restored free navigation and Trump has refused outright: does anyone pick the formula up after Guterres leaves, and does the Security Council name a successor by 31 December?
   - 2 Dec — Helberg has asked Singapore to set the standard for trusted AI data centres, on who may use a chip remotely rather than where it sits: does MDDI or IMDA publish such a standard, and is it accepted in place of a trusted-access carve-out?
 
+
+## Open questions moved 8 Dec 2026 (list over the ~40 cap; oldest dates moved first, unanswered)
+- 1 Dec — Wong says the reasons keep changing but the tariffs keep going up: does Singapore file a formal contest before 5 January, and does it open reciprocal-trade talks with the CPF named as a cause?
+- 2 Dec — The UN urges investigations throughout the Israeli chain of command while Beirut sends 13 Hezbollah-linked men to a council whose rulings cannot be appealed: is any Israeli officer investigated, and do the 13 come to trial?
+- 2 Dec — Balakrishnan says the American ledger reversed the sign on a US$27.7bn surplus and calls the forced-labour finding unsupported: is the figure corrected on the record before comments close on 5 January, and is any allegation withdrawn?
+- 3 Dec — Rubio told NATO he does not oppose intercepting missiles over Ukraine if Kyiv coordinates it: does any ally do it, and does the alliance put hybrid attacks into its own planning?
+- 3 Dec — Buffett's three children now direct 99 per cent of a fortune near S$203bn: is a disbursement schedule published, and does Berkshire's shareholder base shift under Abel and Howard Buffett?
+- 3 Dec — The Supreme Court argued the Connecticut and Cook County AR-15 bans on "common use": does a ruling land before the term ends in June, and do other states pause enforcement meanwhile?
+- 3 Dec — HHS and the USDA call the ultraprocessed definition research-only while industry says it captures 70 per cent of the food supply: is it narrowed before comments close, and does the school rule take effect inside Rollins's year?
+- 3 Dec — Woodlands North will clear both countries' immigration before departure: do the joint protocols hold for a February 2027 opening, and are 62 lanes enough for causeway volumes?

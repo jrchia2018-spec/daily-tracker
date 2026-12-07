@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T07:13:00+08:00",
+ "coverage": {
+  "from": "2026-12-07T07:00:00+08:00",
+  "to": "2026-12-08T07:00:00+08:00",
+  "label": "Monday 7 December 2026, 0700 SGT → Tuesday 8 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "AMERICA'S MIDDLE EAST COMMANDER ASKS HIS STAFF WHAT WINNING IN IRAN WOULD LOOK LIKE",
+   "breaking": true,
+   "summary": [
+    "Admiral Brad Cooper, head of Central Command, tasked his staff last week with developing theories of what the White House could consider a \"victory\" in Iran and what each would take, CNN reported on Monday, along with the military's role in a \"day after\" under different endings. Officials said forces were readied for significant new combat operations at least once in recent weeks, then ordered to stand down within days. Captain Tim Hawkins said CENTCOM \"remains fully postured and prepared to execute assigned missions\"; Danielle Seitz of the Progressive Policy Institute said a commander defining victory ten months in \"speaks to the lack of a clear strategy from civilian leadership\". Intelligence officials assess Iran's leaders believe they can outlast the United States.",
+    "The Revolutionary Guard navy said on Monday that three oil tankers exploded and caught fire after striking mines in \"unauthorised channels\", after an earlier one in the eastern strait, none of them named; CENTCOM holds the lanes mine-free and says Iran attacks with missiles and drones. CENTCOM disabled the Angola-flagged M/T Fogas with precision munitions in the Gulf of Oman after it ignored repeated warnings, taking its totals to 166 vessels redirected and seven disabled. Parliament speaker Mohammad Bagher Ghalibaf repeated that Iran will not reopen the strait while the blockade stands; oil fell about 2 per cent."
+   ],
+   "geopolitical": "The war's objective is now a staff exercise inside the command that would have to deliver it, in the week Congress bargains over a statutory limit on offensive operations. An undefined aim is an unendable one: with no definition of success there is nothing for either capital to concede towards — the stalemate Tehran is betting it can outlast.",
+   "socioeconomic": "The price response is the tell: three more claimed casualties moved oil down about 2 per cent, because the market no longer prices unverified mine claims and trades only the blockade's arithmetic, a predictable rerouting cost rather than a shock. Freight and insurance, not crude, now carry the closure to consumers."
+  },
+  {
+   "headline": "THE LARGEST MERGER EVER ATTEMPTED IS CALLED OFF AND THE AI TRADE SELLS OFF",
+   "breaking": true,
+   "summary": [
+    "Tesla and SpaceX disbanded the special committees formed in October and abandoned months of merger talks on Monday, unable to agree terms \"including, among other things, with respect to valuation\". Tesla fell 12 per cent on the announcement and closed down 10.4 per cent; SpaceX finished 2.9 per cent lower. Reuters accounts the same day put Tesla's value between US$1.45 trillion and US$1.62 trillion (S$1.86 trillion and S$2.07 trillion) and SpaceX's between US$1.75 trillion and US$1.79 trillion. Musk holds over 80 per cent of SpaceX's voting power but about a fifth of Tesla's stock, which DA Davidson's Gil Luria said let Tesla's committee reject a combination initiated from the company he controls.",
+    "Nvidia lost 5.7 per cent after Friday's near-5 per cent fall and its admission that senior management had left it without effective internal controls; Vice-President J D Vance said the government had told Jensen Huang he was not under investigation \"because he's not\", and urged Congress to \"get very serious about strengthening export controls\". The Philadelphia semiconductor index fell nearly 4 per cent, the Dow 0.67 per cent to 50,420.61, the S&P 500 1.02 per cent to 7,222.54 and the Nasdaq 1.49 per cent to 23,826.04, the volatility index at 23.96 its highest since 27 November, as American exchanges opened their first 23-hour session. Italy's economy minister Giancarlo Giorgetti likened big tech's borrowing to the crises that preceded 2008; American investment-grade issuance is at a record US$1.88 trillion (S$2.41 trillion) this year."
+   ],
+   "geopolitical": "A merged Tesla-SpaceX would have put a major Pentagon contractor in the same company as a large vehicle plant in Shanghai, inviting review in Washington and Beijing alike. The refusal leaves that question unasked, and Musk — among the largest Republican donors — facing a Congress the Democrats now hold.",
+   "socioeconomic": "Giorgetti named the mechanism the selloff is testing: the AI build-out is financed with borrowed money at record scale, and Nvidia has itself lent to customers across the sector. If returns fail to cover that cost of capital, the loss travels through corporate credit rather than equity — which is why it comes from a minister facing an S$19.5 billion (EUR 14 billion) interest bill over two years, with debt peaking at 138.5 per cent of output."
+  },
+  {
+   "headline": "A WEEK OF CYBERATTACKS STOPS BATTERY LINES, A PORT, AN IPO AND A PAYMENT CHANNEL",
+   "breaking": false,
+   "summary": [
+    "LG Energy Solution detected an external attack early on 6 December, shut its networks at home and abroad and halted output at all 15 of its plants worldwide, including sites supplying Tesla and General Motors; accounts of the restart by Monday ranged from seven of 15 facilities to two-thirds, with no recovery date, no statement on what data was exposed, and shares down as much as 5.5 per cent; its IT provider LG CNS said several LG Group affiliates were targeted. Munich Re, the largest reinsurer, began a \"controlled restart\" after taking internet-facing systems offline, saying it \"may take considerable time\". Nestlé is investigating \"indications\" of an incident with operations unaffected, Roche activated response procedures last week, Japan's WHI Holdings withdrew its planned listing, and Transnet suspended South African port operations.",
+    "The State Department shut its Secure HTTP Internet File Transfer System, which pays foreign vendors for schools, rents and living costs for Americans posted overseas, after a breach a fortnight ago, NBC News reported; it was still down on Monday. It follows CISA's 30 November warning that agentic tools raise the speed and scale of intrusions, and last week's assessment that the Artex framework opened an unclassified CIA analysis system, the FBI's crime-information database and Agriculture Department networks."
+   ],
+   "geopolitical": "None of these incidents has been attributed, and the State Department case matters most for it: a sovereign payment channel sat offline for two weeks with no account of who did it or what was taken. Deterrence requires naming an attacker, and governments absorbing unattributed outages leave whoever weighs the next one facing no consequence.",
+   "socioeconomic": "Concentration turns a network breach into a physical shortage: one battery maker's shutdown stopped lines feeding two of the world's largest carmakers, and one operator's did the same to a country's ports. That the reinsurer of much of the world's cyber cover is itself a victim is the harder problem."
+  },
+  {
+   "headline": "BRITAIN FIXES THE DAY IT TAKES UNDER-16s OFF SOCIAL MEDIA",
+   "breaking": false,
+   "summary": [
+    "The government said on Monday that its ban on social media for under-16s takes effect on 26 May 2027, with platforms required then to run age checks keeping children out, and Ofcom publishing the list of covered services earlier that month. Discord and Pinterest are likely to be caught, and the government expects Meta's Facebook, Instagram and Threads, Google's YouTube, Snapchat, TikTok, Reddit and Amazon's Twitch to be covered. The test is design, not company: services built on \"infinite feeds\" or attention-holding algorithms are in scope, while educational, health and music-first services such as Duolingo, Strava and Spotify are not, and encrypted messaging stays out. Prime Minister Andy Burnham said: \"We're putting children before the profits of tech giants.\" Ofcom gets S$33 million (£20 million) more next year, funded by industry fees."
+   ],
+   "geopolitical": "A second large democracy has moved from announcing an under-16 ban to naming the day it is enforced, and Britain's version reaches further than Australia's. For the European Commission the question is no longer whether such a ban is workable but why it has not set a date.",
+   "socioeconomic": "The cost falls on age assurance at national scale, which no platform has demonstrated reliably, and the regulator's extra funding is a fraction of what compliance will cost the industry paying for it. Platforms lose a cohort of users and its advertising, while the scope test tells any service it can stay by removing the infinite feed."
+  },
+  {
+   "headline": "TRUMP TIES AMERICAN TROOP POSITIONS AND UKRAINE AID TO FRIDAY'S FUNDING DEADLINE",
+   "breaking": false,
+   "summary": [
+    "If Democrats force a shutdown, Trump said on Monday, the military would have to move troops out of Asia, Europe including Ukraine and NATO, Africa and elsewhere, and the United States \"would not be in a position to give any further Foreign Aid, including to Ukraine\". He added that no money would go to aid for people who entered the country illegally, singling out the Somali population. A Pentagon official told CNN that \"the administration is 100% serious about this\", with urgent contingency planning under way. Axios reported that a lapse would require none of it, and that the Pentagon's own January 2026 guidance keeps operations necessary for \"the safety of human life or the protection of property\" running regardless. Funding expires on 11 December, and aides signal a short-term bill leaving behind the defence policy bill, the extra Pentagon money and farm provisions — the money Republicans have been offering Democrats for a statutory limit on offensive Iran operations."
+   ],
+   "geopolitical": "Naming troop withdrawals as a domestic bargaining chip does more damage than a withdrawal would: a commitment tradable in a budget fight is one no capital can plan a defence on. It also strips the value from the Pentagon money that was the Republicans' side of the Iran bargain, since that bill is among the first a stopgap drops.",
+   "socioeconomic": "Ukraine's exposure is fiscal and immediate, since its budget assumes American transfers no appropriation guarantees past Friday. The threatened cuts land mostly abroad, where no domestic constituency exists to restore them."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "SINGAPORE HAS SPENT S$9.1 MILLION HOLDING ASSETS IT CANNOT SELL",
+   "breaking": false,
+   "summary": [
+    "The police and the appointed liquidator, Deloitte, have spent S$9.1 million (US$7.1 million) maintaining and managing assets seized in the country's largest money laundering case — properties, vehicles and luxury goods — across the 2023 to 2025 financial years, the Singapore Police Force told CNA, excluding property taxes paid to the government and without a breakdown. Three months and nine auctions after sales began, five of about 70 properties offered have sold. More than 80 forfeited properties go to Deloitte for liquidation between September 2026 and mid-2027, auctioned through Knight Frank, Edmund Tie and SRI, some by expression of interest. What is left runs from a one-bedroom unit at Scotts Square opening at S$1.95 million to a South Beach Residences penthouse above S$25 million. Knight Frank's Tricia Tan said buyers had expected a bargain and \"came to realise that it was not the case\", and Edmund Tie's Joy Tan called expectations \"quite far off\". Mogul.sg's Nicholas Mak said \"things will only get tougher\" as attention fades and the \"Fujian gang\" label stays attached."
+   ],
+   "geopolitical": "Forfeiture is the part of Singapore's anti-laundering regime foreign regulators can measure, and it deters only if the state can turn seized property back into money. Three years of holding costs against five sales is the visible price of the 2023 case.",
+   "socioeconomic": "The state is the reluctant holder of prime stock it must maintain and insure while the market tests whether a stigma discount exists, and every month of that is public money spent on private apartments. Because the sales are not distressed, prices cannot be cut to clear the overhang without conceding the forfeited value was never there."
+  },
+  {
+   "headline": "NEARLY 35,000 TRAVELLERS FINED S$8.3 MILLION AT SINGAPORE'S CHECKPOINTS",
+   "breaking": false,
+   "summary": [
+    "Singapore Customs said on 7 December that 34,936 travellers were fined S$8.3 million in all between January and October for evading duty and goods and services tax at air, land and sea checkpoints, against 23,742 travellers and S$7.1 million in the same period of 2025 and 13,099 and S$3.4 million in 2024 — 2.7 times as many caught in two years. A further 147 were fined S$5,000 in all for incorrect or incomplete declarations, against 142 last year and 46 in 2024. The cases named were ordinary: a woman stopped leaving Changi's green channel in October with an undeclared luxury watch from Paris; a man found at Woodlands in September with undeclared ceiling fans; and 40 duty-unpaid cigarettes hidden in toolboxes. Customs, which works with the Immigration and Checkpoints Authority, said tax paid abroad does not discharge the GST, gifts are taxable, and nothing imported commercially qualifies for travellers' relief. Fraudulent evasion carries fines of up to 20 times the tax evaded, and jail."
+   ],
+   "geopolitical": "The enforcement points at the Causeway and the cheap-ringgit shopping habit it feeds, days after Singapore and Malaysia opened a new chapter of integration at Tambun. A border made more permeable for investment while policed harder for shopping bags is a distinction both will keep having to explain as the Johor zone and the rail link open.",
+   "socioeconomic": "A 2.7-fold rise in travellers caught is a statement about detection rather than honesty, and it arrives with GST at 9 per cent as the year-end travel season begins. The overseas purchase is now reliably taxed, narrowing the arbitrage that draws spending away from Singapore's retailers."
+  },
+  {
+   "headline": "SINGAPORE'S COMPANIES GO LOOKING FOR THE PORTS OUTSIDE THE STRAIT",
+   "breaking": false,
+   "summary": [
+    "President Tharman Shanmugaratnam met a Singapore Business Federation delegation in Muscat on 7 December, midway through his state visit to Oman and a 14-company business mission from 4 to 8 December spanning engineering, energy, environment, healthcare, hospitality, logistics and data infrastructure. The companies named Oman's political neutrality and mediating role, and its major ports' location outside the Strait of Hormuz, as their reasons for coming; several said the war had not dimmed their outlook and some said Oman stood to gain further from the stalemate, though it was itself struck by Iranian missiles and drones after the February strikes. An agreement exchanged on 6 December gives mutual recognition of the two countries' halal certifications and marks, which Polar Puffs & Cakes' executive chairman Chan Kok Yew said removes duplicated certification and lowers compliance costs for food manufacturers. Enterprise Singapore's Ho Chee Hin dated the trend to 2024."
+   ],
+   "geopolitical": "This is hedging made concrete: Singapore firms are treating the strait's closure as durable enough to buy positions on the far side of it, and the state visit and this week's ambassadorial upgrade give that judgement official cover. What makes Oman useful to Singapore is what makes it useful to Washington and Tehran — it talks to both.",
+   "socioeconomic": "The halal recognition is the substantive part, turning a Singapore certification into market access across a predominantly Muslim economy without a second audit, which lowers entry costs for small manufacturers rather than firms that can already afford duplication. For the logistics and energy firms, the prize is cargo that no longer wants to transit Hormuz at all."
+  }
+ ],
+ "word": {
+  "word": "chimerical",
+  "pos": "adjective",
+  "pronunciation": "ky-MERR-ik-ul",
+  "definition": "Existing only in the imagination; wildly fanciful, or assembled from parts that do not belong together.",
+  "etymology": "From the Chimera of Greek myth — khimaira, literally a she-goat — a monster made of lion, goat and serpent, which came to stand for anything imagined rather than real; English took the adjective in the seventeenth century for schemes that could not exist.",
+  "example": "A merger of a carmaker and a rocket company proved chimerical the moment two committees had to put a number on it, much as victory in Iran stays chimerical while a commander still asks his staff to define one."
+ }
+}
