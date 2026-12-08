@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T07:13:00+08:00",
+ "coverage": {
+  "from": "2026-12-08T07:00:00+08:00",
+  "to": "2026-12-09T07:00:00+08:00",
+  "label": "Tuesday 8 December 2026, 0700 SGT → Wednesday 9 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "THE FAR RIGHT TAKES A GERMAN STATE, AND WITH IT A SEAT IN THE UPPER HOUSE",
+   "breaking": true,
+   "summary": [
+    "Ulrich Siegmund, 36, was elected Minister-President of Saxony-Anhalt in Magdeburg on Tuesday, the first far-right state premier in Germany since 1945. He fell one vote short in the first round with 41, then took 44 of 83 votes in a second secret ballot, two above the 42 needed; the CDU's Tamara Zieschang, whom the SPD and Greens had agreed late on Monday to back, took 25 and the Left's Eva von Angern nine, with five abstentions. Alternative for Germany won the state election on 6 September with 43.8 per cent and 39 of 83 seats, and the premiership had stood empty for three months because every other party refuses a coalition with a branch the domestic intelligence service classifies as confirmed right-wing extremist; had no premier been elected, the state would have returned to the polls. Siegmund named an eight-man cabinet with no women. Chancellor Friedrich Merz called the result a profound turning-point."
+   ],
+   "geopolitical": "Governing a state of about two million people also seats the AfD in the Bundesrat, through which the states act on federal legislation and European Union business, for the first time since the war. Siegmund has named migration policy and Germany's support for Ukraine as the federal positions he wants ended, so Berlin's Ukraine policy now has a domestic obstruction point it did not have on Monday.",
+   "socioeconomic": "The firewall was not breached by a coalition but bypassed by a minority government, which must assemble a majority bill by bill from parties that will not formally work with it. For employers and skilled migrants, a state whose own plan is to be a magnet for socially conservative German families and a hostile environment for immigrants carries a political risk its neighbours do not."
+  },
+  {
+   "headline": "AMERICA CHARGES A CHIP SMUGGLER AND NAMES MEGASPEED AS THE BUYER",
+   "breaking": true,
+   "summary": [
+    "A superseding indictment unsealed in Manhattan on Tuesday charges Shuwei \"Sam\" Shao, 52, a Chinese national and a fugitive, with conspiring to route servers carrying Nvidia's advanced AI chips to China while working \"on behalf of\" Megaspeed, the Singapore-based cloud company. He is charged with the former Super Micro officials Wally Liaw and Steven Chang, accused in March over a US$2.5 billion (S$3.2 billion) diversion of Nvidia technology. Orders were placed through intermediary companies to conceal that Megaspeed was the downstream buyer, prosecutors say, and dummy servers — replicas of the working machines — were staged to satisfy a Commerce Department inspection. Shao owns companies including one that helps develop Chinese missile and radar systems; buyers included a technology group tied to China's military.",
+    "The filing calls Megaspeed a company that \"purports to provide legitimate cloud computing services but also facilitates the diversion\" of export-controlled AI technology to China. Alice Huang, its former director and managing director, was identified to CNN as the unnamed \"Owner-1\"; she is not charged and prosecutors are still examining her role. Jensen Huang told lawmakers last week that Nvidia had found no evidence Megaspeed diverted its chips; Nvidia, which put the firm on a no-sell list in 2025, says it is cooperating."
+   ],
+   "geopolitical": "These are the first criminal charges since the Nvidia scandal broke, and they move American chip controls from licensing into prosecution of the intermediaries that make them leak. The named conduit is a Singapore-registered cloud provider, which puts the republic's position as a server and transshipment hub into the text of a United States indictment.",
+   "socioeconomic": "The scheme defeated both a vendor's compliance team and a federal inspection, so the burden shifts to end-user verification across the server supply chain, a cost distributors and resellers cannot easily recover. Nvidia's account of what it knew is now contradicted by a court filing, with Jensen Huang due before the House Intelligence Committee in closed session on Thursday."
+  },
+  {
+   "headline": "A QATARI GAS CARRIER BURNS IN HORMUZ AND DOHA BLAMES IRAN DIRECTLY",
+   "breaking": true,
+   "summary": [
+    "Qatar's foreign ministry blamed Iran on Tuesday for the attack on the LNG carrier Umm Slal, owned by the state shipper Nakilat, calling it a \"hostile act\" and a \"serious escalation\". The UK Maritime Trade Operations centre reported the vessel hit by an unidentified projectile nine nautical miles north of Khasab on Monday during an outbound transit, catching fire with no injuries. It is the second gas carrier struck in about a week, after the Glasgow on 2 December, and the first vessel in the recent run of attacks to be named. The UAE and the GCC secretary-general also condemned it; Iran's army and Revolutionary Guards maintain that four oil tankers struck mines in the strait on Monday.",
+    "In Washington, Scott Bessent marked a hundred days of the economic campaign against Tehran, saying Iran's revenues have collapsed for the first time since it began exporting crude early last century, that it has no oil on the water, and that the Treasury projects its economy shrinking 25 per cent between March 2026 and March 2027. New designations covered Lakan prison in Rasht, 11 individuals, 21 companies and two tankers. He said the next hundred days would bring \"a reckoning\" conducted largely out of public view, and that an Iranian attack on American forces or allies \"will be met with a devastating response\"."
+   ],
+   "geopolitical": "Doha has mediated this war from the start and has now formally attributed an attack on its own export fleet to Iran, moving it from broker to claimant and narrowing the set of states able to carry a message between Washington and Tehran.",
+   "socioeconomic": "The strait is the only viable route for Qatari liquefied natural gas, so attacks on named carriers rather than anonymous tankers price risk into the cargoes that heat Europe and run Asian power stations this winter. Tehran's remaining leverage is a sea lane, because the oil revenue it once used is, on the Treasury's account, gone."
+  },
+  {
+   "headline": "A DRAFT PENTAGON ORDER WOULD END UKRAINE SUPPORT IF THE GOVERNMENT SHUTS DOWN",
+   "breaking": true,
+   "summary": [
+    "Pete Hegseth has prepared an unsigned draft memorandum directing European Command to suspend all Ukraine-related activity and begin redeploying forces if Congress cannot agree on spending, to be issued only in the event of a shutdown, a Pentagon official said. About 80,000 American military personnel are in Europe. Funding runs out after midnight on Friday, 11 December. Trump wrote that the United States \"will not be in a position to give any further Foreign Aid, including to Ukraine\", and said a shutdown would \"be good\". Volodymyr Zelensky said on Tuesday he hoped assistance would not be suspended. Axios has reported that a lapse requires none of this, and that the Pentagon's own January 2026 guidance keeps life-and-property operations running."
+   ],
+   "geopolitical": "A document now exists that would convert a domestic budget impasse into the largest change in American force posture in Europe since the Cold War, telling Moscow that the support Kyiv depends on can be interrupted without any vote on Ukraine at all. The draft is the instrument Monday's threat lacked.",
+   "socioeconomic": "European governments would have to buy replacement intelligence, logistics and air defence at short notice and at wartime prices, from budgets already stretched by the energy costs of the Gulf war. For Ukraine the exposure is immediate: a suspension would land in the middle of the winter campaign against its cities and grid."
+  },
+  {
+   "headline": "KENYA'S HIGH COURT VOIDS AN AMERICAN HEALTH DEAL OVER ITS DATA CLAUSES",
+   "breaking": false,
+   "summary": [
+    "Justice Patricia Nyaundi declared Kenya's health agreement with the United States unconstitutional, null and void on Tuesday, finding the government had failed the constitutional requirements of public participation, transparency and accountability. She held the data-sharing component separately unlawful because the pact made no provision for the impact assessment Kenya's Data Protection Act requires before personal data is processed, and described health data as a national strategic asset the state cannot hand to a foreign government without public oversight. She refused a government request for a 30-day suspension to consult further. The government had argued only aggregated, anonymised data was contemplated. Reported values differ: a five-year package put at US$2.5 billion (S$3.2 billion) in several accounts, and by Bloomberg at US$1.6 billion of American funding alongside US$850 million raised domestically."
+   ],
+   "geopolitical": "This is the first court anywhere to strike down one of the bilateral health agreements that replaced American aid programmes, and it did so on data sovereignty rather than money. Litigants in other signatory states now have a reasoned judgment holding that a government cannot trade its citizens' health records for funding without consulting them.",
+   "socioeconomic": "The effect on money already reaching Kenyan clinics is unclear, and the ruling leaves HIV, tuberculosis and malaria programmes running on a deal with no legal basis while the executive decides whether to appeal or renegotiate. The durable cost is delay: public participation and a data-protection impact assessment are months of process before anything can replace it."
+  },
+  {
+   "headline": "CHINA SHOWS ITSELF TAKING A PIECE OFF AN ASTEROID",
+   "breaking": false,
+   "summary": [
+    "China's National Space Administration released footage of its Tianwen-2 probe collecting rock from the near-Earth asteroid Kamo‘oalewa, making China the third country to sample an asteroid after the United States, whose OSIRIS-REx returned material from Bennu in 2023, and Japan, whose Hayabusa2 brought back a sample from Ryugu in 2020. The agency said the spacecraft made \"high-precision contact\" with its target area on Saturday after matching the asteroid's rotation from 30 metres above, and video showed a mechanical arm with a nozzle reaching the surface. At 46 to 58 metres across, Kamo‘oalewa is the smallest body ever visited by a spacecraft, and it spins, which the agency said forced it to design and decide in parallel with flying the mission. Tianwen-2 launched on 29 May 2025 from Xichang, and a capsule is to return the sample in 2027."
+   ],
+   "geopolitical": "Rendezvous with a small spinning object, autonomous close-proximity operation and an atmospheric-entry return are the same capabilities needed to nudge an asteroid or to approach another state's satellite, which is why a science result reads as a strategic one weeks after an American admiral said China had intercepted a missile from orbit.",
+   "socioeconomic": "Kamo‘oalewa is thought to be a fragment of the moon and is close in size to the object that flattened 2,150 square kilometres of Siberian forest at Tunguska in 1908, so the material bears on both planetary defence and whether anything in near-Earth space is worth mining. Nothing arrives until 2027."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "SINGAPORE WILL MORE THAN HALVE ITS DRINK-DRIVING LIMIT FROM MARCH 2027",
+   "breaking": true,
+   "summary": [
+    "Law Minister and Second Minister for Home Affairs Edwin Tong said on Tuesday, opening the inaugural National Road Safety Campaign at Clarke Quay, that the lower alcohol limits passed in August take effect on 1 March 2027. The breath-alcohol limit falls from 35 to 15 micrograms per 100 millilitres of breath and the blood limit from 80 to 30 milligrams per 100 millilitres — on the Home Affairs Ministry's illustration about 1.5 standard drinks for men and no more than one for women, taken three hours before driving. Two glasses of wine may now put a driver over. The limits follow 149 road deaths in 2025, a decade high, with 12 fatal drink-driving accidents and 1,716 arrests that year, and 888 arrests in the first half of 2026 against 874 a year earlier. The ministry is also weighing guidelines recommending jail for first-time offenders caught at very high readings."
+   ],
+   "geopolitical": "Tong placed the change alongside Thailand, the Philippines, Australia and South Korea, which already prescribe lower limits, so Singapore is converging on regional practice rather than setting it. That matters at the Causeway and Second Link, and for the rail link due in 2027, where drivers cross between jurisdictions with different thresholds in one evening.",
+   "socioeconomic": "A limit of roughly one drink turns a judgment call into a planning decision, shifting spending from late-night driving to point-to-point rides just as the fuel surcharges there have been made effectively permanent. Nightlife and restaurant operators, asked to display anti-drink-drive decals, carry the cost in their alcohol sales."
+  },
+  {
+   "headline": "SINGAPORE'S AGEING ESTATES ARE WAITING FOR A LOWER EN BLOC THRESHOLD",
+   "breaking": false,
+   "summary": [
+    "The Ministry of Law said amendments to the Land Titles (Strata) Act are targeted to take effect in the first quarter of 2027, and ageing developments are rearranging themselves around the date. Consent for a collective sale will fall from 80 per cent to 70 per cent for developments aged 40 to 59 years and to 65 per cent for those 60 and above; the requisition threshold for calling the meeting that forms a collective sale committee rises from 20 per cent by share value or 25 per cent by units to 35 per cent by either; and the window to collect signatures halves from 12 months to six. Estates already collecting signatures may terminate and restart under the new regime, with seven months from commencement to reach the lower threshold. About 250 private residential developments holding some 20,000 homes are 40 years or older.",
+    "Katong Shopping Centre, Neptune Court, International Plaza, Braddell View and Sultan Plaza are among those waiting before executing an agreement, and JLL names four more, including Hawaii Tower and Manhattan House, laying groundwork now; an estate that starts collecting signatures early stays bound by the present 80 per cent. Goldhill Shopping Centre, freehold, built in 1969 and six times unsuccessful, had to sign a new agreement before the change or wait two years; its 2023 attempt at S$430 million reached 78 per cent."
+   ],
+   "geopolitical": "A city-state that has run out of easy land is unlocking housing supply by making what is already built easier to demolish, rather than by reclamation or new sites. Goldhill's committee reports interest from local and Chinese developers, so redevelopment of ageing central stock is also a channel for foreign capital.",
+   "socioeconomic": "Dropping 80 per cent to 70 removes the need for 100 signatures in a thousand-unit development, transferring decision power from holdout minorities to majorities and putting a cohort of long-resident owners, many elderly, through forced rehousing. The other side is an exit for owners of lease-decayed stock with rising maintenance bills, and a visible step up in redevelopment supply in 2027."
+  }
+ ],
+ "word": {
+  "word": "ersatz",
+  "pos": "adjective (also noun)",
+  "pronunciation": "AIR-zats",
+  "definition": "Serving as a substitute for the real thing and usually inferior to it; an imitation put in place where the genuine article is unavailable, or must not be seen.",
+  "etymology": "Straight from German Ersatz, \"replacement\", from ersetzen, \"to replace\". English borrowed it for substitute goods in the First World War — ersatz coffee, ersatz bread — and kept the contempt that came with the rationing.",
+  "example": "Prosecutors say the conspirators wheeled out ersatz servers, replicas with nothing working inside them, to satisfy a Commerce Department inspection while the genuine machines carrying Nvidia's chips were already in China."
+ }
+}
