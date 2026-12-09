@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T07:25:00+08:00",
+ "coverage": {
+  "from": "2026-12-09T07:00:00+08:00",
+  "to": "2026-12-10T07:00:00+08:00",
+  "label": "Wednesday 9 December 2026, 0700 SGT → Thursday 10 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "THE FED RAISES RATES AND PUTS TWO MORE ON THE TABLE FOR 2027",
+   "breaking": true,
+   "summary": [
+    "The 12-member Federal Open Market Committee voted unanimously on Wednesday to lift its target range a quarter point to 4.00-4.25 per cent, citing “elevated” inflation and a “timely return” to the 2 per cent goal. It is the second rise this year, after September's first in three years and October's hold. The Summary of Economic Projections signals at least two more in 2027, half a percentage point by year-end, and raises the projected neutral rate to 3.4 per cent from 3.2 — the signal that rates stay higher for longer. Its 2027 projections all rose: 2.4 per cent on the Fed's preferred inflation gauge, 2.5 per cent growth, 4.2 per cent unemployment. That gauge hit a three-year high of 3.84 per cent in October and has run above target for nearly six years.",
+    "Chair Kevin Warsh said inflation is “too high” and action was needed, but that he does not believe it is deteriorating, calling the economy “strong and durably so”. Trump had posted late Tuesday that there was “no inflation” and a rise would be “ridiculous, and very unfair”, after emailing the Board of Governors on Saturday night with the same demand; Elizabeth Warren warned Warsh not to be a “sock puppet” for him. Equities erased their losses as he spoke, the S&P 500 closing 0.01 per cent up at 7,258.07, the Dow 0.01 per cent down at 50,735.17 and the Nasdaq 0.16 per cent up at 24,063.38."
+   ],
+   "geopolitical": "A second tightening delivered into a presidential demand for cuts, after an attempt to fire a governor and a criminal investigation of Warsh's predecessor. The unanimous vote and the raised neutral rate are the clearest sign yet that the pressure has not moved the committee.",
+   "socioeconomic": "Rate rises do not reach what drives this inflation — Hormuz fuel prices, and AI demand that has lifted semiconductor prices 36 per cent and electricity 17 per cent since late 2022. The cost lands on mortgages, hiring and shares instead, while the top fifth of earners do 70 per cent of American consumer spending, against 61 last year."
+  },
+  {
+   "headline": "ISRAEL'S PARLIAMENT UNDOES THE OVERHAUL AS EISENKOT SIGNS THE ULTRA-ORTHODOX",
+   "breaking": true,
+   "summary": [
+    "The Knesset voted 65-44 on Wednesday to cancel the 2025 law that changed the composition of the committee selecting Israel's judges — the first reversal of Netanyahu's judicial overhaul and a campaign promise of Gadi Eisenkot's bloc, which is also advancing repeal of the law weakening the attorney-general and of a media bill expanding government control of broadcasting. Yariv Levin, the overhaul's architect, called the fast-tracked process “scandalous” and has vowed it “will return in full”.",
+    "Hours earlier Yashar and United Torah Judaism signed a coalition agreement and filed it with the Knesset, breaking years of ultra-Orthodox alignment with Netanyahu, before a confidence vote set for Thursday at 2pm Israel time. Its national-service framework keeps exemptions for full-time yeshiva students while adding oversight and widening enlistment among other ultra-Orthodox men; the conscription wording is reported as vague. Seat counts differ: one account puts Eisenkot at 62 with UTJ's seven and Ra'am's eight on top of his 47, another at 54 against Netanyahu's 46 before the Arab-led parties' 19 seats, which are variously expected to back him from outside the cabinet or to abstain. Yashar's Hili Tropper has resigned, UTJ's Meir Porush and Eliakim Stark are named as possible dissenters, and Netanyahu has called a mass demonstration outside the Knesset."
+   ],
+   "geopolitical": "A government seated by secular, Arab and ultra-Orthodox parties at once has no precedent. Whoever is sworn in inherits the US$4bn (S$5.1bn) annual aid memorandum Trump says ends on 31 December, and the decision on resuming strikes on Iran, which Eisenkot sees no urgent need to take.",
+   "socioeconomic": "The conscription clause is the bill for the premiership and the fault line under it: an exemption for yeshiva students is the arrangement Israel's Supreme Court has struck down once already, so a coalition built on vague wording can be unmade by the court this repeal just strengthened."
+  },
+  {
+   "headline": "PAKISTAN AND AFGHANISTAN TRADE AIR STRIKES OVER A COPPER MINE",
+   "breaking": true,
+   "summary": [
+    "Pakistani jets bombed what Islamabad's information ministry called a terrorist planning and facilitation complex in Nimroz province, in Afghanistan's south-west, the day after the 5 December Reko Diq attack that killed eight people. The ministry said more than 30 militants died, including a leader it named as Sudais Baloch; Taliban authorities said the strike hit a security post, killing three and wounding four. Kabul's defence ministry said it answered at about 10.30pm in the Nushki area of Balochistan, striking a site it linked to Pakistan's Inter-Services Intelligence and killing or wounding 24 intelligence and military personnel. Pakistan called that baseless and unsubstantiated, saying electronic countermeasures brought down a drone that crashed without casualties or damage.",
+    "Neither casualty account is independently verified and Pakistan's military has given none of its own. Islamabad blames Kabul and New Delhi for backing the Balochistan Liberation Front, which claimed Reko Diq, and both reject it; a Pakistani aide said the strikes were “just the beginning”. Amu TV counted at least 15 Pakistani air or drone attacks inside Afghanistan between October 2025 and September 2026, none on this border. Barrick Mining's operations at Reko Diq, half-owned and holding one of the world's largest undeveloped copper and gold deposits, remain suspended."
+   ],
+   "geopolitical": "The fighting has moved from the Khyber-side provinces to the desert where Balochistan, Nimroz and the Iranian frontier meet — the one stretch of border Pakistan was not already defending, and a second theatre for a nuclear-armed state that has just sent troops into Saudi Arabia.",
+   "socioeconomic": "The US Export-Import Bank's US$1.25bn (S$1.6bn) of critical-minerals financing now sits behind a shut mine inside a cross-border air war, and the US$8 trillion (S$10.2 trillion) of deposits Pakistan advertises cannot be financed on security terms that include retaliatory strikes."
+  },
+  {
+   "headline": "IRAN SHUTS THE COUNTRY FOR A DAY TO SAVE ITS GAS",
+   "breaking": false,
+   "summary": [
+    "Government spokeswoman Fatemeh Mohajerani announced on Tuesday that all government offices and public institutions would close on Wednesday, with school and university lessons moved online, banks open only for essential services and military and police unaffected — to conserve energy and to slow an influenza outbreak that had already shut schools earlier this month, with IRNA reporting a surge in cases. Iran holds one of the world's largest natural gas reserves, but strikes since February have damaged its gas facilities and the American naval blockade has cut its oil exports; Bloomberg's Javier Blas said war damage has reduced gas supply considerably, raising the risk of blackouts.",
+    "The White House claimed the shutdown, posting an image of Trump beside a Bloomberg headline on it. Scott Bessent, marking 100 days of Operation Economic Outcast, said the administration assesses Iran's economy to be in an “acceleration phase” of collapse and would not say how the squeeze ends the war. Iranian drone and missile attacks on shipping and on the American warships escorting it continue daily in Hormuz, and US intelligence assesses that Iran's leaders believe they can outlast Washington — a judgment reported as hardening on the expectation that the incoming Democratic-controlled Congress will try to curtail the war."
+   ],
+   "geopolitical": "Ten months in, this is the first time war damage has stopped the country rather than a sector of it, and both capitals will read it as vindication: Washington that pressure produces terms, Tehran that holding out is survivable. Nothing in it touches Iran's seven conditions for reopening the strait.",
+   "socioeconomic": "A state holding the world's second-largest gas reserves is rationing heat to about 90 million people entering winter, with record inflation already running. The closure trades a day of output for fuel, a choice a damaged grid will force repeatedly before March."
+  },
+  {
+   "headline": "AUSTRALIA'S BIGGEST GROCER STAYS OFFLINE AND TRUMP CALLS IN THE BANKS",
+   "breaking": false,
+   "summary": [
+    "Woolworths kept online shopping shut for Woolworths, Big W and Milkrun for a second day after finding further unauthorised activity across additional systems, refunding orders while stores in Australia and New Zealand stayed open. It said last week that hackers reached a database of 14 million customer records, and its chief executive said she could not verify that data offered on the dark web was the company's. Home Affairs Minister Tony Burke held an emergency meeting with the major supermarkets on Wednesday, after a National Security Committee meeting, and said shelves were stocked and supply lines unaffected. Australia Post said information on about five million customers may have been accessed, with employee counts given as about 335,000 and 388,000, and that banking, card and identity documents were not reached. Neither attack is attributed and whether they are linked is unresolved.",
+    "In Washington, Trump met his AI advisers, JD Vance and the chief executives of JPMorgan Chase, Goldman Sachs and Southern Company over AI-driven threats to banking, energy and emergency services, after a run of breaches attributed to increasingly automated tools. Intelligence chief Jay Clayton urged the companies to tell the government about attacks, a reporting question the White House AI task force discussed in November. Nvidia said most of the data a hacking group posted came from a third-party supplier."
+   ],
+   "geopolitical": "One government convened its grocers and another its banks within a day: states treating retail and payments as defence problems. Canberra has nobody to deter while the attacks are unattributed, and Washington's own ask is voluntary disclosure, so the answer to a fortnight that stopped battery plants, ports, a post office and a supermarket chain is a meeting.",
+   "socioeconomic": "Nineteen million records in a country of 27 million, and a national grocer's online channel gone for two days before Christmas, is the first time this wave has reached household supply rather than industrial output. Woolworths cannot say whether the data on sale is its own."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "THE COE ANOMALY REVERSES AND CATEGORY B RETAKES THE LEAD",
+   "breaking": false,
+   "summary": [
+    "In Wednesday's tender, Category A premiums for smaller cars and electric vehicles eased 1 per cent to S$128,790 from S$130,100, while Category B premiums for larger and more powerful cars rose 2.7 per cent to S$128,989 from S$125,600 on 18 November — putting Category B back above Category A, which had exceeded it six times in 2026, with the gap down to S$199. Open-category Category E fell 5.2 per cent to S$128,889, commercial Category C rose 1.3 per cent to S$93,001 and motorcycle Category D 0.1 per cent to S$10,501.",
+    "Kah Motor Singapore's chief executive Nicholas Wong said the exercise “suggests that the market is overpriced and ready for correction”, Category A having outpaced Category B. Wearnes Automotive's Corinne Chua attributed falling unsuccessful Category A bids to loan curbs on private-hire registrations. The EV Early Adoption Incentive expires on 31 December and the Vehicular Emissions Scheme is scaled down from 1 January, cutting the maximum combined rebate from S$30,000 to S$20,000. Wednesday was the second-last tender of 2026, and the review prompted by the narrowing A-B gap is due by the first half of 2027, with a merged category and a fee-and-rebate design among the proposals."
+   ],
+   "geopolitical": "Singapore runs the only national auction for the right to own a car, so the review's answer — whether road space is priced by engine output or by vehicle value — is the reference case for cities rationing cars without one. A merged category would end the arbitrage that made a small car's certificate dearer than a large one's.",
+   "socioeconomic": "A buyer registering an electric car in January rather than December loses up to S$10,000 of rebate, so the step-down pulls demand into the last three weeks of the year and will flatter the final tender. At S$129,000 the licence costs more than many of the cars it admits."
+  },
+  {
+   "headline": "THE WAR'S DETOUR, MEASURED IN KILOMETRES, AND CHANGI'S SHARE OF IT",
+   "breaking": false,
+   "summary": [
+    "A study the International Air Transport Association published on Wednesday put the cost of Middle East airspace closures between March and October at 73.3 million extra kilometres across the 482,358 flights analysed, an average of 152km each, and 68,605 extra flight hours across 460,067 flights, an average of 8.9 minutes. The gap against the same months of 2025 narrowed from 461km and 22 minutes a flight in March to 18.7km and 6.1 minutes in October as routing options returned, though journeys remain longer than before the 28 February strikes on Iran. Iraqi and Kuwaiti airspace still carries far fewer flights than before the war, and Iranian airspace none at all. Singapore services to London, Paris and Frankfurt had flown over Iran, Iraq and the Gulf, and avoiding that airspace added up to three hours.",
+    "Longer routes raise fuel burn, operating costs and emissions and occupy each aircraft and crew for more of the day, IATA said, though it called it “misleading” to read higher fares straight off distance, since prices also turn on demand and competition. Changi has gained from the rerouting: more than 400 additional flights to Frankfurt, London, Munich, Paris, Perth and Sydney ran between March and May to fill capacity Middle Eastern carriers cancelled, and Singapore Airlines added frequencies to Manchester, Milan, Munich and London Gatwick in the second half of 2026, putting 471-seat A380s on Frankfurt in place of 264-seat 777s."
+   ],
+   "geopolitical": "Iran's airspace has not come back and Iraq's and Kuwait's only partly, so the Europe-Asia network is now built to route around three countries rather than through them — a durable consequence of a war with no settlement, and why a hub south of the closures collects what the Gulf hubs lose.",
+   "socioeconomic": "IATA's caution is the honest part: 8.9 minutes a flight is not a fare rise, it is fuel, crew hours and aircraft utilisation. Those are the costs behind the forecast of higher 2027 airfares, on carriers whose profit is already about US$4.50 (S$5.80) a passenger."
+  }
+ ],
+ "word": {
+  "word": "immiseration",
+  "pos": "noun",
+  "pronunciation": "ih-miz-uh-RAY-shun",
+  "definition": "The systematic impoverishment of a population; the process by which people are made steadily poorer, not by one shock but by conditions deliberately held in place.",
+  "etymology": "A calque of German Verelendung, \"making wretched\", from Elend, \"misery\" — coined in 19th-century political economy for what industry was said to do to workers. English back-formed the verb immiserate in the 1940s, from Latin miser, \"wretched\".",
+  "example": "Iran closed every government office for a day to save gas and slow a flu outbreak, while the US Treasury secretary called the immiseration an \"acceleration phase\" and declined to say how it ends the war."
+ }
+}

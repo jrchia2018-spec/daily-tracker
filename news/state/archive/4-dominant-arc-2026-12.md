@@ -59,3 +59,8 @@ Moved from the rolling list to hold it near 40 questions; the oldest plain-dated
 - moved 9 Dec, unanswered, under the ~40 cap: 4 Dec — Bill C-39 goes to the Canadian Senate and BAAJA is now law: does C-39 clear unamended, does another G7 state formally revise its 2030 target, and does the first BAAJA challenge test the standing provision or the deadline-suit right?
 - moved 9 Dec, unanswered, under the ~40 cap: 4 Dec — HDB will name the first HIP 2 blocks in 2027: how many of the 60-to-70-year-old blocks are in that batch, and does the polling threshold change from HIP's?
 
+## Open questions retired on age, moved 10 Dec 2026
+- 5 Dec — TSMC has pledged another US$100bn without a spending timetable: is a schedule published, is the next phase sited in Texas, and does any leading-edge node move off Taiwan before 2030?
+- 5 Dec — Officials assess that Artex, an open-source AI framework, opened an unclassified CIA system, the FBI's National Crime Information Center and Agriculture Department networks: is the intrusion officially confirmed and attributed, and does a federal rule follow on agentic AI inside government networks?
+- 5 Dec — The Transformation Grant caps full-day childcare at S$1,200 from mid-2027 and S$600 by 2030: how many of the 296 remaining operators join, and does the cap hold without a further fall in operator numbers?
+- 5 Dec — LTA's first quarterly AV report records seven incidents and a Grab pause at signalised junctions: does Grab resume left turns there, and are the four 31 October to 6 November incidents published with findings?
