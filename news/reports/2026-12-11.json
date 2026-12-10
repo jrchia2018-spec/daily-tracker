@@ -1,0 +1,121 @@
+{
+ "schema": 1,
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T07:20:00+08:00",
+ "coverage": {
+  "from": "2026-12-10T07:00:00+08:00",
+  "to": "2026-12-11T07:00:00+08:00",
+  "label": "Thursday 10 December 2026, 0700 SGT \u2192 Friday 11 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "NETANYAHU IS VOTED OUT, AND EISENKOT TAKES OFFICE WITHOUT A MAJORITY",
+   "breaking": true,
+   "summary": [
+    "The Knesset approved Israel's 38th government on Thursday afternoon by 58 votes to 50, with 11 or 12 abstentions depending on the count, ending the premiership of Benjamin Netanyahu, the country's longest-serving prime minister. Gadi Eisenkot, a centre-right former chief of the general staff, was sworn in as the 15th prime minister and also holds interior and religious services; Avigdor Liberman, Yair Lapid and Yair Golan take posts, and Itamar Ben-Gvir leaves the national security ministry he used to pull the cabinet to the far right.",
+    "The coalition holds 54 of 120 seats and depends on Arab-led parties, Ra'am among them, supporting it from outside the cabinet. Eisenkot told the chamber he would close a chapter \"of rupture and division\", praised President Trump, who said hours earlier \"I think he'll do a great job\", and promised a \"historic conscription framework\" defining who counts as a Torah student \u2014 the concession to United Torah Judaism that made the vote possible, which he conceded \"cannot be resolved in a week\".",
+    "Netanyahu called the arrangement illegitimate and accused Eisenkot of \"deliberately choosing a minority government controlled by his partners who support terrorism\". His own MK Nir Barkat had urged him to resign so Likud could join a unity government. He is not retiring: his campaign to return began the same evening."
+   ],
+   "geopolitical": "The aid memorandum lapses on 31 December and the Iran war's next decision sits with Washington, so the first test is whether a prime minister who thanked Trump by name can convert goodwill into terms Netanyahu could not get. A government of 54 cannot ratify anything contentious: allies gain a congenial interlocutor with less capacity to deliver.",
+   "socioeconomic": "The conscription framework is the fault line: the High Court ruled in June 2024 that yeshiva exemptions have no legal basis, so a deal written to keep UTJ inside the coalition invites the same challenge that helped destroy the last government. Reservists who carried three years of war are asked to accept it as the price of removing Netanyahu."
+  },
+  {
+   "headline": "INFLATION REFUSES TO FALL AND THE MARKET DECIDES THE AI BUILD-OUT CAN STALL",
+   "breaking": true,
+   "summary": [
+    "November's consumer price index fell 0.1 per cent on the month but the annual rate held at 3.7 per cent, gasoline down 8.6 per cent doing all the work; core prices rose 0.2 per cent for an annual 2.9 per cent. A day after the Federal Reserve raised rates and projected two more increases in 2027, it gave the market nothing; James Bullard called a January rise a \"close call\".",
+    "The Dow Jones Industrial Average fell 1,586.58 points, or 3.13 per cent, to 49,148.59, its worst day since 5 November; the S&P 500 lost 2.91 per cent to 7,046.57 and the Nasdaq Composite 3.03 per cent to 23,334.34. The Philadelphia semiconductor index fell 4.7 per cent and the VIX closed at 26.23, up about 26 per cent.",
+    "The trigger was not the price data. Nscale paused construction of the West Virginia data centre it is building for Anthropic \u2014 the first visible crack in the financing chain carrying the AI trade \u2014 and chip shares gave back Wednesday's rally and more."
+   ],
+   "geopolitical": "A Fed still tightening into 3.7 per cent inflation keeps the dollar bid and the cost of dollar debt rising for every government that borrows in it, which is the mechanism by which American price pressure becomes a fiscal problem in Jakarta and Nairobi rather than Washington.",
+   "socioeconomic": "A paused data centre is a more serious signal than a paused share price: the AI build-out has been the largest source of American investment growth, so if its financing dries up the capital spending that lifted third-quarter growth to 4.3 per cent goes with it \u2014 and the Fed is tightening into a slowdown it cannot yet see."
+  },
+  {
+   "headline": "SOUTH KOREA IMPEACHES ITS CHIEF JUSTICE FOR THE FIRST TIME IN ITS HISTORY",
+   "breaking": true,
+   "summary": [
+    "The National Assembly voted on Thursday to impeach Jo Hee-de, chief justice of the Supreme Court, on six grounds spanning alleged constitutional violations during last year's martial law episode and administrative and spending irregularities. No chief justice has been impeached before; a 1985 motion against Yoo Tai-heung failed.",
+    "The motion came from the ruling Democratic Party and four minor opposition parties; People Power Party lawmakers scuffled with officials outside the Speaker's office beforehand. Jo is suspended immediately, with the head of the National Court Administration acting in his place, and rejects every allegation, arguing that trial procedures and justice appointments lie solely within judicial independence.",
+    "The Constitutional Court now has up to 180 days to decide, and at least six of its justices must vote to remove him."
+   ],
+   "geopolitical": "Nothing in the alliance changes, but the Constitutional Court becomes the arbiter of Korean politics for a second consecutive year, and a treaty ally spends up to six months with the head of its judiciary suspended.",
+   "socioeconomic": "The precedent is the point. Impeachment of the judiciary's head by a legislative majority, whatever the merits of the six charges, establishes that a parliament can suspend the chief justice, and every future Korean court will decide cases knowing it."
+  },
+  {
+   "headline": "THREE HOURS BEHIND CLOSED DOORS, AND THE VERDICT IS COUNTERINTELLIGENCE CATASTROPHE",
+   "breaking": false,
+   "summary": [
+    "Jensen Huang spent nearly three hours in classified session with the House Intelligence Committee on Thursday and left without comment. \"From start to finish, this is a counterintelligence catastrophe,\" said Jim Himes, its senior Democrat, who added that the federal government has still not questioned Huang about potential security breaches and \"we just don't know what damage was done\". Chairman Rick Crawford said members \"got answers\" but he was \"disappointed in his inability to answer some questions\"; Pat Fallon said Huang should not be chief executive. No transcript or summary will be released.",
+    "In a written statement beforehand he called his affair with Alice Huang \"a serious personal mistake\" that \"also reflected poor judgment about security\", and set out measures to stop chips being smuggled. Nvidia's quarterly report, filed five days late in its first missed deadline since 2006, cut his base salary to one dollar, bars him from the cash incentive plan until 2028 and from new equity in March, and warns that fines over deliveries to a Taiwanese customer are \"reasonably possible and could be material\".",
+    "Marco Rubio said the State Department and National Security Council have different priorities on chip exports from the Commerce Department, which \"promotes business\". Nvidia's shares have erased every gain since Huang returned."
+   ],
+   "geopolitical": "A secretary of state conceding that his own government cannot agree what to sell and to whom tells Beijing, and every intermediary in Singapore and Malaysia, that American export control is a contest between agencies rather than a settled rule \u2014 precisely the gap diversion exploits.",
+   "socioeconomic": "The dollar salary costs Huang almost nothing, since his pay has always come in stock, and investors treated it as such. What moved the shares is the admission that penalties could be material, and that the company's controls were weak enough to need the filing delayed."
+  },
+  {
+   "headline": "THE SENATE TURNS ON THE IRAN WAR'S CONDUCT JUST AS ITS LEVER SLIPS AWAY",
+   "breaking": false,
+   "summary": [
+    "At what is expected to be the last confirmation hearing before Democrats take the chamber in January, senators of both parties used the nomination of Lieutenant General Patrick Frank as deputy CENTCOM commander to attack the Army's report on the 1 March strike at Port Shuaiba that killed six American soldiers. Frank could not explain why the wounded count was redacted, or why a colonel led the investigation; Angus King said the report read more like a news story than an analysis.",
+    "The lever disappeared the same week. The House passed a short-term funding bill 344-74 running to 19 March, stripped of the statutory fence on offensive Iran operations Democrats had spent a fortnight negotiating, and Senate leader John Thune moved to take it up before money expires at midnight Friday. Tammy Duckworth's argument that the naval blockade is itself an offensive operation under international law was the sticking point, and did not survive.",
+    "The New York Times reported that the blockade and sanctions have broken a health system once held up as a regional model, with shortages and soaring prices for medicines and vaccines."
+   ],
+   "geopolitical": "Ten months in, Congress has gone from authorising nothing to investigating conduct while funding everything, and the administration can read the fence's collapse as licence to treat the blockade as indefinitely defensive. The next constraint is political rather than statutory, and arrives with a Democratic Senate in January.",
+   "socioeconomic": "A war fought through a blockade produces casualties in pharmacies rather than on battlefields, and the medicine shortages now documented inside Iran will outlast any settlement, because supply chains and vaccination coverage take years to rebuild."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "PASSPORT DATA OF 1.7 MILLION PASSENGERS IS TAKEN OUT OF CHANGI'S CLOUD",
+   "breaking": true,
+   "summary": [
+    "Changi Airport Group said on Thursday that unauthorised access to one of its cloud environments, detected on 6 December, exposed personal data tied to flight bookings \u2014 passport information included \u2014 for about 1.7 million passengers. No critical airport systems were affected and flights ran normally; card and banking details were not taken. CAG apologised, isolated the systems, notified the authorities and told passengers to expect scam calls impersonating airlines, the airport and government agencies.",
+    "It will not say who was responsible, when the affected passengers travelled, or why disclosure took four days beyond saying it first had to assess the breach and notify regulators.",
+    "It was not the day's only breach: Atlas Kitchen put the November attack on its restaurant platform at about 340,000 diners across 74 merchant accounts, with scammers already using genuine order details, and James Cook University said student data was exposed in an attack on its Singapore and Australian systems."
+   ],
+   "geopolitical": "Passport numbers are the document behind every border crossing, so 1.7 million of them is an immigration-fraud input rather than a privacy problem \u2014 an incident other states have standing to ask Singapore about, and the first of this run of breaches to touch national infrastructure.",
+   "socioeconomic": "The scam wave is the certain cost: a call carrying a traveller's real itinerary and passport number defeats the advice Singaporeans have been given, and the four-day gap between detection and disclosure was the window in which that data was most useful."
+  },
+  {
+   "headline": "HDB WILL BUILD 20,000 FLATS NEXT YEAR, AND A RECORD SHARE ARE FOR ONE PERSON",
+   "breaking": false,
+   "summary": [
+    "The Housing Board will launch about 20,000 build-to-order flats across three sales exercises in 2027, of which roughly 7,400 \u2014 some 40 per cent \u2014 will be two-room flexi units: the highest annual supply of that type on record, and part of a plan for 20,000 of them between 2026 and 2028. About 3,800 flats will carry waiting times under three years.",
+    "February's exercise offers about 4,300 BTO flats in Bishan, Tampines, Tengah and Toa Payoh, alongside about 5,000 in a concurrent sale of balance flats.",
+    "National Development Minister Chee Hong Tat said the eligibility age for singles stays at 35 for now, because lowering it before supply rises would only intensify competition among them. The median application rate for first-time singles hit 8.8 in November; the family rate for three-room and larger flats rose from 1.4 in June to 2.7."
+   ],
+   "geopolitical": "A state that can commit to 20,000 units and name the towns fourteen months out is advertising planning capacity most of its peers cannot match \u2014 while competing for the same regional construction labour and materials as everyone else.",
+   "socioeconomic": "Forty per cent of new supply in two-room flats is a demographic admission: Singapore is building for one-person and elderly households at a scale it never has. Holding the singles age at 35 while application rates run at 8.8 keeps the queue as the rationing device, so those most affected wait rather than bid."
+  },
+  {
+   "headline": "SINGAPORE'S HAZE LAW REACHES TWO LISTED PALM-OIL COMPANIES",
+   "breaking": false,
+   "summary": [
+    "Bumitama Agri disclosed on Thursday that the National Environment Agency served a further notice on 8 December setting out three suspected offences under the Transboundary Haze Pollution Act: contributing to cross-border forest fires that cause haze in Singapore, withholding requested documents, and obstructing an authorised officer. It must produce the documents by 18 December and identify any Indonesian law preventing disclosure. Golden Agri International got a similar notice on 5 December and says it has complied.",
+    "The two are among ten Singapore-based companies served notices in October, the first time the 2014 act has been used at this scale.",
+    "The context is a year Singaporeans will remember by its air: \"haze\" was the country's top Google search term of 2026."
+   ],
+   "geopolitical": "The act asserts jurisdiction over conduct in Indonesia by companies listed here, and the demand that Bumitama name the Indonesian law blocking disclosure forces the conflict-of-laws question Jakarta has spent a decade avoiding. How Singapore handles a refusal grounded in that law sets the template for the regime.",
+   "socioeconomic": "Twelve years of an unused statute taught the plantation sector that haze was a diplomatic matter, not a legal liability. Document deadlines and obstruction charges change that for every listed grower, and the cost lands first on those with Singapore listings to protect."
+  },
+  {
+   "headline": "A SEOUL MINISTER-DESIGNATE APOLOGISES FOR CALLING SINGAPORE'S COMMUNITIES THE DIRTIEST RACES",
+   "breaking": false,
+   "summary": [
+    "Han Jun-ho, South Korea's nominee for interior and safety minister, wrote to Singapore's ambassador in Seoul, Wong Kai Jiun, on 6 December apologising for remarks he made as an MBC newscaster in September 2011, when he said he was surprised Singapore was clean despite being home to what he called the dirtiest races in the world. He acknowledged the language disparaged the country's ethnic communities and belittled them.",
+    "Wong replied the next day that he had been shocked, but took note of Han's assurance that the words do not reflect his current views.",
+    "Han faced his confirmation hearing on Thursday, with opposition lawmakers pressing President Lee Jae Myung to withdraw the nomination over this and alleged discrepancies in his credentials."
+   ],
+   "geopolitical": "Singapore accepted the apology and closed the matter in a day \u2014 the practised response of a small state that cannot afford a grievance with a top-ten trading partner, and one that leaves the nomination to Seoul's politics, where Singapore wants it.",
+   "socioeconomic": "The remark was about Singapore's Malay and Indian communities, and the apology travels further at home than the slight did: casual racial contempt aired on air without consequence in 2011, answered only now that its author wants a cabinet post."
+  }
+ ],
+ "word": {
+  "word": "quondam",
+  "pos": "adjective",
+  "pronunciation": "KWON-dam",
+  "definition": "Former; that which once was and is no longer \u2014 used of a person or thing in the office or role it has since left.",
+  "etymology": "Straight from Latin quondam, \"formerly, at one time\", built from quom (an older form of cum, \"when\") plus the suffix -dam. It entered English in the 16th century as a noun for a displaced office-holder before settling into its adjectival use.",
+  "example": "Israel's quondam prime minister spent the evening of his removal not conceding but campaigning, calling the government that replaced him illegitimate within an hour of the 58-50 vote."
+ }
+}
