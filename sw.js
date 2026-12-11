@@ -1,5 +1,5 @@
 // Basic offline support: cache the app shell, always hit the network for API calls.
-const CACHE = 'tracker-v63';
+const CACHE = 'tracker-v64';
 const SHELL = [
   '.',
   'index.html',

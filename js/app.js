@@ -825,9 +825,12 @@ function frequentFoods(limit = 8) {
     .map(([, e]) => e)
     .sort((a, b) => b.count - a.count || b.lastDate.localeCompare(a.lastDate))
     .slice(0, limit)
-    // A weighed food keeps its last portion. A portion food goes back to one
-    // serving: its entry holds totals, and that entry alone may have been changed.
-    .map(e => withFoodEdit({ ...(e.last.per100 ? e.last : oneServingOf(e.last)), count: e.count }));
+    // Always ONE serving of the last entry: its figures are totals, and that
+    // entry alone may have been changed. A weighed food still keeps the weight
+    // it was last logged at, per serving: until 11 Dec 2026 it came back
+    // whole, so after "2 servings" of a 31 g scoop the next one opened at
+    // 62 g (the owner's banana whey).
+    .map(e => withFoodEdit({ ...oneServingOf(e.last), count: e.count }));
 }
 
 // The daily supplement stack (settled 1 Aug 2026). Edit this list to change
