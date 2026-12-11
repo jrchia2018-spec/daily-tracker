@@ -71,3 +71,10 @@ Moved from the rolling list to hold it near 40 questions; the oldest plain-dated
 - moved 11 Dec 2026 under the ~40-question cap: 6 Dec — The military has executed a man by firing squad without any federal court reviewing his constitutional claims: does the deference holding reach other courts-martial sentences, and does any state cite the method?
 - moved 11 Dec 2026 under the ~40-question cap: 6 Dec — Metreweli has asked frontier developers for a permanent human-supervision commitment and outside pre-release testing: does any lab give it, and is AI Security Institute funding raised above £80m?
 - moved 11 Dec 2026 under the ~40-question cap: 6 Dec — Hezbollah has moved from protest to a declared political campaign against disarmament: do the 13 referred to the Judicial Council come to trial, and does the cabinet's disarmament track slow?
+
+- answered 12 Dec 2026: 11 Dec (first asked 8 Dec) — Hegseth has a drafted order to suspend all Ukraine support and redeploy from Europe if funding lapses: the House has passed a stopgap, so is it enacted by Friday midnight, is the memorandum issued, and is any unit moved? — Answer: the Senate passed the stopgap 85-14 before the midnight deadline and funding ran to 19 March, so the lapse never occurred, the memorandum was not issued and no unit moved.
+
+Open questions moved out on 12 Dec 2026 under the ~40 cap (oldest first, unanswered):
+- 6 Dec — The JS-SEZ stands at 45 per cent implementation with its blueprint still unlaunched: does the blueprint appear in early 2027, does the implemented share rise, and does the foreign-professional pass mechanism take effect?
+- 6 Dec — Instarem has frozen all services and Amaze cards over unspecified "irregular activity" and Standard Chartered has given no cause for a nine-hour outage: are either explained, and do MAS or the PDPC act on the month's run of failures?
+- 6 Dec — OCBC, JPMorgan and Morgan Stanley have blocked third-party AI agents while MAS has deferred agentic AI to a 2027 consultation: do DBS and UOB block outright, and does MAS rule before the consultation closes?

@@ -1,121 +1,114 @@
 {
  "schema": 1,
- "date": "2026-12-11",
- "generatedAt": "2026-12-11T07:20:00+08:00",
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T07:20:00+08:00",
  "coverage": {
-  "from": "2026-12-10T07:00:00+08:00",
-  "to": "2026-12-11T07:00:00+08:00",
-  "label": "Thursday 10 December 2026, 0700 SGT \u2192 Friday 11 December 2026, 0700 SGT"
+  "from": "2026-12-11T07:00:00+08:00",
+  "to": "2026-12-12T07:00:00+08:00",
+  "label": "Friday 11 December 2026, 0700 SGT \u2192 Saturday 12 December 2026, 0700 SGT"
  },
  "global": [
   {
-   "headline": "NETANYAHU IS VOTED OUT, AND EISENKOT TAKES OFFICE WITHOUT A MAJORITY",
+   "headline": "TRUMP ANNOUNCES TWO HOLIDAY CEASEFIRES ON A DAY RUSSIA KILLS 25 ON ZAPORIZHZHIA BUSES",
    "breaking": true,
    "summary": [
-    "The Knesset approved Israel's 38th government on Thursday afternoon by 58 votes to 50, with 11 or 12 abstentions depending on the count, ending the premiership of Benjamin Netanyahu, the country's longest-serving prime minister. Gadi Eisenkot, a centre-right former chief of the general staff, was sworn in as the 15th prime minister and also holds interior and religious services; Avigdor Liberman, Yair Lapid and Yair Golan take posts, and Itamar Ben-Gvir leaves the national security ministry he used to pull the cabinet to the far right.",
-    "The coalition holds 54 of 120 seats and depends on Arab-led parties, Ra'am among them, supporting it from outside the cabinet. Eisenkot told the chamber he would close a chapter \"of rupture and division\", praised President Trump, who said hours earlier \"I think he'll do a great job\", and promised a \"historic conscription framework\" defining who counts as a Torah student \u2014 the concession to United Torah Judaism that made the vote possible, which he conceded \"cannot be resolved in a week\".",
-    "Netanyahu called the arrangement illegitimate and accused Eisenkot of \"deliberately choosing a minority government controlled by his partners who support terrorism\". His own MK Nir Barkat had urged him to resign so Likud could join a unity government. He is not retiring: his campaign to return began the same evening."
+    "Trump posted that Putin had agreed to two ceasefires in Ukraine, one running 31 December to 2 January and one 6 to 8 January, each beginning a minute past midnight, and that he had asked for 24 to 26 December as well, which both sides are considering. The two also finalised a prisoner exchange of 3,404 people, 1,702 from each country, arranged in the Abu Dhabi talks. Yuri Ushakov said Putin proposed both the pauses and the swap during a 45-minute call, the seventh between the leaders this year. Zelensky said \"the American President proposed a ceasefire, and Ukraine supports it\" and confirmed Kyiv had agreed to the exchange.",
+    "The announcement came hours after Russian strikes killed 25 people in Zaporizhzhia: 20 on a municipal bus crossing a bridge in the middle of the working day, five earlier on a minibus in the Oleksandrivskyi district, with 13 to 16 injured and further strikes landing near the scene while rescuers worked. Zelensky called it an \"absolutely insane, savage Russian strike\" and said it was deliberate. Moscow had not commented by Friday evening.",
+    "Separately, a car bomb in central Kyiv \u2014 a rare attack of its kind in the capital \u2014 killed Brigadier General Serhii Sirchenko, deputy commander of Operational Command North and former commander of the 11th Army Corps, with Lieutenant Colonel Bohdan Kalyniuk, Major Viktor Romaniuk and former national guardsman Serhii Ohii. The SBU called it part of a Russian policy of destabilisation; Mayor Vitali Klitschko said it was unconnected to the air attacks."
    ],
-   "geopolitical": "The aid memorandum lapses on 31 December and the Iran war's next decision sits with Washington, so the first test is whether a prime minister who thanked Trump by name can convert goodwill into terms Netanyahu could not get. A government of 54 cannot ratify anything contentious: allies gain a congenial interlocutor with less capacity to deliver.",
-   "socioeconomic": "The conscription framework is the fault line: the High Court ruled in June 2024 that yeshiva exemptions have no legal basis, so a deal written to keep UTJ inside the coalition invites the same challenge that helped destroy the last government. Reservists who carried three years of war are asked to accept it as the price of removing Netanyahu."
+   "geopolitical": "The windows Moscow accepted cover New Year and Orthodox Christmas and skip 25 December, so Russia sets the calendar of a pause it is seen to grant rather than concede, and the swap gives Washington a deliverable that touches neither territory nor sanctions nor the shape of any settlement.",
+   "socioeconomic": "For civilians in Zaporizhzhia the practical effect of the announcement is that ordinary movement stays lethal for another nineteen days before the first window opens."
   },
   {
-   "headline": "INFLATION REFUSES TO FALL AND THE MARKET DECIDES THE AI BUILD-OUT CAN STALL",
+   "headline": "THE SENATE FUNDS THE GOVERNMENT AND DECLINES TO FENCE THE WAR",
    "breaking": true,
    "summary": [
-    "November's consumer price index fell 0.1 per cent on the month but the annual rate held at 3.7 per cent, gasoline down 8.6 per cent doing all the work; core prices rose 0.2 per cent for an annual 2.9 per cent. A day after the Federal Reserve raised rates and projected two more increases in 2027, it gave the market nothing; James Bullard called a January rise a \"close call\".",
-    "The Dow Jones Industrial Average fell 1,586.58 points, or 3.13 per cent, to 49,148.59, its worst day since 5 November; the S&P 500 lost 2.91 per cent to 7,046.57 and the Nasdaq Composite 3.03 per cent to 23,334.34. The Philadelphia semiconductor index fell 4.7 per cent and the VIX closed at 26.23, up about 26 per cent.",
-    "The trigger was not the price data. Nscale paused construction of the West Virginia data centre it is building for Anthropic \u2014 the first visible crack in the financing chain carrying the AI trade \u2014 and chip shares gave back Wednesday's rally and more."
+    "The Senate passed the House stopgap 85-14 on Friday, hours before money ran out at midnight, funding the government to 19 March and the Department of Veterans Affairs, military construction and the legislative branch to 30 September 2027. It places no restriction on the war with Iran: the statutory fence on offensive operations Democrats spent the week trying to attach is gone, and with it the last appropriations lever before the chamber changes hands in January. John Thune had wanted a larger package carrying the defence authorisation and the renewal of FISA Section 702, and could not move it.",
+    "CENTCOM said on Friday it had now redirected 170 vessels, up from 166 a week ago, with traffic through the strait running about 80 per cent below pre-war levels, and Admiral Brad Cooper put the blockade's cost to Iran at more than US$35 billion (S$44.8 billion) in lost oil revenue. The IRGC repeated unverified claims of tankers striking mines in the strait."
    ],
-   "geopolitical": "A Fed still tightening into 3.7 per cent inflation keeps the dollar bid and the cost of dollar debt rising for every government that borrows in it, which is the mechanism by which American price pressure becomes a fiscal problem in Jakarta and Nairobi rather than Washington.",
-   "socioeconomic": "A paused data centre is a more serious signal than a paused share price: the AI build-out has been the largest source of American investment growth, so if its financing dries up the capital spending that lifted third-quarter growth to 4.3 per cent goes with it \u2014 and the Fed is tightening into a slowdown it cannot yet see."
+   "geopolitical": "Congress has now passed its last pre-January opportunity to put a statutory limit on a war it has never authorised, so the only remaining checks on the blockade are the executive's own and whatever a Democratic Senate can legislate against a veto from February onwards.",
+   "socioeconomic": "Funding to 19 March removes the threat that was to have triggered Hegseth's drafted suspension of Ukraine support and the redeployment of forces in Europe, and it keeps federal pay and benefits flowing through a quarter in which the unemployment systems that distribute some of them are already offline."
   },
   {
-   "headline": "SOUTH KOREA IMPEACHES ITS CHIEF JUSTICE FOR THE FIRST TIME IN ITS HISTORY",
+   "headline": "A STATE DECLARES AN EMERGENCY AS AI-ASSISTED ATTACKS REACH BENEFITS, PENSIONS AND 80 FEDERAL SITES",
    "breaking": true,
    "summary": [
-    "The National Assembly voted on Thursday to impeach Jo Hee-de, chief justice of the Supreme Court, on six grounds spanning alleged constitutional violations during last year's martial law episode and administrative and spending irregularities. No chief justice has been impeached before; a 1985 motion against Yoo Tai-heung failed.",
-    "The motion came from the ruling Democratic Party and four minor opposition parties; People Power Party lawmakers scuffled with officials outside the Speaker's office beforehand. Jo is suspended immediately, with the head of the National Court Administration acting in his place, and rejects every allegation, arguing that trial procedures and justice appointments lie solely within judicial independence.",
-    "The Constitutional Court now has up to 180 days to decide, and at least six of its justices must vote to remove him."
+    "Wes Moore declared a state of emergency in Maryland on Friday after attacks took BEACON, the state unemployment portal, offline, a step that lets him mobilise the National Guard and find other ways to pay benefits. The New York Times counted at least 25 states affected; nine had portals down, among them Kansas, Missouri, New Jersey, Pennsylvania, South Dakota, Texas, Utah and Wisconsin. The Associated Press reported a surge of claims filed in the names of dead people and unusual changes to beneficiaries' email and banking details. A federal criminal investigation is open, and the attribution to artificial intelligence so far belongs to the states and to reporters, not to investigators.",
+    "The research firm Infrawatch said Chinese-speaking hackers used an AI toolset called Artex to compromise more than 80 United States government websites within hours this week, planting web shells as footholds; Artex is the same tool officials suspect in the recent breach of an unclassified system used by the CIA and the Office of the Director of National Intelligence. CISA declined to comment.",
+    "Principal Financial entered a ninth day with retirement accounts locked after it found suspicious activity on 2 December; its 42,000 plans cover more than 11 million eligible participants, who cannot move investments, take loans, draw distributions or change beneficiaries, and two are suing under ERISA. Deloitte said United States employee payroll data was caught in a separate incident, and Anthony Albanese said Australia is attacked every six minutes."
    ],
-   "geopolitical": "Nothing in the alliance changes, but the Constitutional Court becomes the arbiter of Korean politics for a second consecutive year, and a treaty ally spends up to six months with the head of its judiciary suspended.",
-   "socioeconomic": "The precedent is the point. Impeachment of the judiciary's head by a legislative majority, whatever the merits of the six charges, establishes that a parliament can suspend the chief justice, and every future Korean court will decide cases knowing it."
+   "geopolitical": "The same toolset appears behind an intelligence-network intrusion and a sweep of 80 public websites in hours, which collapses the interval between access and compromise to less than the time any agency needs to notice, and leaves attribution trailing the damage by weeks rather than days.",
+   "socioeconomic": "The systems failing are the ones people cannot route around: an unemployment cheque has no alternative issuer, and a 401(k) frozen for nine days is a household's savings held still while markets move, which is why the first lawsuit arrived before the first explanation."
   },
   {
-   "headline": "THREE HOURS BEHIND CLOSED DOORS, AND THE VERDICT IS COUNTERINTELLIGENCE CATASTROPHE",
+   "headline": "ONE RESEARCHER WALKS THROUGH THE BORDER SYSTEMS OF SIX COUNTRIES",
    "breaking": false,
    "summary": [
-    "Jensen Huang spent nearly three hours in classified session with the House Intelligence Committee on Thursday and left without comment. \"From start to finish, this is a counterintelligence catastrophe,\" said Jim Himes, its senior Democrat, who added that the federal government has still not questioned Huang about potential security breaches and \"we just don't know what damage was done\". Chairman Rick Crawford said members \"got answers\" but he was \"disappointed in his inability to answer some questions\"; Pat Fallon said Huang should not be chief executive. No transcript or summary will be released.",
-    "In a written statement beforehand he called his affair with Alice Huang \"a serious personal mistake\" that \"also reflected poor judgment about security\", and set out measures to stop chips being smuggled. Nvidia's quarterly report, filed five days late in its first missed deadline since 2006, cut his base salary to one dollar, bars him from the cash incentive plan until 2028 and from new equity in March, and warns that fines over deliveries to a Taiwanese customer are \"reasonably possible and could be material\".",
-    "Marco Rubio said the State Department and National Security Council have different priorities on chip exports from the Commerce Department, which \"promotes business\". Nvidia's shares have erased every gain since Huang returned."
+    "Eaton Zveare, an American security researcher, published findings that he breached the online immigration systems of Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana over several months, and posted redacted passport and visa images he says belong to Prince Harry and Meghan, Prince Edward, Emmanuel Macron, Narendra Modi, Boris Johnson, Tony Blair, Sam Altman, Bill Gates and Angelina Jolie. Nigeria was the worst affected: he claims access to 830,000 passport applications and the ability to approve or deny them.",
+    "Nigeria's government confirmed a large-scale breach of its migration database without saying whether passport or visa information was taken. OpenAI said Altman was affected and has replaced his passport, and Britain is investigating. Zveare said he published to force the flaws into the open and used no AI to find them. None of the documents has been independently verified."
    ],
-   "geopolitical": "A secretary of state conceding that his own government cannot agree what to sell and to whom tells Beijing, and every intermediary in Singapore and Malaysia, that American export control is a contest between agencies rather than a settled rule \u2014 precisely the gap diversion exploits.",
-   "socioeconomic": "The dollar salary costs Huang almost nothing, since his pay has always come in stock, and investors treated it as such. What moved the shares is the admission that penalties could be material, and that the company's controls were weak enough to need the filing delayed."
+   "geopolitical": "A visa system that can be made to approve an application is a border that can be opened from a laptop, and the six states involved now have to assume that every decision their systems recorded is suspect, which is a harder problem than a leak of records already issued.",
+   "socioeconomic": "Passport numbers do not expire on disclosure the way card numbers do; each exposed holder has to replace a document that gates travel, banking and identity checks, and the cost of that falls on individuals while the fault sits with the issuing state."
   },
   {
-   "headline": "THE SENATE TURNS ON THE IRAN WAR'S CONDUCT JUST AS ITS LEVER SLIPS AWAY",
+   "headline": "WASHINGTON PUTS A WORLDWIDE LICENCE ON THE MACHINES THAT COULD BREAK ENCRYPTION",
    "breaking": false,
    "summary": [
-    "At what is expected to be the last confirmation hearing before Democrats take the chamber in January, senators of both parties used the nomination of Lieutenant General Patrick Frank as deputy CENTCOM commander to attack the Army's report on the 1 March strike at Port Shuaiba that killed six American soldiers. Frank could not explain why the wounded count was redacted, or why a colonel led the investigation; Angus King said the report read more like a news story than an analysis.",
-    "The lever disappeared the same week. The House passed a short-term funding bill 344-74 running to 19 March, stripped of the statutory fence on offensive Iran operations Democrats had spent a fortnight negotiating, and Senate leader John Thune moved to take it up before money expires at midnight Friday. Tammy Duckworth's argument that the naval blockade is itself an offensive operation under international law was the sticking point, and did not survive.",
-    "The New York Times reported that the blockade and sanctions have broken a health system once held up as a regional model, with shortages and soaring prices for medicines and vaccines."
+    "The Commerce Department's Bureau of Industry and Security issued an interim final rule on Friday requiring a licence to export, re-export or transfer four classes of equipment to any country, allies included: large helium refrigeration systems, cryogenic electronic design automation software, ultra-stable resonator cavities, and backside power delivery software and technology. It adds four entries to the Commerce Control List and revises four more, and is reported to take effect on 15 December with comments open to 13 February 2027.",
+    "The cooling threshold is reported at 1,500 watts at 4.5 kelvin, set to capture machines large enough to be useful against current encryption. The rule is markedly stricter than the September 2024 controls, which let trusted countries skip licensing if they adopted equivalent rules of their own. No quantum computer has been shown to break encryption in use."
    ],
-   "geopolitical": "Ten months in, Congress has gone from authorising nothing to investigating conduct while funding everything, and the administration can read the fence's collapse as licence to treat the blockade as indefinitely defensive. The next constraint is political rather than statutory, and arrives with a Democratic Senate in January.",
-   "socioeconomic": "A war fought through a blockade produces casualties in pharmacies rather than on battlefields, and the medicine shortages now documented inside Iran will outlast any settlement, because supply chains and vaccination coverage take years to rebuild."
+   "geopolitical": "Removing the allied carve-out means a shipment to a partner government's laboratory now needs the same approval as one to Shenzhen, which treats the capability rather than the recipient as the thing being controlled and invites the equivalence regime built since 2024 to come apart.",
+   "socioeconomic": "The controlled items come from a handful of specialist suppliers and are bought by research groups and start-ups, so the immediate effect is procurement delay for the small buyers least able to carry licensing overhead."
   }
  ],
  "singapore": [
   {
-   "headline": "PASSPORT DATA OF 1.7 MILLION PASSENGERS IS TAKEN OUT OF CHANGI'S CLOUD",
+   "headline": "NEA SERVES A SECOND ROUND OF NOTICES ON ALL TEN FIRMS IN THE HAZE INVESTIGATION",
    "breaking": true,
    "summary": [
-    "Changi Airport Group said on Thursday that unauthorised access to one of its cloud environments, detected on 6 December, exposed personal data tied to flight bookings \u2014 passport information included \u2014 for about 1.7 million passengers. No critical airport systems were affected and flights ran normally; card and banking details were not taken. CAG apologised, isolated the systems, notified the authorities and told passengers to expect scam calls impersonating airlines, the airport and government agencies.",
-    "It will not say who was responsible, when the affected passengers travelled, or why disclosure took four days beyond saying it first had to assess the breach and notify regulators.",
-    "It was not the day's only breach: Atlas Kitchen put the November attack on its restaurant platform at about 340,000 diners across 74 merchant accounts, with scammers already using genuine order details, and James Cook University said student data was exposed in an attack on its Singapore and Australian systems."
+    "The National Environment Agency confirmed on Friday that it issued a second round of notices in early December to all ten Singapore-based companies it is investigating under the Transboundary Haze Pollution Act, seeking documents and information still outstanding from the first round. The ten are Asia Pulp & Paper Company, Asia Pulp & Paper Company (China), Bumitama Agri, Golden Agri International, First Resources, Indofood Agri Resources, Kencana Agri, TSH Global Plantation, TSH Oversea and Wilmar International.",
+    "The first notices went out on the night of 23 October and asked for links to associated companies in Singapore and Indonesia, the locations of land concessions, fire prevention and firefighting measures, and what associated companies were doing during the 2026 dry season. Golden Agri's subsidiary filed that it answered the second notice by its 7 December deadline; Bumitama's documents are due on 18 December. Failing to comply with a notice without reasonable excuse carries a fine of up to S$50,000, a month's jail, or both."
    ],
-   "geopolitical": "Passport numbers are the document behind every border crossing, so 1.7 million of them is an immigration-fraud input rather than a privacy problem \u2014 an incident other states have standing to ask Singapore about, and the first of this run of breaches to touch national infrastructure.",
-   "socioeconomic": "The scam wave is the certain cost: a call carrying a traveller's real itinerary and passport number defeats the advice Singaporeans have been given, and the four-day gap between detection and disclosure was the window in which that data was most useful."
+   "geopolitical": "Singapore is now using a 2014 statute to compel disclosure from locally registered firms about concessions and fires on Indonesian soil, which tests how far a domestic law can reach across a border Jakarta treats as a sovereignty question, and does so against companies whose group structures were built to keep those two jurisdictions apart.",
+   "socioeconomic": "Every one of the ten is listed or has listed parentage, so the notices arrive through SGX filings and become disclosure risk before they become legal risk, in a year when \"haze\" was the most-searched topic in Singapore."
   },
   {
-   "headline": "HDB WILL BUILD 20,000 FLATS NEXT YEAR, AND A RECORD SHARE ARE FOR ONE PERSON",
+   "headline": "CHILDCARE LEAVE BECOMES A LEGAL ENTITLEMENT, WITH THE STATE PAYING FOR THE HEAD START",
    "breaking": false,
    "summary": [
-    "The Housing Board will launch about 20,000 build-to-order flats across three sales exercises in 2027, of which roughly 7,400 \u2014 some 40 per cent \u2014 will be two-room flexi units: the highest annual supply of that type on record, and part of a plan for 20,000 of them between 2026 and 2028. About 3,800 flats will carry waiting times under three years.",
-    "February's exercise offers about 4,300 BTO flats in Bishan, Tampines, Tengah and Toa Payoh, alongside about 5,000 in a concurrent sale of balance flats.",
-    "National Development Minister Chee Hong Tat said the eligibility age for singles stays at 35 for now, because lowering it before supply rises would only intensify competition among them. The median application rate for first-time singles hit 8.8 in November; the family rate for three-room and larger flats rose from 1.4 in June to 2.7."
+    "From 1 January 2028 employers must give working parents up to 12 days of paid childcare leave a year, scaled by family size: eight days each for parents of one Singaporean child aged 12 or below, ten days for two children, twelve for three or more. The Public Service will adopt the enhanced scheme from 1 July 2027, six months ahead of the mandate, under a joint statement from the National Population and Talent Division and the Ministry of Social and Family Development.",
+    "From 1 January 2027 the Government will reimburse employers for all childcare leave taken that year whether or not they move early, which removes the cost argument for waiting. Jebsen & Jessen will adopt the enhanced leave from 1 January 2027 and UOB from 1 April 2027."
    ],
-   "geopolitical": "A state that can commit to 20,000 units and name the towns fourteen months out is advertising planning capacity most of its peers cannot match \u2014 while competing for the same regional construction labour and materials as everyone else.",
-   "socioeconomic": "Forty per cent of new supply in two-room flats is a demographic admission: Singapore is building for one-person and elderly households at a scale it never has. Holding the singles age at 35 while application rates run at 8.8 keeps the queue as the rationing device, so those most affected wait rather than bid."
+   "geopolitical": "Singapore is buying the compliance it wants rather than legislating it first, paying the whole bill for a year before the duty bites, a sequencing other low-fertility states in the region tend to invert by mandating first and subsidising later.",
+   "socioeconomic": "Scaling by number of children rather than age of the youngest shifts the benefit towards larger families, and covering the full span to age 12 recognises that care needs do not end at primary school \u2014 the entitlement is per parent, so the household gain depends on both employers honouring it."
   },
   {
-   "headline": "SINGAPORE'S HAZE LAW REACHES TWO LISTED PALM-OIL COMPANIES",
+   "headline": "PUNGGOL DIGITAL DISTRICT OPENS AND FIFTY ROBOTS ARE GIVEN AN ADDRESS",
    "breaking": false,
    "summary": [
-    "Bumitama Agri disclosed on Thursday that the National Environment Agency served a further notice on 8 December setting out three suspected offences under the Transboundary Haze Pollution Act: contributing to cross-border forest fires that cause haze in Singapore, withholding requested documents, and obstructing an authorised officer. It must produce the documents by 18 December and identify any Indonesian law preventing disclosure. Golden Agri International got a similar notice on 5 December and says it has complied.",
-    "The two are among ten Singapore-based companies served notices in October, the first time the 2014 act has been used at this scale.",
-    "The context is a year Singaporeans will remember by its air: \"haze\" was the country's top Google search term of 2026."
+    "Lawrence Wong opened the Punggol Digital District on Friday at more than 70 per cent occupancy, with 8,000 people working there now, about 10,000 jobs expected from 2027 and roughly 28,000 when the district is fully built. It is the first precinct planned around shared digital infrastructure rather than individual buildings.",
+    "Singapore's first Robot Precinct will see more than 30 companies deploy about 50 robots from the first quarter of 2027 for a six-month run covering patrolling, cleaning, delivery and wayfinding, with ground-level estate cleaning at nearby HDB blocks later in the year. ST Engineering's Transparency Centre and Accenture's Cybersecurity Advanced Centre are due in early 2027, and SingHealth and the Singapore Institute of Technology will open a Centre for Future Health by 2028 working on AI-assisted early detection of disease."
    ],
-   "geopolitical": "The act asserts jurisdiction over conduct in Indonesia by companies listed here, and the demand that Bumitama name the Indonesian law blocking disclosure forces the conflict-of-laws question Jakarta has spent a decade avoiding. How Singapore handles a refusal grounded in that law sets the template for the regime.",
-   "socioeconomic": "Twelve years of an unused statute taught the plantation sector that haze was a diplomatic matter, not a legal liability. Document deadlines and obstruction charges change that for every listed grower, and the cost lands first on those with Singapore listings to protect."
+   "geopolitical": "A district that offers a cyber transparency centre, a robotics testbed and a clinical AI centre on one site is an argument aimed at firms choosing between Singapore and the regional alternatives, made in infrastructure rather than in tax.",
+   "socioeconomic": "Letting robots work six months in a live precinct and then on public housing estate grounds turns a labour-shortage answer into something residents live beside, and it is that second stage that will decide whether the model is repeated."
   },
   {
-   "headline": "A SEOUL MINISTER-DESIGNATE APOLOGISES FOR CALLING SINGAPORE'S COMMUNITIES THE DIRTIEST RACES",
+   "headline": "VIETNAM BARS 52 SINGAPOREANS FROM LEAVING OVER UNPAID TAX",
    "breaking": false,
    "summary": [
-    "Han Jun-ho, South Korea's nominee for interior and safety minister, wrote to Singapore's ambassador in Seoul, Wong Kai Jiun, on 6 December apologising for remarks he made as an MBC newscaster in September 2011, when he said he was surprised Singapore was clean despite being home to what he called the dirtiest races in the world. He acknowledged the language disparaged the country's ethnic communities and belittled them.",
-    "Wong replied the next day that he had been shocked, but took note of Han's assurance that the words do not reflect his current views.",
-    "Han faced his confirmation hearing on Thursday, with opposition lawmakers pressing President Lee Jae Myung to withdraw the nomination over this and alleged discrepancies in his credentials."
+    "Vietnam's Tax Department wrote to the Singapore Consulate-General in Ho Chi Minh City on 8 December to say 52 Singaporeans are under temporary exit bans for outstanding tax. Forty-six are legal representatives or beneficial owners of enterprises, or individual business operators, whose businesses either do not operate at their registered addresses or owe more than 500 million dong (S$24,300; US$19,000); the other six owe tax personally.",
+    "The consulate had issued an advisory on 10 November urging Singaporeans to check their tax position and settle debts before leaving, and has since advised deregistering closed businesses and using Vietnam's tax portal or eTax Mobile. The bans lift once the tax is resolved. Nhan Dan reported in November that about 30,000 people had exit orders lifted after paying."
    ],
-   "geopolitical": "Singapore accepted the apology and closed the matter in a day \u2014 the practised response of a small state that cannot afford a grievance with a top-ten trading partner, and one that leaves the nomination to Seoul's politics, where Singapore wants it.",
-   "socioeconomic": "The remark was about Singapore's Malay and Indian communities, and the apology travels further at home than the slight did: casual racial contempt aired on air without consequence in 2011, answered only now that its author wants a cabinet post."
+   "geopolitical": "An exit ban applied by a revenue authority rather than a court turns a civil debt into a restriction on movement, and it reaches Singaporeans who are directors on paper of Vietnamese entities they may no longer run.",
+   "socioeconomic": "The trigger is as much a dormant company left unregistered at its stated address as an unpaid bill, so the exposure sits with anyone who wound down a Vietnamese venture without closing it properly, and it surfaces only at the airport."
   }
  ],
  "word": {
-  "word": "quondam",
-  "pos": "adjective",
-  "pronunciation": "KWON-dam",
-  "definition": "Former; that which once was and is no longer \u2014 used of a person or thing in the office or role it has since left.",
-  "etymology": "Straight from Latin quondam, \"formerly, at one time\", built from quom (an older form of cum, \"when\") plus the suffix -dam. It entered English in the 16th century as a noun for a displaced office-holder before settling into its adjectival use.",
-  "example": "Israel's quondam prime minister spent the evening of his removal not conceding but campaigning, calling the government that replaced him illegitimate within an hour of the 58-50 vote."
+  "word": "armistice",
+  "pos": "noun",
+  "pronunciation": "AR-miss-tiss",
+  "definition": "An agreement to suspend fighting for a stated period \u2014 a stopping of arms, not a settlement of the quarrel that caused them to be taken up.",
+  "etymology": "From Latin arma, \"arms\", and -stitium, \"a stopping\", from sistere, \"to cause to stand still\"; built on the model of solstitium, the sun standing still. It entered English in the 1700s and has always carried the sense of a pause whose end is already written into it.",
+  "example": "Two three-day armistices over New Year and Orthodox Christmas were announced in Washington on the same afternoon that Russian strikes killed 25 people on buses in Zaporizhzhia, which is the distinction the word exists to mark."
  }
 }
