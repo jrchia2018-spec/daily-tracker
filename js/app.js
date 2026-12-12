@@ -655,6 +655,66 @@ function hmTextFor(key, slotId) {
   return written[planned.indexOf(`${key}|${slotId}`)]?.text || null;
 }
 
+// Strides (12 Dec 2026, the owner's request). A planned easy run that asks
+// for strides — "7 km easy + 6 strides (20 s relaxed-fast, 60–90 s walk)" —
+// or for 20 s bursts gives how many and how long, or null.
+function stridesInText(text) {
+  const t = String(text || '');
+  const at = t.search(/\bstrides\b|\b20\s*s\b/i);
+  if (at < 0) return null;
+  const n = /(\d+)\s*strides\b/i.exec(t);
+  const s = /(\d+)\s*s\b/.exec(t.slice(at));
+  return { reps: n ? Number(n[1]) : null, secs: s ? Number(s[1]) : 20 };
+}
+
+// The strides planned for a day: only on a planned EASY run (the owner's
+// rule: an easy run planned with strides is assumed to have had them).
+function plannedStrides(key) {
+  if (!hmActive()) return null;
+  for (const s of PLAN_SLOTS) {
+    if (planFor(key)[s.id] !== 'run-easy') continue;
+    const st = stridesInText(hmTextFor(key, s.id));
+    if (st) return st;
+  }
+  return null;
+}
+
+// A Garmin run on a day with planned strides: the watch's short fast laps
+// (40 s or less, clearly quicker than the run as a whole) with the walks or
+// jogs between them become one strides row, keeping the laps so the row can
+// be split back. When the laps don't show them — a watch lapping every 1 km
+// hides 20 s bursts inside a lap — the planned strides are assumed done.
+function withPlannedStrides(w) {
+  if (w.kind !== 'run' || w.stridesChecked) return w;
+  w.stridesChecked = true;
+  const plan = plannedStrides(w.date);
+  if (!plan) return w;
+  const avg = w.km > 0 && w.min ? (w.min * 60) / w.km : null;
+  const stride = r => !r.rest && !r.strides && r.secs > 0 && r.secs <= 40 && (!r.pace || !avg || r.pace < avg - 30);
+  const between = r => r && !stride(r) && (r.rest || (!r.strides && r.secs > 0 && r.secs <= 120));
+  const rows = w.splits || [], out = [];
+  let found = false;
+  for (let i = 0; i < rows.length;) {
+    if (!stride(rows[i])) { out.push(rows[i]); i++; continue; }
+    let j = i;
+    while (between(rows[j + 1]) && rows[j + 2] && stride(rows[j + 2])) j += 2;
+    const block = rows.slice(i, j + 1), bursts = block.filter(stride);
+    if (bursts.length < 2) { out.push(rows[i]); i++; continue; }
+    const secs = bursts.reduce((t, r) => t + r.secs, 0);
+    const withHr = bursts.filter(r => r.hr), hrSecs = withHr.reduce((t, r) => t + r.secs, 0);
+    const km = bursts.reduce((t, r) => t + (r.km || 0), 0);
+    const row = { strides: true, reps: bursts.length, secs: Math.round(secs / bursts.length), parts: block };
+    if (hrSecs) row.hr = Math.round(withHr.reduce((t, r) => t + r.hr * r.secs, 0) / hrSecs);
+    if (km) row.km = Math.round(km * 100) / 100;
+    out.push(row);
+    found = true;
+    i = j + 1;
+  }
+  if (!found) out.push({ strides: true, reps: plan.reps || 6, secs: plan.secs, assumed: true });
+  w.splits = out;
+  return w;
+}
+
 function todayPlanCard(today) {
   const day = planFor(today);
   // The owner's race plan writes out what each session actually is.
@@ -2117,6 +2177,15 @@ function parsePace(str, max = 900) {
   return secs >= 150 && secs <= max ? secs : null;
 }
 
+// One stride's length: "20", "20 s", "20s" or "0:20". Seconds, 5 to 120, or null.
+function parseStrideSecs(str) {
+  const s = String(str).trim().toLowerCase();
+  let x, secs = null;
+  if ((x = /^(\d{1,3})\s*(s|sec|secs)?$/.exec(s))) secs = Number(x[1]);
+  else if ((x = /^(\d{1,2})[:.](\d{2})$/.exec(s))) secs = Number(x[1]) * 60 + Number(x[2]);
+  return secs >= 5 && secs <= 120 ? secs : null;
+}
+
 // A rest's length as typed: "1:30", "1.30", "90s", "2m", "2m30", or a bare
 // number — under 10 is minutes ("2", "1.5"), 10 and over is seconds ("90").
 // Seconds, or null. The box shows how it was read once you leave it.
@@ -2152,7 +2221,9 @@ function parseHr(str) {
 // "2 km @ 7:00 · 400 m @ 4:25 ♥176 · rest 1:30 ♥150" — how a run's sets and
 // rests read in history. A treadmill set nobody typed a pace for shows its time.
 function splitsText(splits, max = 8) {
-  const parts = (splits || []).map(s => (s.rest
+  const parts = (splits || []).map(s => (s.strides
+    ? `${s.reps} × ${s.secs || 20} s strides${s.hr ? ` ♥${s.hr}` : ''}${s.assumed ? ' (as planned)' : ''}`
+    : s.rest
     ? `rest ${secsPace(s.secs)}${s.hr ? ` ♥${s.hr}` : ''}`
     : `${s.reps > 1 ? `${s.reps}×` : ''}${s.km ? fmtSplitKm(s.km) : secsPace(s.secs || 0)}${s.km && s.pace ? ` @ ${secsPace(s.pace)}` : ''}${s.hr ? ` ♥${s.hr}` : ''}`));
   return parts.length > max ? `${parts.slice(0, max).join(' · ')} · +${parts.length - max} more` : parts.join(' · ');
@@ -2188,9 +2259,10 @@ function openRunModal(existing = null, draft = null) {
     <div class="row" style="gap:6px;flex-wrap:wrap;margin:0 0 4px">
       <button type="button" class="btn small" id="r-add-set">+ Set</button>
       <button type="button" class="btn small" id="r-add-rest">+ Rest</button>
+      <button type="button" class="btn small" id="r-add-strides">+ Strides</button>
       <button type="button" class="btn small" id="r-repeat">⧉ Repeat last</button>
     </div>
-    <p class="small muted" id="r-split-hint" style="margin:0 0 10px">Intervals? Add each <b>set</b> (distance and pace) and each <b>rest</b> (time, like 1:30). <b>Repeat last</b> copies the last set and the rest after it. From Garmin the heart rates fill themselves; tap <b>Set</b> or <b>Rest</b> to switch a row.</p>
+    <p class="small muted" id="r-split-hint" style="margin:0 0 10px">Intervals? Add each <b>set</b> (distance and pace) and each <b>rest</b> (time, like 1:30). <b>Repeat last</b> copies the last set and the rest after it. <b>Strides</b> is one row: how many, and seconds each. From Garmin the heart rates fill themselves; tap <b>Set</b> or <b>Rest</b> to switch a row.</p>
     <div class="grid2">
       <label class="field"><span>Active calories</span>
         <input id="r-kcal" type="number" inputmode="numeric" placeholder="optional" value="${src.kcal ?? ''}"></label>
@@ -2293,7 +2365,15 @@ function openRunModal(existing = null, draft = null) {
   const r2 = x => Math.round(x * 100) / 100;
   const kmText = km => (km == null ? '' : km < 1 ? String(Math.round(km * 1000)) : String(km));
   const rows = [];
+  // A strides row (12 Dec 2026): how many, seconds each, heart rate. From
+  // Garmin it keeps the laps it was made from (parts), so its chip can split
+  // it back into sets and rests.
+  const stridesRow = s => ({ strides: true, reps: s.reps ?? null, secs: s.secs ?? null, hr: s.hr ?? null, km: s.km ?? null, parts: s.parts ?? null, assumed: !!s.assumed });
+  const fromSplit = s => (s.rest
+    ? { rest: true, secs: s.secs ?? null, km: s.km ?? null, hr: s.hr ?? null }
+    : { rest: false, km: s.km ?? null, pace: s.pace ?? null, secs: s.secs ?? null, hr: s.hr ?? null });
   for (const s of (ex || draft)?.splits || []) {
+    if (s.strides) { rows.push(stridesRow(s)); continue; }
     for (let n = 0; n < Math.max(1, s.reps || 1); n++) { // rows before 30 Nov could say "4 ×"
       rows.push(s.rest
         ? { rest: true, secs: s.secs ?? null, km: s.km ?? null, hr: s.hr ?? null }
@@ -2303,14 +2383,22 @@ function openRunModal(existing = null, draft = null) {
   const val = (t, v) => esc(t ?? v ?? '');
   const hrBox = r => `<input data-f="hr" type="text" inputmode="numeric" placeholder="♥" value="${val(r.hrT, r.hr)}" aria-label="Heart rate" style="padding-left:6px;padding-right:6px;text-align:center">`;
   const delBtn = '<button type="button" class="btn small" data-del aria-label="Remove row" style="padding:4px 0">✕</button>';
-  const rowHtml = (r, i) => (r.rest ? `
+  const rowHtml = (r, i) => (r.strides ? `
+    <div class="split-row" data-i="${i}" style="display:grid;grid-template-columns:50px 1fr 1fr 52px 30px;gap:5px;margin-bottom:6px;align-items:center">
+      ${r.parts?.length
+    ? '<button type="button" class="btn small" data-kind style="padding:3px 0;font-size:11px;line-height:1.15;flex-direction:column;gap:0" title="Split back into sets and rests">Strides<span style="font-size:9px;font-weight:400">split</span></button>'
+    : '<span class="small" style="text-align:center;font-size:11px;font-weight:600">Strides</span>'}
+      <input data-f="reps" type="text" inputmode="numeric" placeholder="how many" value="${val(r.repsT, r.reps)}" aria-label="How many strides" style="padding-left:8px;padding-right:8px">
+      <input data-f="ssecs" type="text" inputmode="numeric" placeholder="secs each" value="${val(r.ssecsT, r.secs ? `${r.secs} s` : '')}" aria-label="Seconds per stride" style="padding-left:8px;padding-right:8px">
+      ${hrBox(r)}${delBtn}
+    </div>` : r.rest ? `
     <div class="split-row" data-i="${i}" style="display:grid;grid-template-columns:50px 1fr 52px 30px;gap:5px;margin-bottom:6px;align-items:center">
       <button type="button" class="btn small" data-kind style="padding:4px 0">Rest</button>
       <input data-f="time" type="text" inputmode="decimal" placeholder="time, like 1:30" value="${val(r.timeT, r.secs ? secsPace(r.secs) : '')}" aria-label="Rest time" style="padding-left:8px;padding-right:8px">
       ${hrBox(r)}${delBtn}
     </div>` : `
     <div class="split-row" data-i="${i}" style="display:grid;grid-template-columns:50px 1fr 1fr 52px 30px;gap:5px;margin-bottom:6px;align-items:center">
-      <button type="button" class="btn small primary" data-kind style="padding:4px 0;line-height:1.1">Set${r.secs ? `<br><span style="font-size:10px">${secsPace(r.secs)}</span>` : ''}</button>
+      <button type="button" class="btn small primary" data-kind style="padding:3px 0;line-height:1.15;flex-direction:column;gap:0">Set${r.secs ? `<span style="font-size:10px;font-weight:400">${secsPace(r.secs)}</span>` : ''}</button>
       <input data-f="km" type="text" inputmode="decimal" placeholder="km / 400m" value="${val(r.kmT, kmText(r.km))}" aria-label="Set distance" style="padding-left:8px;padding-right:8px">
       <input data-f="pace" type="text" inputmode="decimal" placeholder="pace 4:59" value="${val(r.paceT, r.pace ? secsPace(r.pace) : '')}" aria-label="Set pace" style="padding-left:8px;padding-right:8px">
       ${hrBox(r)}${delBtn}
@@ -2321,6 +2409,12 @@ function openRunModal(existing = null, draft = null) {
   const rowProblem = () => {
     for (const [i, r] of rows.entries()) {
       const n = `Row ${i + 1}`;
+      if (r.strides) {
+        if (r.repsT?.trim() && r.reps == null) return `${n}: how many strides, like 6`;
+        if (r.ssecsT?.trim() && r.secs == null) return `${n}: seconds per stride, like 20`;
+        if (r.hrT?.trim() && r.hr == null) return `${n}: heart rate looks off — beats per minute, like 165`;
+        continue;
+      }
       if (r.rest && r.timeT?.trim() && r.secs == null) return `${n}: rest time not understood — try 1:30 or 90`;
       if (!r.rest && r.kmT?.trim() && r.km == null) return `${n}: distance not understood — try 3, 0.4 or 400m`;
       if (!r.rest && r.paceT?.trim() && r.pace == null) return `${n}: pace not understood — try 4:59 or 4.59`;
@@ -2333,8 +2427,9 @@ function openRunModal(existing = null, draft = null) {
     if (!rows.length) { splitHint.innerHTML = hintHelp; return; }
     const bad = rowProblem();
     if (bad) { splitHint.innerHTML = `<span style="color:var(--orange)">${bad}</span>`; return; }
-    const sets = rows.filter(r => !r.rest && r.km), rests = rows.filter(r => r.rest && r.secs);
-    const untyped = rows.filter(r => !r.rest && !r.km && r.secs).length;
+    const sets = rows.filter(r => !r.rest && !r.strides && r.km), rests = rows.filter(r => r.rest && r.secs);
+    const untyped = rows.filter(r => !r.rest && !r.strides && !r.km && r.secs).length;
+    const strides = rows.filter(r => r.strides && r.reps).reduce((t, r) => t + r.reps, 0);
     const setKm = sets.reduce((t, r) => t + r.km, 0);
     const timed = sets.filter(r => r.pace || r.secs);
     const timedKm = timed.reduce((t, r) => t + r.km, 0);
@@ -2342,9 +2437,10 @@ function openRunModal(existing = null, draft = null) {
     const parts = [];
     if (sets.length) parts.push(`${sets.length} set${sets.length === 1 ? '' : 's'}, <b>${r2(setKm)} km</b>${timedKm ? ` at <b>${secsPace(Math.round(timedSecs / timedKm))}</b> /km on average` : ''}`);
     if (rests.length) parts.push(`${rests.length} rest${rests.length === 1 ? '' : 's'}, <b>${secsPace(Math.round(rests.reduce((t, r) => t + r.secs, 0)))}</b> in all`);
+    if (strides) parts.push(`<b>${strides} strides</b>${rows.some(r => r.strides && r.assumed) ? ' (as planned)' : ''}`);
     if (untyped) parts.push(`${untyped} set${untyped === 1 ? '' : 's'} still without a pace`);
-    const gap = Number(kmIn.value) - setKm - rests.reduce((t, r) => t + (r.km || 0), 0);
-    splitHint.innerHTML = (parts.join(' · ') || 'Set: a distance like 3 or 400m and a pace like 4:59. Rest: a time like 1:30.')
+    const gap = Number(kmIn.value) - setKm - rows.filter(r => r.rest || r.strides).reduce((t, r) => t + (r.km || 0), 0);
+    splitHint.innerHTML = (parts.join(' · ') || 'Set: a distance like 3 or 400m and a pace like 4:59. Rest: a time like 1:30. Strides: how many, and seconds each.')
       + (Number(kmIn.value) > 0 && sets.length && !untyped && gap > 0.05 ? `. The other ${r2(gap)} km isn't in a row.` : '.');
   };
   const paintRows = () => { splitsBox.innerHTML = rows.map(rowHtml).join(''); paintSplits(); };
@@ -2353,7 +2449,11 @@ function openRunModal(existing = null, draft = null) {
     const el = e.target, f = el.dataset.f, i = Number(el.closest('.split-row')?.dataset.i), r = rows[i];
     if (!r || !f) return;
     const v = el.value;
+    r.auto = false; // touched: no longer the plan's guess
+    r.assumed = false;
     if (f === 'hr') { r.hrT = v; r.hr = parseHr(v); }
+    if (f === 'reps') { r.repsT = v; const n = Math.round(Number(v.trim())); r.reps = /^\d{1,2}\s*[x×]?$/i.test(v.trim()) && n >= 1 && n <= 40 ? n : null; }
+    if (f === 'ssecs') { r.ssecsT = v; r.secs = parseStrideSecs(v); }
     if (f === 'time') { r.timeT = v; r.secs = parseRestTime(v); r.setPace = undefined; }
     if (f === 'km') {
       r.kmT = v; r.km = parseSplitKm(v);
@@ -2370,6 +2470,8 @@ function openRunModal(existing = null, draft = null) {
     const el = e.target, r = rows[Number(el.closest('.split-row')?.dataset.i)];
     if (r && el.dataset.f === 'pace' && r.pace) { r.paceT = undefined; el.value = secsPace(r.pace); }
     if (r && el.dataset.f === 'time' && r.secs) { r.timeT = undefined; el.value = secsPace(r.secs); }
+    if (r && el.dataset.f === 'ssecs' && r.secs) { r.ssecsT = undefined; el.value = `${r.secs} s`; }
+    if (r && el.dataset.f === 'reps' && r.reps) { r.repsT = undefined; el.value = String(r.reps); }
   });
   // Set ↔ rest keeps what it can: a set's time becomes the rest's, and a
   // rest the watch measured (it knows the distance) comes back as a set.
@@ -2383,6 +2485,7 @@ function openRunModal(existing = null, draft = null) {
     if (!b) return;
     const i = Number(b.closest('.split-row').dataset.i);
     if (b.hasAttribute('data-del')) rows.splice(i, 1);
+    else if (b.hasAttribute('data-kind') && rows[i].strides) rows.splice(i, 1, ...(rows[i].parts || []).map(fromSplit));
     else if (b.hasAttribute('data-kind')) rows[i] = flip(rows[i]);
     else return;
     paintRows();
@@ -2390,20 +2493,37 @@ function openRunModal(existing = null, draft = null) {
   const addRow = r => {
     rows.push(r);
     paintRows();
-    box(rows.length - 1, r.rest ? 'time' : 'km').focus();
+    box(rows.length - 1, r.strides ? 'reps' : r.rest ? 'time' : 'km').focus();
   };
   m.querySelector('#r-add-set').addEventListener('click', () => addRow({ rest: false, km: null, pace: null, secs: null, hr: null }));
   m.querySelector('#r-add-rest').addEventListener('click', () => addRow({ rest: true, secs: null, hr: null }));
+  m.querySelector('#r-add-strides').addEventListener('click', () => {
+    const p = plannedStrides(dateIn.value || dateKey());
+    addRow(stridesRow({ reps: p?.reps ?? null, secs: p?.secs ?? 20 }));
+  });
   // The last set and any rest after it, once more. Heart rates and lap times
   // belong to the laps they came from, so the copy leaves them out.
   m.querySelector('#r-repeat').addEventListener('click', () => {
-    const last = rows.map(r => !r.rest).lastIndexOf(true);
+    const last = rows.map(r => !r.rest && !r.strides).lastIndexOf(true);
     if (last < 0) { toast('Add a set first'); return; }
-    for (const r of rows.slice(last)) {
+    for (const r of rows.slice(last).filter(x => !x.strides)) {
       rows.push(r.rest ? { rest: true, secs: r.secs, hr: null } : { rest: false, km: r.km, pace: r.pace || (r.km && r.secs ? Math.round(r.secs / r.km) : null), secs: null, hr: null });
     }
     paintRows();
   });
+  // A new run on a day whose planned easy run has strides starts with them
+  // in (the owner's rule: assume they were done). It follows the date, like
+  // the notes, until the row is touched; delete it if they were skipped.
+  const prefillStrides = () => {
+    if (ex || draft) return;
+    const i = rows.findIndex(r => r.strides && r.auto);
+    if (i >= 0) rows.splice(i, 1);
+    const p = plannedStrides(dateIn.value || dateKey());
+    if (p && !rows.some(r => r.strides)) rows.push({ ...stridesRow({ reps: p.reps || 6, secs: p.secs, assumed: true }), auto: true });
+    paintRows();
+  };
+  dateIn.addEventListener('change', prefillStrides);
+  prefillStrides();
   paintRows();
 
   m.querySelector('#r-save').addEventListener('click', () => {
@@ -2414,6 +2534,15 @@ function openRunModal(existing = null, draft = null) {
     // Empty rows are dropped. A set needs a distance, or the watch's lap time
     // (a treadmill set nobody typed a pace for still keeps its heart rate).
     const splits = rows.flatMap(r => {
+      if (r.strides) {
+        if (!r.reps) return [];
+        const s = { strides: true, reps: r.reps, secs: r.secs || 20 };
+        if (r.hr) s.hr = r.hr;
+        if (r.km) s.km = r.km;
+        if (r.parts?.length) s.parts = r.parts;
+        if (r.assumed) s.assumed = true;
+        return [s];
+      }
       const o = r.rest ? { rest: true } : {};
       if (r.rest) {
         if (!r.secs) return [];
@@ -2430,8 +2559,10 @@ function openRunModal(existing = null, draft = null) {
     });
     const rowKm = r2(splits.reduce((t, s) => t + (s.km || 0), 0));
     if (!Number(kmIn.value) && rowKm) kmIn.value = rowKm;
-    if (!durIn.value.trim() && splits.length && splits.every(s => s.secs || (s.km && s.pace))) {
-      durIn.value = fmtRunTime(splits.reduce((t, s) => t + (s.secs || s.km * s.pace), 0) / 60);
+    // Strides count their bursts only (the walks between aren't known).
+    const rowSecs = s => (s.strides ? s.reps * s.secs : s.secs || s.km * s.pace);
+    if (!durIn.value.trim() && splits.length && splits.every(s => s.strides || s.secs || (s.km && s.pace))) {
+      durIn.value = fmtRunTime(splits.reduce((t, s) => t + rowSecs(s), 0) / 60);
     }
     const km = Number(m.querySelector('#r-km').value);
     if (!km) { toast('Distance is required'); return; }
@@ -2960,6 +3091,40 @@ function waistVerdict(bc) {
   return [`Waist has moved less than the tape's own error (±${WAIST_NOISE_CM}cm), so this can't tell recomposition from a stall yet. Keep measuring.`, 'var(--muted)'];
 }
 
+// 🏆 Every night with a perfect sleep score of 100 (12 Dec 2026, the owner's
+// request), newest first, with how long it lasted. A new one in the last
+// week is marked. Until the first, the best night so far stands in, so the
+// card says what there is to beat.
+function sleepHallOfFame() {
+  const nights = Object.entries(state.wellness || {})
+    .filter(([, w]) => typeof w?.sleep === 'number')
+    .map(([d, w]) => ({ d, score: w.sleep, mins: w.sleepMins }));
+  if (!nights.length) return '';
+  const perfect = nights.filter(n => n.score >= 100).sort((a, b) => b.d.localeCompare(a.d));
+  const today = dateKey();
+  const yearOf = d => (d.slice(0, 4) !== today.slice(0, 4) ? ` ${d.slice(0, 4)}` : '');
+  if (!perfect.length) {
+    const best = nights.reduce((a, b) => (b.score > a.score || (b.score === a.score && b.d > a.d) ? b : a));
+    return `
+  <div class="card">
+    <h2 style="margin:0">🏆 Sleep hall of fame</h2>
+    <p class="small muted" style="margin:8px 0 0">For every night that scores a perfect 100. None yet: the best so far is <b>${best.score}</b> on ${fmtDate(best.d)}${yearOf(best.d)}.</p>
+  </div>`;
+  }
+  return `
+  <div class="card">
+    <div class="row between">
+      <h2 style="margin:0">🏆 Sleep hall of fame</h2>
+      <span class="badge green">${perfect.length} perfect night${perfect.length === 1 ? '' : 's'}</span>
+    </div>
+    ${perfect.map(n => `
+      <div class="item" style="padding:8px 0">
+        <span>${daysBetween(n.d, today) <= 7 ? '🆕' : '💯'} <b>${fmtDate(n.d)}${yearOf(n.d)}</b></span>
+        <span class="small muted">${n.mins ? fmtSleep(n.mins) : ''}</span>
+      </div>`).join('')}
+  </div>`;
+}
+
 function renderProgress() {
   const p = state.profile;
   const t = targets();
@@ -3029,6 +3194,8 @@ function renderProgress() {
   </div>
 
   ${weeklyReviewCard()}
+
+  ${sleepHallOfFame()}
 
   <div class="card">
     <h2>Profile</h2>
@@ -3177,7 +3344,7 @@ function loggedTwin(w) {
 }
 
 function openGarminReview() {
-  const list = garminPending().map(w => ({ w, twin: loggedTwin(w), gymType: w.kind === 'gym' ? plannedGymType(w.date) : '' }));
+  const list = garminPending().map(w => ({ w: withPlannedStrides(w), twin: loggedTwin(w), gymType: w.kind === 'gym' ? plannedGymType(w.date) : '' }));
   if (!list.length) return;
   const icon = { run: '🏃', gym: '🏋️', other: '🥾' };
   const kcalText = w => (w.kcal != null ? `${r0(w.kcal)} active kcal <span class="muted">(Garmin's total ${r0(w.totalKcal)}, minus resting)</span>` : 'no calories from Garmin');
@@ -3189,7 +3356,7 @@ function openGarminReview() {
         <span style="width:20px;margin-top:2px">🏠</span>
         <div style="flex:1">
           <div class="title">Treadmill run <span class="muted small">· ${fmtDate(w.date)}</span></div>
-          <div class="sub">${w.min ? `${fmtRunTime(w.min)} · ` : ''}${w.hr ? `♥ ${w.hr} · ` : ''}${kcalText(w)}${w.splits ? ` · ${w.splits.filter(s => !s.rest).length} sets` : ''}</div>
+          <div class="sub">${w.min ? `${fmtRunTime(w.min)} · ` : ''}${w.hr ? `♥ ${w.hr} · ` : ''}${kcalText(w)}${w.splits?.some(s => !s.rest && !s.strides) ? ` · ${w.splits.filter(s => !s.rest && !s.strides).length} sets` : ''}${w.splits?.some(s => s.strides) ? ' · strides' : ''}</div>
           ${twin
     ? `<div class="sub" style="color:var(--orange)">You've logged a treadmill run by hand that day (${r1(twin.km)} km), so this one is skipped.</div>`
     : `<div class="row" style="gap:6px;margin-top:6px"><button type="button" class="btn small primary" data-typein="${i}">Add the belt's pace</button><button type="button" class="btn small" data-skip="${i}">Skip</button></div>`}

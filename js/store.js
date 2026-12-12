@@ -11,7 +11,7 @@ function defaults() {
     targets: null,        // {calories, protein, carbs, fat, mode: 'auto'|'manual', updatedAt}
     targetHistory: [],    // [ {from: 'YYYY-MM-DD', targets: {...}} ] — superseded target sets, oldest first
     meals: {},            // { 'YYYY-MM-DD': [ {id, name, brand, grams, per100, kcal, protein, carbs, fat, fibre, sodium} ] }
-    runs: [],             // [ {id, date, km, min, notes, where?, kcal?, hr?, splits?, icu?} ] — splits: sets {km?, pace?: s/km, secs?: the watch's lap time, hr?} and rests {rest: true, secs, km?, hr?}; rows before 30 Nov 2026 may carry reps > 1
+    runs: [],             // [ {id, date, km, min, notes, where?, kcal?, hr?, splits?, icu?} ] — splits: sets {km?, pace?: s/km, secs?: the watch's lap time, hr?} and rests {rest: true, secs, km?, hr?}, strides {strides: true, reps, secs: each, hr?, km?, parts?: the laps it came from, assumed?: from the plan}; set rows before 30 Nov 2026 may carry reps > 1
     icuSeen: [],          // intervals.icu activity ids already reviewed (taken or skipped), newest 300. See garmin.js.
     activities: [],       // [ {id, date, name, kcal, steps?} ] — anything logged by active calories alone (a hike, a swim). See activitiesOn().
     gym: [],              // [ {id, date, minutes, type: 'push'|'pull'|'legs'|'upper'} ] (pre-PPL entries have exercises: [{name, sets: [{w, r}]}] instead)
@@ -251,7 +251,7 @@ function migrate(s) {
       const out = [];
       for (const x of r.splits) {
         const last = out[out.length - 1];
-        const timeOnly = y => !y.rest && !y.km && y.secs > 0;
+        const timeOnly = y => !y.rest && !y.strides && !y.km && y.secs > 0;
         if (last && timeOnly(last) && timeOnly(x)) {
           const secs = last.secs + x.secs;
           if (last.hr && x.hr) last.hr = Math.round((last.hr * last.secs + x.hr * x.secs) / secs);
