@@ -78,3 +78,12 @@ Open questions moved out on 12 Dec 2026 under the ~40 cap (oldest first, unanswe
 - 6 Dec — The JS-SEZ stands at 45 per cent implementation with its blueprint still unlaunched: does the blueprint appear in early 2027, does the implemented share rise, and does the foreign-professional pass mechanism take effect?
 - 6 Dec — Instarem has frozen all services and Amaze cards over unspecified "irregular activity" and Standard Chartered has given no cause for a nine-hour outage: are either explained, and do MAS or the PDPC act on the month's run of failures?
 - 6 Dec — OCBC, JPMorgan and Morgan Stanley have blocked third-party AI agents while MAS has deferred agentic AI to a 2027 consultation: do DBS and UOB block outright, and does MAS rule before the consultation closes?
+
+## Open questions retired 13 Dec 2026 (moved under the ~40 cap; no development recorded since they were asked)
+- 7 Dec — CENTCOM attributes the F-16 loss to incorrect targeting by another American aircraft: do the escort mission's air-defence rules change, and is a full investigation published?
+- 7 Dec — Israel has killed a fifth head of Hamas's military wing under the October 2025 ceasefire, with six dead including two children: does the Board of Peace's disarmament track survive it, and does the January ISF pilot deployment hold?
+- 7 Dec — Paparo says China used a weapon in space to intercept a missile in October and both capitals now admit holding such weapons: does Beijing acknowledge the test, and does either propose rules for on-orbit weapons?
+- 7 Dec — Jetstar Airways leaves Singapore by mid-2027 after Jetstar Asia's 2025 closure, with IATA profit per passenger at US$4.50: does another low-cost carrier take the Denpasar and Melbourne capacity, and does Changi revisit its fees?
+- 7 Dec — CDAC says a contribution-rate rise is inevitable as its 2027 deficit widens to S$9 million: when is the new rate published, and do the other three self-help groups follow?
+- 8 Dec — travellers fined at Singapore's checkpoints are up 2.7-fold in two years: does Customs publish a full-year figure, and are the declaration channels changed before the rail link opens?
+- 8 Dec — Singapore and Oman have exchanged halal mutual recognition alongside a 14-company mission: how many of those firms enter, and does a logistics or energy agreement follow?

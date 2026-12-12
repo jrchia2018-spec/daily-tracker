@@ -1,114 +1,110 @@
 {
  "schema": 1,
- "date": "2026-12-12",
- "generatedAt": "2026-12-12T07:20:00+08:00",
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T07:20:00+08:00",
  "coverage": {
-  "from": "2026-12-11T07:00:00+08:00",
-  "to": "2026-12-12T07:00:00+08:00",
-  "label": "Friday 11 December 2026, 0700 SGT \u2192 Saturday 12 December 2026, 0700 SGT"
+  "from": "2026-12-12T07:00:00+08:00",
+  "to": "2026-12-13T07:00:00+08:00",
+  "label": "Saturday 12 December 2026, 0700 SGT → Sunday 13 December 2026, 0700 SGT"
  },
  "global": [
   {
-   "headline": "TRUMP ANNOUNCES TWO HOLIDAY CEASEFIRES ON A DAY RUSSIA KILLS 25 ON ZAPORIZHZHIA BUSES",
+   "headline": "A SERBIAN EXPLOSIVES PLANT THAT ARMED UKRAINE IS DESTROYED, KILLING 11 AND INJURING UP TO 1,700",
    "breaking": true,
    "summary": [
-    "Trump posted that Putin had agreed to two ceasefires in Ukraine, one running 31 December to 2 January and one 6 to 8 January, each beginning a minute past midnight, and that he had asked for 24 to 26 December as well, which both sides are considering. The two also finalised a prisoner exchange of 3,404 people, 1,702 from each country, arranged in the Abu Dhabi talks. Yuri Ushakov said Putin proposed both the pauses and the swap during a 45-minute call, the seventh between the leaders this year. Zelensky said \"the American President proposed a ceasefire, and Ukraine supports it\" and confirmed Kyiv had agreed to the exchange.",
-    "The announcement came hours after Russian strikes killed 25 people in Zaporizhzhia: 20 on a municipal bus crossing a bridge in the middle of the working day, five earlier on a minibus in the Oleksandrivskyi district, with 13 to 16 injured and further strikes landing near the scene while rescuers worked. Zelensky called it an \"absolutely insane, savage Russian strike\" and said it was deliberate. Moscow had not commented by Friday evening.",
-    "Separately, a car bomb in central Kyiv \u2014 a rare attack of its kind in the capital \u2014 killed Brigadier General Serhii Sirchenko, deputy commander of Operational Command North and former commander of the 11th Army Corps, with Lieutenant Colonel Bohdan Kalyniuk, Major Viktor Romaniuk and former national guardsman Serhii Ohii. The SBU called it part of a Russian policy of destabilisation; Mayor Vitali Klitschko said it was unconnected to the air attacks."
+    "A detonation at about 3.30am on Saturday in a workshop where explosives are dried before packing set off a chain of blasts at the state-owned Prva Iskra plant at Barič, 30km from Belgrade. At least 11 died, a firefighter among them. Injury counts rose through the day and diverge: more than 600 (Kyiv Post), about 1,600 (France 24), more than 1,700 (ABC, NBC, CBS), with about 700 recorded as treated. Forty-one children were hurt, one in intensive care, and the Chinese embassy said 14 Chinese nationals were injured. Almost all of Barič, a town of some 6,000, was wrecked.",
+    "President Aleksandar Vučić called it a \"big and heavy blow\" and the blasts \"very suspicious\"; the prosecutor for organised crime is investigating with the police and army, and sabotage is not ruled out. The same day the New York Times reported a leaked Ukrainian audit indicating Serbia's state arms industry has supplied Ukraine's military through intermediaries for years, including a 2024 purchase of about US$13m of Serbian rocket artillery via two middlemen; a former employee said he inspected Prva Iskra in 2023 for that approval. Belgrade said in June 2025 it had halted all ammunition exports and has never acknowledged the trade. No link between the two is established."
    ],
-   "geopolitical": "The windows Moscow accepted cover New Year and Orthodox Christmas and skip 25 December, so Russia sets the calendar of a pause it is seen to grant rather than concede, and the swap gives Washington a deliverable that touches neither territory nor sanctions nor the shape of any settlement.",
-   "socioeconomic": "For civilians in Zaporizhzhia the practical effect of the announcement is that ordinary movement stays lethal for another nineteen days before the first window opens."
+   "geopolitical": "Serbia has held its place between Moscow and Kyiv by denying that its industry arms Ukraine. If sabotage is established at a plant the audit puts inside that supply chain, Belgrade must either name a state responsible or concede what the plant was making and for whom.",
+   "socioeconomic": "European ammunition supply has been tight since 2022 and Serbia's plants feed it indirectly, so losing a primary explosives node removes capacity that cannot be rebuilt in a season. The immediate bill is local: a town of 6,000 wrecked and up to 1,700 casualties in one morning."
   },
   {
-   "headline": "THE SENATE FUNDS THE GOVERNMENT AND DECLINES TO FENCE THE WAR",
+   "headline": "A STRIKE ON A HOUTHI PRISON IN SAADA KILLS AT LEAST 51, AND THE DEAD WERE IN A SWAP DEAL",
    "breaking": true,
    "summary": [
-    "The Senate passed the House stopgap 85-14 on Friday, hours before money ran out at midnight, funding the government to 19 March and the Department of Veterans Affairs, military construction and the legislative branch to 30 September 2027. It places no restriction on the war with Iran: the statutory fence on offensive operations Democrats spent the week trying to attach is gone, and with it the last appropriations lever before the chamber changes hands in January. John Thune had wanted a larger package carrying the defence authorisation and the renewal of FISA Section 702, and could not move it.",
-    "CENTCOM said on Friday it had now redirected 170 vessels, up from 166 a week ago, with traffic through the strait running about 80 per cent below pre-war levels, and Admiral Brad Cooper put the blockade's cost to Iran at more than US$35 billion (S$44.8 billion) in lost oil revenue. The IRGC repeated unverified claims of tankers striking mines in the strait."
+    "The Houthi health ministry said an air strike destroyed a detention facility run by the Security and Intelligence Authority in Saada, with a toll that rose through Saturday from 32 to 41 and then to between 51 and 57; spokesman Anees al-Asbahi said more than two dozen were wounded and rescuers were still searching, while a Houthi-run agency counted 51 bodies recovered and 27 injured. The Houthis attributed the strike to Saudi Arabia, which has said nothing. Omar al-Bukhaiti, spokesman for the internationally recognised Yemeni government, said the dead were \"included in a prisoner-exchange deal\" and would not elaborate; the claim is unverified and the detainees unidentified.",
+    "The front has escalated in a fortnight: Houthi drones hit Al Faisaliah Tower on 6 December and a projectile injured 13 at Riyadh's Kingdom Tower days later, the third building struck in that district in a week. On 10 December a senior Saudi official said Crown Prince Mohammed bin Salman would skip this week's G20 summit at Trump National Doral to direct defence operations at home, sending Foreign Minister Faisal bin Farhan and forgoing meetings with Trump and Xi Jinping."
    ],
-   "geopolitical": "Congress has now passed its last pre-January opportunity to put a statutory limit on a war it has never authorised, so the only remaining checks on the blockade are the executive's own and whatever a Democratic Senate can legislate against a veto from February onwards.",
-   "socioeconomic": "Funding to 19 March removes the threat that was to have triggered Hegseth's drafted suspension of Ukraine support and the redeployment of forces in Europe, and it keeps federal pay and benefits flowing through a quarter in which the unemployment systems that distribute some of them are already offline."
+   "geopolitical": "Riyadh's war in Yemen has been the quiet flank of the Iran campaign. A mass-casualty strike on a prison, unacknowledged, with the crown prince staying home from the G20 to run the defence, makes that flank the kingdom's primary war rather than a secondary one.",
+   "socioeconomic": "Prisoner exchanges are the one mechanism still functioning between the Houthis and their opponents, and the deaths of men the Yemeni government says were inside such a deal remove the trust it runs on. Families who had a release date lose it; mediators lose their only deliverable."
   },
   {
-   "headline": "A STATE DECLARES AN EMERGENCY AS AI-ASSISTED ATTACKS REACH BENEFITS, PENSIONS AND 80 FEDERAL SITES",
-   "breaking": true,
-   "summary": [
-    "Wes Moore declared a state of emergency in Maryland on Friday after attacks took BEACON, the state unemployment portal, offline, a step that lets him mobilise the National Guard and find other ways to pay benefits. The New York Times counted at least 25 states affected; nine had portals down, among them Kansas, Missouri, New Jersey, Pennsylvania, South Dakota, Texas, Utah and Wisconsin. The Associated Press reported a surge of claims filed in the names of dead people and unusual changes to beneficiaries' email and banking details. A federal criminal investigation is open, and the attribution to artificial intelligence so far belongs to the states and to reporters, not to investigators.",
-    "The research firm Infrawatch said Chinese-speaking hackers used an AI toolset called Artex to compromise more than 80 United States government websites within hours this week, planting web shells as footholds; Artex is the same tool officials suspect in the recent breach of an unclassified system used by the CIA and the Office of the Director of National Intelligence. CISA declined to comment.",
-    "Principal Financial entered a ninth day with retirement accounts locked after it found suspicious activity on 2 December; its 42,000 plans cover more than 11 million eligible participants, who cannot move investments, take loans, draw distributions or change beneficiaries, and two are suing under ERISA. Deloitte said United States employee payroll data was caught in a separate incident, and Anthony Albanese said Australia is attacked every six minutes."
-   ],
-   "geopolitical": "The same toolset appears behind an intelligence-network intrusion and a sweep of 80 public websites in hours, which collapses the interval between access and compromise to less than the time any agency needs to notice, and leaves attribution trailing the damage by weeks rather than days.",
-   "socioeconomic": "The systems failing are the ones people cannot route around: an unemployment cheque has no alternative issuer, and a 401(k) frozen for nine days is a household's savings held still while markets move, which is why the first lawsuit arrived before the first explanation."
-  },
-  {
-   "headline": "ONE RESEARCHER WALKS THROUGH THE BORDER SYSTEMS OF SIX COUNTRIES",
+   "headline": "TRUMP TELLS ZELENSKY TO GO TO MOSCOW IN A CALL UKRAINIAN OFFICIALS SAY HE SHOUTED THROUGH",
    "breaking": false,
    "summary": [
-    "Eaton Zveare, an American security researcher, published findings that he breached the online immigration systems of Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana over several months, and posted redacted passport and visa images he says belong to Prince Harry and Meghan, Prince Edward, Emmanuel Macron, Narendra Modi, Boris Johnson, Tony Blair, Sam Altman, Bill Gates and Angelina Jolie. Nigeria was the worst affected: he claims access to 830,000 passport applications and the ability to approve or deny them.",
-    "Nigeria's government confirmed a large-scale breach of its migration database without saying whether passport or visa information was taken. OpenAI said Altman was affected and has replaced his passport, and Britain is investigating. Zveare said he published to force the flaws into the open and used no AI to find them. None of the documents has been independently verified."
+    "The Financial Times reported, citing Ukrainian and European officials, that in a 50-minute call on Friday Trump pressed Zelensky to travel to Moscow for direct negotiations with Putin and reach an agreement quickly, raised his voice, accused him of obstructing efforts to end the war and questioned whether Kyiv was committed to peace. Trump's own account differed: he called the tone \"very good\" while saying he was frustrated no deal had been struck, and said Putin \"will stop\" escalating. Zelensky's office confirmed the call ran more than 50 minutes and repeated that Ukraine supports the ceasefire proposal.",
+    "It followed Trump's announcement that Putin had agreed to pauses from 31 December to 2 January and 6 to 8 January, with 24 to 26 December still under consideration; both capitals have now signalled support. It also came a day after Russian strikes killed 25 people on buses in Zaporizhzhia and the Kyiv car bomb that killed Brigadier General Serhii Sirchenko."
    ],
-   "geopolitical": "A visa system that can be made to approve an application is a border that can be opened from a laptop, and the six states involved now have to assume that every decision their systems recorded is suspect, which is a harder problem than a leak of records already issued.",
-   "socioeconomic": "Passport numbers do not expire on disclosure the way card numbers do; each exposed holder has to replace a document that gates travel, banking and identity checks, and the cost of that falls on individuals while the fault sits with the issuing state."
+   "geopolitical": "Asking the president of the invaded country to negotiate in the invader's capital turns the venue itself into a concession, and it is the first Washington has asked of Kyiv. Zelensky can refuse and be cast as the obstacle, or arrive having already given something away.",
+   "socioeconomic": "European governments meet on 17 and 18 December on a €45bn loan funding Ukraine's budget through 2027, priced on the war continuing. An American push for a quick settlement gives every reluctant capital a reason to wait, and Kyiv's salaries and pensions wait with it."
   },
   {
-   "headline": "WASHINGTON PUTS A WORLDWIDE LICENCE ON THE MACHINES THAT COULD BREAK ENCRYPTION",
+   "headline": "A GUNMAN IN BODY ARMOUR LIVESTREAMS AN ATTACK ON MILWAUKEE WORSHIPPERS AT FRIDAY PRAYERS",
    "breaking": false,
    "summary": [
-    "The Commerce Department's Bureau of Industry and Security issued an interim final rule on Friday requiring a licence to export, re-export or transfer four classes of equipment to any country, allies included: large helium refrigeration systems, cryogenic electronic design automation software, ultra-stable resonator cavities, and backside power delivery software and technology. It adds four entries to the Commerce Control List and revises four more, and is reported to take effect on 15 December with comments open to 13 February 2027.",
-    "The cooling threshold is reported at 1,500 watts at 4.5 kelvin, set to capture machines large enough to be useful against current encryption. The rule is markedly stricter than the September 2024 controls, which let trusted countries skip licensing if they adopted equivalent rules of their own. No quantum computer has been shown to break encryption in use."
+    "Police said a 19-year-old in body armour and white supremacist symbols parked outside the Islamic Dawah Center in Milwaukee on Friday afternoon, during midday prayers, got out and immediately opened fire, killing David Alston, 21, who was providing security for the centre, and wounding one other person. An armed bystander who witnessed the attack shot the gunman dead. The police chief said \"we believe this was a targeted attack on the Muslim community\". Some outlets count two dead, which includes the attacker.",
+    "Officials said he posted a link to a livestream of the shooting on Telegram with his writings, and wore a body camera. Federal authorities are examining a 14-page document of white nationalist, racist, anti-Muslim and antisemitic material; police have not confirmed the identification ABC News reported. The attack fell on Jumu'ah, the most heavily attended prayer of the week, and mosques across the country reported fear among congregations on Saturday."
    ],
-   "geopolitical": "Removing the allied carve-out means a shipment to a partner government's laboratory now needs the same approval as one to Shenzhen, which treats the capability rather than the recipient as the thing being controlled and invites the equivalence regime built since 2024 to come apart.",
-   "socioeconomic": "The controlled items come from a handful of specialist suppliers and are bought by research groups and start-ups, so the immediate effect is procurement delay for the small buyers least able to carry licensing overhead."
+   "geopolitical": "An attack staged for distribution — camera, manifesto and platform chosen in advance — is designed to be copied rather than to end with its author. The question it forces is whether domestic white-nationalist violence is resourced as terrorism, when investigative attention has been redirected elsewhere.",
+   "socioeconomic": "American mosques already pay for armed security out of congregation funds, and the man who died in Milwaukee was doing that job. Every community that now adds a guard converts donations into protection, a cost borne by worshippers rather than the state."
+  },
+  {
+   "headline": "BELGIUM'S GOVERNMENT COLLAPSES OVER A BUDGET IT COULD NOT AGREE IN MORE THAN A YEAR",
+   "breaking": false,
+   "summary": [
+    "Prime Minister Bart De Wever resigned on Saturday after budget talks with his coalition partners collapsed, and the Royal Palace said King Philippe had accepted it. The dispute — how to take €10bn off the deficit by 2029 — has run for more than a year. De Wever had offered to resign once before; the King refused, and he gave himself until the end of the year to find a deal. What follows is unclear, including whether an election is needed; his five-party coalition took seven months to assemble before he was sworn in in February 2025."
+   ],
+   "geopolitical": "Belgium holds most of the immobilised Russian central bank assets and has refused to let them be lent to Ukraine, which is why the Commission built its €45bn loan against budget headroom instead. A caretaker government reaches this week's European Council with no mandate to shift that.",
+   "socioeconomic": "Belgium runs one of the euro area's larger deficits and its consolidation plan has now failed twice inside its own coalition. A caretaker administration cannot pass a budget, so the adjustment slides towards 2029 and onto whoever inherits it, with borrowing costs set in the interval."
+  },
+  {
+   "headline": "A LONDON PAYMENT PROCESSOR LOSES THE DATA OF MORE THAN 575,000 AIRLINE PASSENGERS",
+   "breaking": false,
+   "summary": [
+    "APEXX, a London-headquartered payment processor, said it had \"recently identified a security incident affecting part of our systems\". Ryanair put about 500,000 of its passengers in the theft — names, contact details and booking references, no payment information — and said its own systems were untouched and APEXX is not currently processing its payments. Jet2 reported about 75,000 customers, 23 of them with payment details accessed, and has notified data protection authorities. Virgin Atlantic put its exposure at about 100, noting APEXX handles under 1 per cent of its transactions. Reuters and CNBC put the total above 575,000. Separately, Wizz Air said it found unauthorised access to several customer accounts on Thursday exposing email addresses, with accounts differing on whether passwords or password hashes were taken; it is reported unrelated. Nobody has been identified as responsible."
+   ],
+   "geopolitical": "None of this sits with the companies the passengers bought from, and the processor answers to the regulator where it is incorporated, not where the travellers live. The duty to notify falls on the airline, the failure happened at a vendor the passenger never chose, and penalties reach the wrong party.",
+   "socioeconomic": "Payment processing has consolidated until one mid-sized firm sits behind several competing airlines, so a single intrusion yields half a million records across brands sharing no systems. Airlines outsourced the function to cut costs; the concentration risk was priced at nothing."
   }
  ],
  "singapore": [
   {
-   "headline": "NEA SERVES A SECOND ROUND OF NOTICES ON ALL TEN FIRMS IN THE HAZE INVESTIGATION",
-   "breaking": true,
-   "summary": [
-    "The National Environment Agency confirmed on Friday that it issued a second round of notices in early December to all ten Singapore-based companies it is investigating under the Transboundary Haze Pollution Act, seeking documents and information still outstanding from the first round. The ten are Asia Pulp & Paper Company, Asia Pulp & Paper Company (China), Bumitama Agri, Golden Agri International, First Resources, Indofood Agri Resources, Kencana Agri, TSH Global Plantation, TSH Oversea and Wilmar International.",
-    "The first notices went out on the night of 23 October and asked for links to associated companies in Singapore and Indonesia, the locations of land concessions, fire prevention and firefighting measures, and what associated companies were doing during the 2026 dry season. Golden Agri's subsidiary filed that it answered the second notice by its 7 December deadline; Bumitama's documents are due on 18 December. Failing to comply with a notice without reasonable excuse carries a fine of up to S$50,000, a month's jail, or both."
-   ],
-   "geopolitical": "Singapore is now using a 2014 statute to compel disclosure from locally registered firms about concessions and fires on Indonesian soil, which tests how far a domestic law can reach across a border Jakarta treats as a sovereignty question, and does so against companies whose group structures were built to keep those two jurisdictions apart.",
-   "socioeconomic": "Every one of the ten is listed or has listed parentage, so the notices arrive through SGX filings and become disclosure risk before they become legal risk, in a year when \"haze\" was the most-searched topic in Singapore."
-  },
-  {
-   "headline": "CHILDCARE LEAVE BECOMES A LEGAL ENTITLEMENT, WITH THE STATE PAYING FOR THE HEAD START",
+   "headline": "SINGAPORE'S INCIDENT RESPONDERS CANCEL YEAR-END LEAVE AS 21 BREACHES LAND IN SEVEN WEEKS",
    "breaking": false,
    "summary": [
-    "From 1 January 2028 employers must give working parents up to 12 days of paid childcare leave a year, scaled by family size: eight days each for parents of one Singaporean child aged 12 or below, ten days for two children, twelve for three or more. The Public Service will adopt the enhanced scheme from 1 July 2027, six months ahead of the mandate, under a joint statement from the National Population and Talent Division and the Ministry of Social and Family Development.",
-    "From 1 January 2027 the Government will reimburse employers for all childcare leave taken that year whether or not they move early, which removes the cost argument for waiting. Jebsen & Jessen will adopt the enhanced leave from 1 January 2027 and UOB from 1 April 2027."
+    "At least 21 cyber incidents involving Singapore organisations or their service providers were publicly reported between 24 October and 10 December, most involving possible or confirmed exposure of personal data including identity card numbers, passport information and travel itineraries, across travel operators, healthcare providers, financial firms and charities. The Asia-Pacific headquarters of the Israeli firm Sygnia logged more than 50 per cent more incident-response hours for existing clients in 2026 than 2025, most of it in the last two months at 14 to 16 hours a day; regional vice-president Lauro Burkart said teams had worked seven of the past eight weekends and some staff cancelled year-end leave.",
+    "Weekly requests to Sygnia from companies with no retainer rose from about five to as many as 30 since October, and it turned clients away. Blackpanda has fielded 70 per cent more queries since September and declined more than half, its incident-response director Julie Cabuhat comparing the triage to an emergency department diverting patients. Requests at CWG Innovations have more than doubled to nine to 15 a month, and Privacy Ninja, which accepts at most two cases a quarter, has had up to 10 inquiries a week since early November and refused five."
    ],
-   "geopolitical": "Singapore is buying the compliance it wants rather than legislating it first, paying the whole bill for a year before the duty bites, a sequencing other low-fertility states in the region tend to invert by mandating first and subsidising later.",
-   "socioeconomic": "Scaling by number of children rather than age of the youngest shifts the benefit towards larger families, and covering the full span to age 12 recognises that care needs do not end at primary school \u2014 the entitlement is per parent, so the household gain depends on both employers honouring it."
+   "geopolitical": "Most of this run entered through service providers rather than the named organisations, several of them operating outside Singapore. That is the limit Gan Kim Yong described on 28 November: enforcement needs evidence of activity conducted abroad, which neither the Personal Data Protection Commission nor the Cyber Security Agency can compel.",
+   "socioeconomic": "The binding constraint is no longer detection but the number of responders available to work a breach, and firms are rationing by turning away companies without retainers. Small and medium enterprises sit outside that arrangement, so the wave costs most where it can be afforded least."
   },
   {
-   "headline": "PUNGGOL DIGITAL DISTRICT OPENS AND FIFTY ROBOTS ARE GIVEN AN ADDRESS",
+   "headline": "A RECORD 76 MPOX CASES IN A YEAR, WITH THE MORE SEVERE CLADE NOW THE MAJORITY",
    "breaking": false,
    "summary": [
-    "Lawrence Wong opened the Punggol Digital District on Friday at more than 70 per cent occupancy, with 8,000 people working there now, about 10,000 jobs expected from 2027 and roughly 28,000 when the district is fully built. It is the first precinct planned around shared digital infrastructure rather than individual buildings.",
-    "Singapore's first Robot Precinct will see more than 30 companies deploy about 50 robots from the first quarter of 2027 for a six-month run covering patrolling, cleaning, delivery and wayfinding, with ground-level estate cleaning at nearby HDB blocks later in the year. ST Engineering's Transparency Centre and Accenture's Cybersecurity Advanced Centre are due in early 2027, and SingHealth and the Singapore Institute of Technology will open a Centre for Future Health by 2028 working on AI-assisted early detection of disease."
+    "The Communicable Diseases Agency's bulletin of 10 December recorded 14 mpox cases in the week to 5 December, a weekly high, taking the total since the start of 2026 to 76 — more than double the previous record of 32 in 2023, against 19 in 2022, 17 in 2024 and 23 in 2025. Of the 76, 34 were imported and 42 locally transmitted, and the majority were clade Ib, historically more severe than clade II; the rest were clade IIb. Two patients are in hospital and the others have recovered or are recovering.",
+    "The agency attributed the rise to the virus's increasing global spread but said cases here \"have remained sporadic, with limited onward transmission and no evidence of widespread transmission in the community\", and that public risk stays low because mpox passes mainly through intimate or prolonged physical contact. Mpox became notifiable on 30 June 2022; those at high risk can pay for vaccination themselves at five named clinics and the National Centre for Infectious Diseases."
    ],
-   "geopolitical": "A district that offers a cyber transparency centre, a robotics testbed and a clinical AI centre on one site is an argument aimed at firms choosing between Singapore and the regional alternatives, made in infrastructure rather than in tax.",
-   "socioeconomic": "Letting robots work six months in a live precinct and then on public housing estate grounds turns a labour-shortage answer into something residents live beside, and it is that second stage that will decide whether the model is repeated."
+   "geopolitical": "Clade Ib's rise to dominance in a city with no community transmission is a function of where residents travel, and it tracks outbreaks in central and west Africa that global funding has not contained. Singapore's exposure is set abroad; border surveillance is its only lever.",
+   "socioeconomic": "Vaccination for those at highest risk stays self-funded at a handful of clinics, putting a price on the one intervention that prevents onward transmission — a cost that now sits between the virus and the people most likely to pass it on."
   },
   {
-   "headline": "VIETNAM BARS 52 SINGAPOREANS FROM LEAVING OVER UNPAID TAX",
+   "headline": "A NAVY LIEUTENANT BECOMES SINGAPORE'S FIRST FEMALE MILITARY RHODES SCHOLAR",
    "breaking": false,
    "summary": [
-    "Vietnam's Tax Department wrote to the Singapore Consulate-General in Ho Chi Minh City on 8 December to say 52 Singaporeans are under temporary exit bans for outstanding tax. Forty-six are legal representatives or beneficial owners of enterprises, or individual business operators, whose businesses either do not operate at their registered addresses or owe more than 500 million dong (S$24,300; US$19,000); the other six owe tax personally.",
-    "The consulate had issued an advisory on 10 November urging Singaporeans to check their tax position and settle debts before leaving, and has since advised deregistering closed businesses and using Vietnam's tax portal or eTax Mobile. The bans lift once the tax is resolved. Nhan Dan reported in November that about 30,000 people had exit orders lifted after paying."
+    "Lieutenant Lye Yu Xuan, 23, a Republic of Singapore Navy regular, was named Singapore's 32nd Rhodes scholar in November and is the first female military officer here to win the award, founded in 1902 and the world's oldest graduate fellowship. She goes to Oxford in October 2027 for master's degrees in social data science and in evidence-based social intervention and policy evaluation, and intends to work on RSN manpower policy.",
+    "She is completing a cyber-operations degree at the United States Naval Academy, for which the navy holds one place a year; the course covers network defence and offensive technique, and her final-year project with the American firm Blackwood addresses AI manipulation and malicious action. She chose Annapolis over local and overseas places already secured, after navy officers at a career fair described defence diplomacy."
    ],
-   "geopolitical": "An exit ban applied by a revenue authority rather than a court turns a civil debt into a restriction on movement, and it reaches Singaporeans who are directors on paper of Vietnamese entities they may no longer run.",
-   "socioeconomic": "The trigger is as much a dormant company left unregistered at its stated address as an unpaid bill, so the exposure sits with anyone who wound down a Vietnamese venture without closing it properly, and it surfaces only at the airport."
+   "geopolitical": "The single annual place at Annapolis is itself an instrument of the defence diplomacy Lye says drew her to the navy: it buys a Singaporean officer a cohort of American peers for a career, at a depth of training Singapore cannot reach at home.",
+   "socioeconomic": "Her field is the one in which Singapore's responders are this month turning clients away, and she is bonded to the navy rather than available to it. The state is training the skill it is short of into uniform."
   }
  ],
  "word": {
-  "word": "armistice",
+  "word": "deflagration",
   "pos": "noun",
-  "pronunciation": "AR-miss-tiss",
-  "definition": "An agreement to suspend fighting for a stated period \u2014 a stopping of arms, not a settlement of the quarrel that caused them to be taken up.",
-  "etymology": "From Latin arma, \"arms\", and -stitium, \"a stopping\", from sistere, \"to cause to stand still\"; built on the model of solstitium, the sun standing still. It entered English in the 1700s and has always carried the sense of a pause whose end is already written into it.",
-  "example": "Two three-day armistices over New Year and Orthodox Christmas were announced in Washington on the same afternoon that Russian strikes killed 25 people on buses in Zaporizhzhia, which is the distinction the word exists to mark."
+  "pronunciation": "def-luh-GRAY-shun",
+  "definition": "A violent burning that spreads through a material slower than the speed of sound — not a detonation, and the stage at which an explosives fire can still be outrun.",
+  "etymology": "From Latin deflagrare, \"to burn down\", from flagrare, \"to blaze\". It entered English in the 1600s as a chemist's word for burning with sudden flame; nineteenth-century explosives engineering fixed it as the opposite of detonation, which travels faster than sound.",
+  "example": "Preliminary information put the first blast at Barič in the workshop where explosives are dried before packing, which is where a deflagration becomes a chain of detonations and a plant becomes a crater."
  }
 }

@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T07:20:00+08:00",
+ "coverage": {
+  "from": "2026-12-12T07:00:00+08:00",
+  "to": "2026-12-13T07:00:00+08:00",
+  "label": "Saturday 12 December 2026, 0700 SGT → Sunday 13 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "A SERBIAN EXPLOSIVES PLANT THAT ARMED UKRAINE IS DESTROYED, KILLING 11 AND INJURING UP TO 1,700",
+   "breaking": true,
+   "summary": [
+    "A detonation at about 3.30am on Saturday in a workshop where explosives are dried before packing set off a chain of blasts at the state-owned Prva Iskra plant at Barič, 30km from Belgrade. At least 11 died, a firefighter among them. Injury counts rose through the day and diverge: more than 600 (Kyiv Post), about 1,600 (France 24), more than 1,700 (ABC, NBC, CBS), with about 700 recorded as treated. Forty-one children were hurt, one in intensive care, and the Chinese embassy said 14 Chinese nationals were injured. Almost all of Barič, a town of some 6,000, was wrecked.",
+    "President Aleksandar Vučić called it a \"big and heavy blow\" and the blasts \"very suspicious\"; the prosecutor for organised crime is investigating with the police and army, and sabotage is not ruled out. The same day the New York Times reported a leaked Ukrainian audit indicating Serbia's state arms industry has supplied Ukraine's military through intermediaries for years, including a 2024 purchase of about US$13m of Serbian rocket artillery via two middlemen; a former employee said he inspected Prva Iskra in 2023 for that approval. Belgrade said in June 2025 it had halted all ammunition exports and has never acknowledged the trade. No link between the two is established."
+   ],
+   "geopolitical": "Serbia has held its place between Moscow and Kyiv by denying that its industry arms Ukraine. If sabotage is established at a plant the audit puts inside that supply chain, Belgrade must either name a state responsible or concede what the plant was making and for whom.",
+   "socioeconomic": "European ammunition supply has been tight since 2022 and Serbia's plants feed it indirectly, so losing a primary explosives node removes capacity that cannot be rebuilt in a season. The immediate bill is local: a town of 6,000 wrecked and up to 1,700 casualties in one morning."
+  },
+  {
+   "headline": "A STRIKE ON A HOUTHI PRISON IN SAADA KILLS AT LEAST 51, AND THE DEAD WERE IN A SWAP DEAL",
+   "breaking": true,
+   "summary": [
+    "The Houthi health ministry said an air strike destroyed a detention facility run by the Security and Intelligence Authority in Saada, with a toll that rose through Saturday from 32 to 41 and then to between 51 and 57; spokesman Anees al-Asbahi said more than two dozen were wounded and rescuers were still searching, while a Houthi-run agency counted 51 bodies recovered and 27 injured. The Houthis attributed the strike to Saudi Arabia, which has said nothing. Omar al-Bukhaiti, spokesman for the internationally recognised Yemeni government, said the dead were \"included in a prisoner-exchange deal\" and would not elaborate; the claim is unverified and the detainees unidentified.",
+    "The front has escalated in a fortnight: Houthi drones hit Al Faisaliah Tower on 6 December and a projectile injured 13 at Riyadh's Kingdom Tower days later, the third building struck in that district in a week. On 10 December a senior Saudi official said Crown Prince Mohammed bin Salman would skip this week's G20 summit at Trump National Doral to direct defence operations at home, sending Foreign Minister Faisal bin Farhan and forgoing meetings with Trump and Xi Jinping."
+   ],
+   "geopolitical": "Riyadh's war in Yemen has been the quiet flank of the Iran campaign. A mass-casualty strike on a prison, unacknowledged, with the crown prince staying home from the G20 to run the defence, makes that flank the kingdom's primary war rather than a secondary one.",
+   "socioeconomic": "Prisoner exchanges are the one mechanism still functioning between the Houthis and their opponents, and the deaths of men the Yemeni government says were inside such a deal remove the trust it runs on. Families who had a release date lose it; mediators lose their only deliverable."
+  },
+  {
+   "headline": "TRUMP TELLS ZELENSKY TO GO TO MOSCOW IN A CALL UKRAINIAN OFFICIALS SAY HE SHOUTED THROUGH",
+   "breaking": false,
+   "summary": [
+    "The Financial Times reported, citing Ukrainian and European officials, that in a 50-minute call on Friday Trump pressed Zelensky to travel to Moscow for direct negotiations with Putin and reach an agreement quickly, raised his voice, accused him of obstructing efforts to end the war and questioned whether Kyiv was committed to peace. Trump's own account differed: he called the tone \"very good\" while saying he was frustrated no deal had been struck, and said Putin \"will stop\" escalating. Zelensky's office confirmed the call ran more than 50 minutes and repeated that Ukraine supports the ceasefire proposal.",
+    "It followed Trump's announcement that Putin had agreed to pauses from 31 December to 2 January and 6 to 8 January, with 24 to 26 December still under consideration; both capitals have now signalled support. It also came a day after Russian strikes killed 25 people on buses in Zaporizhzhia and the Kyiv car bomb that killed Brigadier General Serhii Sirchenko."
+   ],
+   "geopolitical": "Asking the president of the invaded country to negotiate in the invader's capital turns the venue itself into a concession, and it is the first Washington has asked of Kyiv. Zelensky can refuse and be cast as the obstacle, or arrive having already given something away.",
+   "socioeconomic": "European governments meet on 17 and 18 December on a €45bn loan funding Ukraine's budget through 2027, priced on the war continuing. An American push for a quick settlement gives every reluctant capital a reason to wait, and Kyiv's salaries and pensions wait with it."
+  },
+  {
+   "headline": "A GUNMAN IN BODY ARMOUR LIVESTREAMS AN ATTACK ON MILWAUKEE WORSHIPPERS AT FRIDAY PRAYERS",
+   "breaking": false,
+   "summary": [
+    "Police said a 19-year-old in body armour and white supremacist symbols parked outside the Islamic Dawah Center in Milwaukee on Friday afternoon, during midday prayers, got out and immediately opened fire, killing David Alston, 21, who was providing security for the centre, and wounding one other person. An armed bystander who witnessed the attack shot the gunman dead. The police chief said \"we believe this was a targeted attack on the Muslim community\". Some outlets count two dead, which includes the attacker.",
+    "Officials said he posted a link to a livestream of the shooting on Telegram with his writings, and wore a body camera. Federal authorities are examining a 14-page document of white nationalist, racist, anti-Muslim and antisemitic material; police have not confirmed the identification ABC News reported. The attack fell on Jumu'ah, the most heavily attended prayer of the week, and mosques across the country reported fear among congregations on Saturday."
+   ],
+   "geopolitical": "An attack staged for distribution — camera, manifesto and platform chosen in advance — is designed to be copied rather than to end with its author. The question it forces is whether domestic white-nationalist violence is resourced as terrorism, when investigative attention has been redirected elsewhere.",
+   "socioeconomic": "American mosques already pay for armed security out of congregation funds, and the man who died in Milwaukee was doing that job. Every community that now adds a guard converts donations into protection, a cost borne by worshippers rather than the state."
+  },
+  {
+   "headline": "BELGIUM'S GOVERNMENT COLLAPSES OVER A BUDGET IT COULD NOT AGREE IN MORE THAN A YEAR",
+   "breaking": false,
+   "summary": [
+    "Prime Minister Bart De Wever resigned on Saturday after budget talks with his coalition partners collapsed, and the Royal Palace said King Philippe had accepted it. The dispute — how to take €10bn off the deficit by 2029 — has run for more than a year. De Wever had offered to resign once before; the King refused, and he gave himself until the end of the year to find a deal. What follows is unclear, including whether an election is needed; his five-party coalition took seven months to assemble before he was sworn in in February 2025."
+   ],
+   "geopolitical": "Belgium holds most of the immobilised Russian central bank assets and has refused to let them be lent to Ukraine, which is why the Commission built its €45bn loan against budget headroom instead. A caretaker government reaches this week's European Council with no mandate to shift that.",
+   "socioeconomic": "Belgium runs one of the euro area's larger deficits and its consolidation plan has now failed twice inside its own coalition. A caretaker administration cannot pass a budget, so the adjustment slides towards 2029 and onto whoever inherits it, with borrowing costs set in the interval."
+  },
+  {
+   "headline": "A LONDON PAYMENT PROCESSOR LOSES THE DATA OF MORE THAN 575,000 AIRLINE PASSENGERS",
+   "breaking": false,
+   "summary": [
+    "APEXX, a London-headquartered payment processor, said it had \"recently identified a security incident affecting part of our systems\". Ryanair put about 500,000 of its passengers in the theft — names, contact details and booking references, no payment information — and said its own systems were untouched and APEXX is not currently processing its payments. Jet2 reported about 75,000 customers, 23 of them with payment details accessed, and has notified data protection authorities. Virgin Atlantic put its exposure at about 100, noting APEXX handles under 1 per cent of its transactions. Reuters and CNBC put the total above 575,000. Separately, Wizz Air said it found unauthorised access to several customer accounts on Thursday exposing email addresses, with accounts differing on whether passwords or password hashes were taken; it is reported unrelated. Nobody has been identified as responsible."
+   ],
+   "geopolitical": "None of this sits with the companies the passengers bought from, and the processor answers to the regulator where it is incorporated, not where the travellers live. The duty to notify falls on the airline, the failure happened at a vendor the passenger never chose, and penalties reach the wrong party.",
+   "socioeconomic": "Payment processing has consolidated until one mid-sized firm sits behind several competing airlines, so a single intrusion yields half a million records across brands sharing no systems. Airlines outsourced the function to cut costs; the concentration risk was priced at nothing."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "SINGAPORE'S INCIDENT RESPONDERS CANCEL YEAR-END LEAVE AS 21 BREACHES LAND IN SEVEN WEEKS",
+   "breaking": false,
+   "summary": [
+    "At least 21 cyber incidents involving Singapore organisations or their service providers were publicly reported between 24 October and 10 December, most involving possible or confirmed exposure of personal data including identity card numbers, passport information and travel itineraries, across travel operators, healthcare providers, financial firms and charities. The Asia-Pacific headquarters of the Israeli firm Sygnia logged more than 50 per cent more incident-response hours for existing clients in 2026 than 2025, most of it in the last two months at 14 to 16 hours a day; regional vice-president Lauro Burkart said teams had worked seven of the past eight weekends and some staff cancelled year-end leave.",
+    "Weekly requests to Sygnia from companies with no retainer rose from about five to as many as 30 since October, and it turned clients away. Blackpanda has fielded 70 per cent more queries since September and declined more than half, its incident-response director Julie Cabuhat comparing the triage to an emergency department diverting patients. Requests at CWG Innovations have more than doubled to nine to 15 a month, and Privacy Ninja, which accepts at most two cases a quarter, has had up to 10 inquiries a week since early November and refused five."
+   ],
+   "geopolitical": "Most of this run entered through service providers rather than the named organisations, several of them operating outside Singapore. That is the limit Gan Kim Yong described on 28 November: enforcement needs evidence of activity conducted abroad, which neither the Personal Data Protection Commission nor the Cyber Security Agency can compel.",
+   "socioeconomic": "The binding constraint is no longer detection but the number of responders available to work a breach, and firms are rationing by turning away companies without retainers. Small and medium enterprises sit outside that arrangement, so the wave costs most where it can be afforded least."
+  },
+  {
+   "headline": "A RECORD 76 MPOX CASES IN A YEAR, WITH THE MORE SEVERE CLADE NOW THE MAJORITY",
+   "breaking": false,
+   "summary": [
+    "The Communicable Diseases Agency's bulletin of 10 December recorded 14 mpox cases in the week to 5 December, a weekly high, taking the total since the start of 2026 to 76 — more than double the previous record of 32 in 2023, against 19 in 2022, 17 in 2024 and 23 in 2025. Of the 76, 34 were imported and 42 locally transmitted, and the majority were clade Ib, historically more severe than clade II; the rest were clade IIb. Two patients are in hospital and the others have recovered or are recovering.",
+    "The agency attributed the rise to the virus's increasing global spread but said cases here \"have remained sporadic, with limited onward transmission and no evidence of widespread transmission in the community\", and that public risk stays low because mpox passes mainly through intimate or prolonged physical contact. Mpox became notifiable on 30 June 2022; those at high risk can pay for vaccination themselves at five named clinics and the National Centre for Infectious Diseases."
+   ],
+   "geopolitical": "Clade Ib's rise to dominance in a city with no community transmission is a function of where residents travel, and it tracks outbreaks in central and west Africa that global funding has not contained. Singapore's exposure is set abroad; border surveillance is its only lever.",
+   "socioeconomic": "Vaccination for those at highest risk stays self-funded at a handful of clinics, putting a price on the one intervention that prevents onward transmission — a cost that now sits between the virus and the people most likely to pass it on."
+  },
+  {
+   "headline": "A NAVY LIEUTENANT BECOMES SINGAPORE'S FIRST FEMALE MILITARY RHODES SCHOLAR",
+   "breaking": false,
+   "summary": [
+    "Lieutenant Lye Yu Xuan, 23, a Republic of Singapore Navy regular, was named Singapore's 32nd Rhodes scholar in November and is the first female military officer here to win the award, founded in 1902 and the world's oldest graduate fellowship. She goes to Oxford in October 2027 for master's degrees in social data science and in evidence-based social intervention and policy evaluation, and intends to work on RSN manpower policy.",
+    "She is completing a cyber-operations degree at the United States Naval Academy, for which the navy holds one place a year; the course covers network defence and offensive technique, and her final-year project with the American firm Blackwood addresses AI manipulation and malicious action. She chose Annapolis over local and overseas places already secured, after navy officers at a career fair described defence diplomacy."
+   ],
+   "geopolitical": "The single annual place at Annapolis is itself an instrument of the defence diplomacy Lye says drew her to the navy: it buys a Singaporean officer a cohort of American peers for a career, at a depth of training Singapore cannot reach at home.",
+   "socioeconomic": "Her field is the one in which Singapore's responders are this month turning clients away, and she is bonded to the navy rather than available to it. The state is training the skill it is short of into uniform."
+  }
+ ],
+ "word": {
+  "word": "deflagration",
+  "pos": "noun",
+  "pronunciation": "def-luh-GRAY-shun",
+  "definition": "A violent burning that spreads through a material slower than the speed of sound — not a detonation, and the stage at which an explosives fire can still be outrun.",
+  "etymology": "From Latin deflagrare, \"to burn down\", from flagrare, \"to blaze\". It entered English in the 1600s as a chemist's word for burning with sudden flame; nineteenth-century explosives engineering fixed it as the opposite of detonation, which travels faster than sound.",
+  "example": "Preliminary information put the first blast at Barič in the workshop where explosives are dried before packing, which is where a deflagration becomes a chain of detonations and a plant becomes a crater."
+ }
+}
