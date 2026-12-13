@@ -87,3 +87,11 @@ Open questions moved out on 12 Dec 2026 under the ~40 cap (oldest first, unanswe
 - 7 Dec — CDAC says a contribution-rate rise is inevitable as its 2027 deficit widens to S$9 million: when is the new rate published, and do the other three self-help groups follow?
 - 8 Dec — travellers fined at Singapore's checkpoints are up 2.7-fold in two years: does Customs publish a full-year figure, and are the declaration channels changed before the rail link opens?
 - 8 Dec — Singapore and Oman have exchanged halal mutual recognition alongside a 14-company mission: how many of those firms enter, and does a logistics or energy agreement follow?
+
+## Open questions moved out 14 Dec 2026 (list held to about 40; oldest-dated first)
+- 8 Dec — Tesla and SpaceX have abandoned the largest merger ever attempted over valuation: do talks resume, and does Tesla publish standalone robotics or robotaxi targets instead?
+- 8 Dec — five of about 70 forfeited properties have sold at a holding cost of S$9.1m: are reserve prices cut, and is a disposal deadline published before the mid-2027 handover ends?
+- 9 Dec — The AfD holds a state premiership and a Bundesrat seat with no coalition behind it: does the minority government pass a Saxony-Anhalt budget, does the firewall hold in the other eastern states, and does the Bundesrat's vote shift on any federal Ukraine measure?
+- 9 Dec — Qatar has named the Umm Slal and attributed the attack to Iran: does Doha keep mediating, does any insurer withdraw cover for LNG transits, and do Qatari loadings fall?
+- 9 Dec — A Kenyan court has voided the American health agreement on data-sovereignty grounds: does Nairobi appeal or renegotiate with public participation, and is a comparable agreement challenged in another signatory state?
+- 9 Dec — China has sampled an asteroid and will attempt a return in 2027: is the capsule recovered, and does any state propose rules for close-proximity operations now the capability is demonstrated?

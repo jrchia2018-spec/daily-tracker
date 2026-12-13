@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T07:20:00+08:00",
+ "coverage": {
+  "from": "2026-12-13T07:00:00+08:00",
+  "to": "2026-12-14T07:00:00+08:00",
+  "label": "Sunday 13 December 2026, 0700 SGT → Monday 14 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "ISRAEL'S NEW FOREIGN MINISTER ENDS THE BOYCOTTS AND NAMES GAZA A HUMAN TRAGEDY",
+   "breaking": true,
+   "summary": [
+    "Yair Lapid took the foreign ministry on Sunday, declared that \"the era of boycotts is over\", and said Israel will return its ambassador to Madrid and reopen its embassy in Dublin, both closed under Netanyahu after Spain and Ireland recognised a Palestinian state. He called the condition of Gaza's population a human tragedy that adds nothing to Israel's security, citing 1.4 million people living in tents without electricity, heating or sewage, and said any minister who advocated starving civilians or dropping an atomic bomb on Gaza would be dismissed. He also ruled out a Palestinian state in the coming years, and committed Israel to Trump's Gaza plan and the Board of Peace. Eisenkot's government has reinstated administrative detention against extremist Jewish settlers in the occupied West Bank and says it will open the inquiry into the 7 October 2023 security failures this week.",
+    "Thousands answering Netanyahu's call blocked Tel Aviv's Ayalon Highway overnight into Sunday; police used water cannon, arrest counts ran from 16 to 32 and five officers were injured. Itamar Ben-Gvir, out of the national security ministry, joined and vowed to \"paralyse the country\", Netanyahu posted \"We have only just begun\", and Yair Golan, now public security minister, said freedom of protest is not a licence for violence; a calmer rally at Hostages Square backed the new government. Israeli strikes killed at least 21 Palestinians in the government's first 48 hours, nine on Sunday by the health ministry's count. Eisenkot declined Trump's G20 invitation as too soon and is expected at Mar-a-Lago later this month."
+   ],
+   "geopolitical": "Two embassies and one ambassador were restored in a day, which settles what Europe argued over for two years: the rupture was the last government's policy, not a fixed Israeli position. The limit comes in the same speech — no Palestinian state for years — so the reset buys atmosphere at the price of what Madrid and Dublin broke with Israel to get.",
+   "socioeconomic": "The figure of 1.4 million people in tents without power, heating or sewage was given from Israel's own foreign ministry podium rather than by an aid agency, turning a contested relief argument into an official number any donor or court can quote back."
+  },
+  {
+   "headline": "TEHRAN SAYS ITS AIR DEFENCES ARE WHOLE AGAIN AS THE BLOCKADE CLOSES ITS LAST BUYER",
+   "breaking": true,
+   "summary": [
+    "Alireza Elhami, commander of Iran's air defence force, said on Sunday that every system destroyed in the American and Israeli campaign has been replaced, naming no system and giving no timeline, against the Pentagon's April assessment that strikes had destroyed about 80 per cent of Iranian air defences. The Revolutionary Guard said tankers exploded and burned after striking mines overnight leaving Hormuz, the count given variously as two, three and five, no hull named and the Joint Maritime Information Center recording the claims as unconfirmed; Central Command holds that no ship has ever struck a mine in the internationally recognised traffic lanes, and stood at 170 vessels redirected and seven disabled as of 11 December. The Guard also claimed an intact American MQM-170 captured near Qeshm Island, the twelfth of the type, and a twenty-first MQ-1 downed.",
+    "Scott Bessent said the embargo has effectively cut off Iran's oil exports to China, with Kpler putting the last cargoes discharged there in mid-October and a Wall Street Journal analysis finding about US$1bn (S$1.28bn) still slipping past; Chinese crude imports rose 20 per cent in November to their highest this year on other suppliers. Iran ordered a second nationwide closure of offices, schools and universities on 12 December with classes online to 21 December, households on two-hour blackouts every other day and gas cut to factories, disrupting cement and petrochemical production; Fars put residential use at 80 per cent of gas consumption. Pezeshkian, filmed in a dimmed office to urge saving, answered Trump's jibe about a dark apartment — \"if you take pride in leaving ordinary families in the dark, that says more about you than Iran\" — while repeating that Tehran is ready for talks and his security chief that the strait stays shut until Iran's seven conditions are met."
+   ],
+   "geopolitical": "An unverifiable claim to have rebuilt the air defences is aimed at the one calculation still restraining a new campaign, the price of flying into Iranian airspace, and it comes in the same week Tehran says it is ready to talk: an attempt to raise the cost of waiting without conceding the strait.",
+   "socioeconomic": "A state holding one of the world's largest gas reserves is rationing it to households every other day and cutting it to cement and petrochemical plants, so the blockade's cost has moved from export revenue, already near zero, to the industrial base that would have to rebuild afterwards."
+  },
+  {
+   "headline": "CANADA AND INDIA CLOSE A DEAL ON MORE THAN 95 PER CENT OF WHAT THEY SELL EACH OTHER",
+   "breaking": false,
+   "summary": [
+    "Mark Carney and Narendra Modi witnessed the exchange of a joint statement in Ottawa concluding negotiations on a Comprehensive Economic Partnership Agreement, after seven rounds begun formally on 2 March 2026, covering goods, services, digital trade and investment and reducing or eliminating tariffs on more than 95 per cent of bilateral trade. The two aim to more than double goods and services trade to about S$64bn (C$70bn, US$50.2bn) by 2030, and signature is planned for 2027, so nothing changes at the border yet. Canadian potash and agricultural equipment get tariff-free access to India, India will take Canadian lentils and yellow peas up to a set volume without tariff, and Indian textiles, leather and footwear gain on the Canadian side while Canadian goods are phased into the Indian market.",
+    "Bloomberg reported accompanying trade and defence arrangements, and Foreign Minister Anita Anand stressed guardrails around the security side. Neither leader addressed in public the allegations of Indian government involvement in killings and intimidation on Canadian soil that froze the relationship, expelled diplomats and stalled trade talks from 2023; it is Modi's first official visit to Canada in more than a decade."
+   ],
+   "geopolitical": "A rupture that began with an extraterritorial killing has been closed without being answered, and the sequence is now a usable template: the file is parked, the diplomats return, the tariffs come off. Every state weighing whether a covert operation abroad carries a lasting price has just been shown that it need not.",
+   "socioeconomic": "Canada has spent the year trying to sell somewhere other than the United States, and this is the largest result: potash and pulses into a market of 1.4 billion people, against American duties on exports Ottawa cannot redirect."
+  },
+  {
+   "headline": "THE G20 CONVENES AT THE AMERICAN PRESIDENT'S OWN RESORT, WITHOUT UKRAINE OR SOUTH AFRICA",
+   "breaking": false,
+   "summary": [
+    "Xi Jinping, Narendra Modi, Mark Carney, Lawrence Wong and William Ruto arrived in Miami on Sunday for the twenty-first G20 leaders' summit, held on 14 and 15 December at Trump National Doral, a property the host owns. Volodymyr Zelensky was not invited, Trump saying he \"is not a member of the G20\", and South Africa, last year's chair, was excluded; sixteen non-member countries were invited in their place. Accounts of Russia's participation conflict: Trump said Putin would appear by video, the Kremlin was reported to have confirmed a virtual appearance, and other reporting has Sergey Lavrov leading the delegation in person.",
+    "At the business summit held at the same resort on Saturday, JD Vance told American executives that \"the era of globalism is over\", said Trump had won that argument as Reagan won his forty years ago, and called for \"economic patriotism\", telling companies to hire and train Americans \"before you even think to look overseas\". Two disputes sit under the Trump-Xi meeting. The New York Times reported evidence that Beijing is accelerating its nuclear build-out, partly through a secret complex of lasers able to purify plutonium at scale, against Trump's stated goal of denuclearisation and his \"hot and heavy\" assessment of 20 November. And heavy rare earths remain close to unobtainable outside China: dysprosium oxide was quoted at US$3,400-4,200 (S$4,350-5,380) a kilogram on a duty-unpaid Rotterdam basis against about 1,580 yuan inside China, and Chinese customs data show no dysprosium or terbium oxide exported to Japan at all this year."
+   ],
+   "geopolitical": "Membership of the forum has become the host's to set for the year he holds the chair, and this host has dropped the previous chair and kept out the leader whose war is first on everyone's agenda. A body whose only product is consensus does not easily recover the authority it loses by being curated.",
+   "socioeconomic": "The price gap on heavy rare earths is not a premium but an absence — buyers in Europe, Japan, Korea and North America report quotes with no goods behind them — so the input constraint on advanced chips and magnets is physical, and nothing announced in Miami changes it inside a year."
+  },
+  {
+   "headline": "TWO LOUISIANA RUNOFFS CLOSE THE MIDTERMS AND CASH IN A DISMANTLED BLACK DISTRICT",
+   "breaking": false,
+   "summary": [
+    "The state senators Gabe Firment and Blake Miguez won Louisiana's fifth and sixth congressional districts in Saturday's runoffs, the last House contests of the 2026 midterms. Firment replaces Julia Letlow, who was elected to the Senate; Miguez beat the Democrat Chauna Banks in a sixth district the Republican-controlled legislature redrew in May to remove one of the state's two majority-Black seats, after the Supreme Court weakened the Voting Rights Act. Cleo Fields, the Democrat who held the seat, did not seek re-election.",
+    "It is a net Republican gain of one and the party's only gain of the runoffs, leaving the next House at 260 Democrats to 175 Republicans on CBS's count, the largest Democratic majority since 1990 and a post-war low for the Republicans. Mississippi filed a second redistricting plan this month under the same ruling."
+   ],
+   "geopolitical": "The redraw worked as designed and produced a seat, settling the practical question the court left open when it narrowed the Act: the remedy for a dismantled district is now an election result rather than a lawsuit, and the incentive runs to every legislature that controls its own map.",
+   "socioeconomic": "Louisiana is about a third Black and will send one Black member to the House instead of two, so a population's representation has been halved by a boundary rather than by a vote, and the seat is held for the next two years whatever any later ruling says."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "WONG CARRIES THE TARIFF CASE TO MIAMI WHILE TWO MINISTERS MIND THE SHOP",
+   "breaking": false,
+   "summary": [
+    "The Prime Minister's Office said Lawrence Wong is in the United States from 13 to 16 December for the G20 summit at Trump's invitation, Singapore being one of sixteen invited non-members, to join discussions on pro-innovation policy and emerging technologies and to hold bilateral meetings on the sidelines. He goes with the proposed Section 301 duty of up to 20 per cent unresolved: comments close on 5 January and hearings sit on 25 January, and he has said Singapore will contest the rate vigorously while exploring an agreement on reciprocal trade only on its own terms, against a free trade agreement rate of zero. The new American licensing rule on advanced computing hardware is also under study here for its effect on re-export operations.",
+    "Gan Kim Yong is Acting Prime Minister from 13 to 15 December and K. Shanmugam on 16 December."
+   ],
+   "geopolitical": "Singapore sits at this table as a guest of the chair, in the year the chair has shown it will drop participants it dislikes — the strongest argument yet for the ASEAN gavel Singapore picks up on 1 January, where it sets the invitations itself.",
+   "socioeconomic": "Gan has put the exposure at S$9.4bn, about a third of direct exports, with the effective rate on affected goods rising from 7.8 to 10.3 per cent; a bilateral conversation in Miami is the only route left before the comment period closes."
+  },
+  {
+   "headline": "A CAR CLASSIFIEDS DATABASE GIVES UP ADDRESSES AND NUMBER PLATES, EIGHT DAYS LATE",
+   "breaking": false,
+   "summary": [
+    "Sgcarmart told members on Sunday that the membership database it shares with MyCarForum — the two sites use a single login — had been accessed without authorisation, detected on 5 December. Names, email addresses, mobile numbers, dates of birth, residential addresses and vehicle registration numbers may have been taken, varying by account; the company would not say how many members are affected, has reset every password, engaged cyber-security and forensic specialists, notified the Personal Data Protection Commission and says it has found no evidence of misuse.",
+    "The notice came eight days after detection, against the four days Changi Airport Group took on the booking and passport data of about 1.7 million passengers, and lands inside a run that produced at least 21 publicly reported incidents at Singapore organisations or their vendors in the seven weeks to 10 December."
+   ],
+   "geopolitical": "Nothing here is attributed, which is the pattern across the run: the regulator is asked to act on breaches whose perpetrators sit outside its reach, as with the airline payment processor that lost 575,000 passengers' details.",
+   "socioeconomic": "A residential address paired with a number plate and a date of birth is the exact input for the impersonation scams the public sector's move to full NRIC numbers already worried about, and the eight-day gap is eight days of head start."
+  },
+  {
+   "headline": "EIGHT POP-UP ROOMS FOR MIGRANT WORKERS, ON SIX MONTHS OF FUNDING",
+   "breaking": false,
+   "summary": [
+    "The Manpower Ministry announced eight more pop-up recreation spaces for migrant workers and migrant domestic workers at the International Migrants Day celebration on Sunday, taking the total to ten with the two pilots opened this year at the Lifelong Learning Institute and the former Kallang Airport. They will sit in places of worship, community spaces, outdoor event spaces and open fields, be run by six organisations including charities, religious groups and the Association of Employment Agencies (Singapore), be paid for from the Migrant Workers' Engagement Grant, and open progressively from December for six months.",
+    "The ministry is also exploring a Recreation Club membership scheme with centre operators to encourage regular attendance, with details in mid-2027, and an app carrying an events listing in the first half of 2027. About 10,000 people attended the celebration, which had 57 embassy and community booths."
+   ],
+   "geopolitical": "Fifty-seven embassy and community booths at a state-backed event is the quiet part: the source countries are brought inside Singapore's welfare machinery rather than left to complain from outside, which is cheaper than a labour dispute.",
+   "socioeconomic": "A six-month grant-funded pilot in borrowed rooms is a different commitment from the permanent recreation centres, and its survival rests on a membership scheme that will not be described until mid-2027 — so the test is attendance, not the ribbon."
+  }
+ ],
+ "word": {
+  "word": "irenic",
+  "pos": "adjective",
+  "pronunciation": "eye-REN-ik",
+  "definition": "Aimed at making peace; conciliatory in intent, especially where a quarrel has hardened into a position.",
+  "etymology": "From Greek eirenikos, \"peaceable\", from eirene, \"peace\". It came into English in the 1860s through theology, where irenic writing sought to reconcile divided churches rather than win against them, and it has kept that sense of a gesture offered to end a standing dispute.",
+  "example": "Returning an ambassador to Madrid and reopening the Dublin embassy were irenic enough, but Lapid closed the same speech by ruling out a Palestinian state for years to come."
+ }
+}
