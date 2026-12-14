@@ -819,3 +819,31 @@ Replaced standing-reference row (superseded 29 Nov 2026 by October's 1.5%):
 | DSA talent areas withdrawn (carried, not run) | CHIJ St Nicholas (STEM) and SCGS (bilingualism, STEM) 2026; Nanyang Girls' (maths, science) 2026; Temasek JC (English, maths, science) and MGS (English, STEM) 2027; ability tests barred since 2018; MOE reviewing | MOE and schools via Straits Times, 29 Nov 2026 |
 | Tanah Merah Coast Road (carried, not run) | LTA tender 16 Nov: widening, a flyover, vehicle bridges, 3.5km of cycling paths; final Changi Southern Corridor stage, due 2034; cyclists in about 9 of every 20 injury or fatal accidents there yearly, 2020-2025 | LTA via Straits Times, 29 Nov 2026 |
 | SG Health Alliance (carried, not run) | Diabetes Singapore, NKF, Singapore Cancer Society, Singapore Heart Foundation, Stroke Support Station; launched by Ong Ye Kung 28 Nov with the three clusters | Straits Times, 28 Nov 2026 |
+
+## Global economic variables (30 Nov)
+| Variable | Value | Source |
+|---|---|---|
+| OPEC+ | Met online Sun 29 Nov; Q1 2027 quotas agreed in principle to roll over flat, but the published statement named no quotas, a break with practice; Iraq rejected the consultants' capacity assessment; 2027 baselines deferred to 6 Jun 2027, consultant reviews due end-Mar 2027 | Bloomberg/CNBC and wire reports, 29 Nov 2026 |
+| Hormuz throughput | Daily deadweight tonnage about 49.3% of normal (one monitor); Kpler 55% of pre-war flows in the week to 25 Nov | Wire reports, 29 Nov 2026 |
+| Brent / WTI, front month | Unchanged from Friday's settlements (US$95.44 and US$83.08); markets closed over the window | Market reports, 28 Nov 2026 |
+
+## Global data points (30 Nov)
+- Spain, general election 29 Nov (provisional, formal count from 4 Dec): PP 133 and Vox 52 at 93.96% counted; PP 134, PSOE 115 and Vox 51 at 96.76%; majority threshold 176 of 350; Vox about 16% of the vote, at or above its best previous general-election result (El Pais and wire tallies, 29-30 Nov 2026).
+- Spain, turnout: above 79% of more than 38 million eligible voters, the highest since the return to democracy and nearly 13 points above 2023 (CNN and wire reports, 30 Nov 2026).
+- Hormuz blockade, cumulative: six vessels disabled and 158 redirected since the July reimposition, unchanged on the day (CENTCOM via wire reports, 29 Nov 2026).
+- Israel, coalition arithmetic: Eisenkot's bloc including B'Yachad 48 of 120 Knesset seats; Likud and its far-right and ultra-Orthodox allies 53; the two Arab parties 19, on a 21% Arab minority; deadline 6 Dec with a possible 14-day extension (CNA/Reuters, 30 Nov 2026).
+- Yemen/Saudi Arabia, 29 Nov: coalition strikes on Ras Isa oil port after an evacuation call, al-Malki reported as citing 19 Houthi launch targets plus five port points; Houthi claims on Jeddah port, Al-Ahsa and Shedgum gas plants, a Riyadh National Guard unit and a Khamis Mushait radar, none confirmed by Riyadh, which reported missiles downed Sat and Sun (Reuters/JPost, 29-30 Nov 2026).
+- Pakistan deployment: first known troop deployment under the trilateral Saudi-Pakistan-Turkey defence pact of August 2026; no troop numbers, duties, arrival date or duration disclosed (Pakistani military via AP/NYT, 29 Nov 2026).
+- Switzerland, War Materiel Act referendum 29 Nov: FSO provisional 54.3% yes to 45.7% no, cited by President Parmelin; intermediate dashboard 55.3-55.5%; UPI 52.3% from the official tally. Allows exports to 36 named partner countries in armed conflict where no military advantage is conferred; direct deliveries to a country at war still barred (FSO/swissinfo/UPI, 29-30 Nov 2026).
+- Carried, not run: Duterte's ICC trial opens 30 Nov 10:00 before Trial Chamber III, on crimes against humanity of murder and attempted murder, 1 Nov 2011 to 16 Mar 2019; charges confirmed 23 Apr 2026 (ICC, 29 Nov 2026).
+- Carried, not run: Google halted its three-hectare Farciennes data centre on Walloon order; cooling-change application refused in summer, January hearing, criminal report filed (AFP/SCMP, 28-29 Nov 2026).
+- Carried, not run: magnitude 5.0 earthquake off Los Angeles with more than 100 aftershocks; about 2,000 migrants reached Crete by boat since Friday (BBC/CNN, 29-30 Nov 2026).
+
+## Singapore data points (30 Nov)
+| Indicator | Value | Source |
+|---|---|---|
+| CNA Verify, CTi News analysis | 370 videos on five CTi YouTube channels, Nov 2025-Sep 2026; 186 (half, including repackaged or reposted items) carried at least one false, misleading or unsubstantiated claim about Singapore, PM Wong or both; at least 50 recycled claims already on mainland Chinese social media or self-media; 11 videos on Project Starlight from 22 Jan, six after MINDEF's 24 Jan clarification, one caption on screen three minutes; four videos on Balakrishnan's May Beijing visit; CTi lost its Taiwan broadcast licence six years ago, still carried here on CTi Asia; no reply after three-plus weeks | CNA Verify, 30 Nov 2026 |
+| KKH Children's Emergency, psychosomatic share | About 17% of adolescents treated, from roughly 12% in 2023; department sees about 2,000 patients aged 10-18 a month; 118 youth well-being assessments a month on average, up to 190 at peak school periods, introduced 2021 | Angelina Ang, KKH, via Straits Times, 30 Nov 2026 |
+| Youth somatic symptoms, prevalence | 32.3% of 601 Singaporean adolescents aged 12-19 had clinically significant somatic symptoms (2024 survey, published Annals of General Psychiatry 2025); in 2021 about 20% of young people admitted to KKH for self-harm or attempted suicide had sought SingHealth treatment for medically unexplained symptoms in the preceding year | Vicknesan Marimuttu and Angelina Ang, KKH, via Straits Times, 30 Nov 2026 |
+| KKH Recap programme | 1,750 referrals from the Children's Emergency, Jul 2021-Jun 2026; 420 offered outpatient intervention; NHG Polyclinics working with KKH on detection since early 2025; adult onset usually at 15 or younger, average duration 18 years | KKH via Straits Times, 30 Nov 2026 |
+| Carried, not run: health span | Life expectancy 84.5 years against a health span of 74.9, a 10-year gap not closing; one in four citizens 65+ by 2030; NHG Health's 15M movement has reached about 2m residents since 2024 | Tan Tee How, NHG Health, via Straits Times, 30 Nov 2026 |

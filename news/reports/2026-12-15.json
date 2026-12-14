@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T07:20:00+08:00",
+ "coverage": {
+  "from": "2026-12-14T07:00:00+08:00",
+  "to": "2026-12-15T07:00:00+08:00",
+  "label": "Monday 14 December 2026, 0700 SGT → Tuesday 15 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "PUTIN ADDRESSES THE G20 BY VIDEO WHILE THE COUNTRY HE INVADED IS NOT IN THE ROOM",
+   "breaking": true,
+   "summary": [
+    "The 21st G20 leaders' summit opened on Monday at Trump National Doral in Florida with Vladimir Putin, who declined to attend in person, given a video slot. He told the leaders the war in Ukraine is not an invasion and blamed Western sanctions for damaging European economies. Dmitry Peskov said Putin was \"not expected to take part in the discussions\"; Sergei Lavrov attended in person. Ukraine and South Africa were not invited. Moscow confirmed last week's holiday pauses, 31 December to 2 January and 6 to 8 January — six days of respite if both hold.",
+    "Rather than walk out, British Prime Minister Andy Burnham used the first roundtable, with Putin waiting to speak, to say: \"There is one person who could end the killing now and bring about a permanent ceasefire, and that is President Putin.\" Calling it out was \"the stronger thing to do\", he said.",
+    "Xi Jinping, there in person, told the opening session that the way to address trade imbalances \"is not to impose restrictions on trade flows, but to expand cooperation\", and called for unimpeded production and logistics chains. He met Ursula von der Leyen, António Costa and Friedrich Merz beforehand, and dines with Trump on Tuesday night with the tariff truce expiring on 10 January."
+   ],
+   "geopolitical": "A belligerent excluded since 2014 was handed a platform while the state it invaded was kept off the guest list, establishing that attendance is the host's gift rather than the group's decision. Burnham's calculation — rebuke from inside the room instead of an empty chair — is the choice every member faces when the next chair sends invitations.",
+   "socioeconomic": "Xi's pitch for unimpeded supply chains is aimed at the 10 January expiry of the tariff and critical-minerals truce, and Tuesday's dinner is the last scheduled chance to extend it. For importers the gap between that language and heavy rare earth licensing matters more than any communiqué."
+  },
+  {
+   "headline": "WASHINGTON AND NEW DELHI SIGN A SEVENTEEN PER CENT TARIFF AND CALL IT FIVE HUNDRED BILLION",
+   "breaking": true,
+   "summary": [
+    "The United States and India signed a trade deal on the summit's sidelines on Monday, Trump and Narendra Modi witnessing the ceremony. Trump called it \"one of the biggest\" such pacts, put it at \"some $500 billion\" and said it includes Boeing aircraft purchases, giving no further detail; the White House has released none. The rate is 17 per cent on Indian goods, the figure Washington named last month as the price of a pact against up to 25 per cent without one.",
+    "The two reached an interim framework in February, days before the Supreme Court struck down the global tariffs imposed after Trump's return, after which the administration opened excess-capacity investigations into dozens of partners. Marco Rubio had told reporters shortly beforehand that no India deal was expected, noting more progress with New Delhi than with Ottawa. Trump is to sign a trade agreement with Vietnam as well."
+   ],
+   "geopolitical": "The tariff wall the court demolished in February has been rebuilt as bilateral files, and India has shown what the discount costs: a ceremony at the host's own resort, aircraft orders and a purchase commitment for eight percentage points. Every economy under a Section 301 proposal has just been shown the exchange rate.",
+   "socioeconomic": "Singapore is in that queue facing up to 20 per cent, with comments closing 5 January, S$9.4bn of exposure on Gan Kim Yong's figure and no Agreement on Reciprocal Trade. India's 17 per cent is now the benchmark its negotiators will be measured against at home."
+  },
+  {
+   "headline": "BRITAIN NAMES AN FSB UNIT FOR AN ATTACK ON ITS ENERGY GRID AND SANCTIONS IT",
+   "breaking": true,
+   "summary": [
+    "Downing Street said on Monday that Russian security services were \"almost certainly behind an offensive cyberattack targeting Britain's energy sector in June\" — the first known attack of its kind by the Russian state against Britain — and sanctioned the unit responsible, the FSB's Centre 16. The impact was limited and never threatened supply \"but the hostile intent was clear\", the statement said, fitting \"a wider pattern of Russian hostile activity against the UK, Poland and our allies\". The same unit attacked Poland's energy grid in December 2025. Moscow \"firmly rejects\" the accusation as groundless.",
+    "A declassified intelligence assessment published alongside it says Putin is \"highly likely\" to intensify pressure on Ukraine in 2027 and to increase sabotage, arson and cyberattacks against NATO states through \"increasingly assertive 'sub-threshold' activity\" meant to weaken and divide them, while \"almost certainly\" not wanting war with NATO. Air Chief Marshal Sir Richard Knighton, head of the armed forces, cited Russia's fast-growing use of attack drones and ballistic missiles, and warned separately that some British capabilities will soon be at their lowest point as old equipment retires."
+   ],
+   "geopolitical": "Naming and designating a specific FSB directorate is a template for answering attacks pitched below the Article 5 threshold: attribution and sanctions, not invocation. It also records that one unit has hit two allied grids in twelve months, which makes the next such attack harder to call isolated.",
+   "socioeconomic": "Energy operators in Britain and Poland are on notice that the actor targeting them is known and persistent, which turns grid cyber-defence from a compliance cost into a priced, insurable risk. Knighton's warning cuts the other way: the deterrent meant to carry it is thinning."
+  },
+  {
+   "headline": "ISRAEL'S CABINET VOTES UNANIMOUSLY FOR THE INQUIRY NETANYAHU REFUSED FOR THREE YEARS",
+   "breaking": true,
+   "summary": [
+    "Gadi Eisenkot's cabinet voted unanimously on Monday, four days after being sworn in, to establish a state commission of inquiry into the 7 October 2023 attack. It will examine the policies and decisions of Israel's political leadership and military towards Hamas and the Palestinian Authority, including the years before the attack, so it reaches Benjamin Netanyahu's conduct in office; he had refused one for three years, at first because Israel was still at war.",
+    "It cannot prosecute, but can subpoena witnesses, assign blame and recommend, and its members and chair are chosen by the president of the Supreme Court, not the government. Legal specialists expect years of work, and its reach back into Israel's security posture may summon Eisenkot himself, chief of the general staff from 2015 to 2019. Morocco appointed its first ambassador to Israel the same day, the BBC reported, King Mohammed VI hoping the new prime minister — whose parents were born there — would mend ties with the Arab world; Trump hosts him in Florida next week."
+   ],
+   "geopolitical": "Handing selection of the panel to the chief justice, days after the Knesset repealed the 2025 judicial-selection law, puts the inquiry beyond the government that called it and makes the court guarantor of an investigation into army and cabinet alike. Morocco's appointment shows the accountability move and the diplomatic reopening running together, not traded off.",
+   "socioeconomic": "A commission with subpoena power and no prosecutorial role lands its findings on careers and institutions rather than in court, and over years its first effect is on who will serve in the security establishment."
+  },
+  {
+   "headline": "THE PLANT THAT BLEW UP IN SERBIA WAS ONE OF ONLY TWO IN EUROPE STILL MAKING TNT",
+   "breaking": false,
+   "summary": [
+    "Saturday's explosions at Prva Iskra in Barič destroyed one of only two plants in Europe still making TNT at scale, leaving Poland's Nitro-Chem the continent's last major producer at about 10,000 tonnes a year against Russia's roughly 50,000. Its director Stanoje Biočanin said at the plant's expansion six years ago that it would make 500kg a day, latterly mostly for Serbian arms factories that export shells worldwide. BBC Verify put the damage at more than 2,000 buildings.",
+    "Krušik, one of its largest customers, has suspended production for a week of safety checks and may be too short of TNT to resume at rate. Former army chief Zdravko Ponoš said exports had slowed but \"certainly haven't stopped\", with 16 tonnes due to the Czech Republic this week, unconfirmed by Serbian authorities. Poland is reviewing security at Nitro-Chem, and the EU's defence commissioner Andrius Kubilius said he \"wouldn't rule out the possibility that this was what I would call a terrorist attack\", citing an \"intensification of unconventional Russian kinetic activities across Europe\"."
+   ],
+   "geopolitical": "Europe's rearmament now runs through one Polish plant that an EU commissioner has publicly flagged as a target, a concentration no amount of procurement money fixes quickly. Calling sabotage plausible before any cause is established also commits Brussels to a conclusion it may have to walk back.",
+   "socioeconomic": "Nitro-Chem is already contracted for 18,000 tonnes of TNT to American military programmes in 2027-2029, and the US$435m Kentucky plant meant to relieve it — the first US TNT production since 1986 — does not open until mid-2029. Shell prices and delivery dates move off that arithmetic, not the Serbian investigation."
+  },
+  {
+   "headline": "ONE IN SIX PEOPLE LIVED WITH CONFLICT THIS YEAR, AND MASS-PRODUCED DRONES ARE WHY",
+   "breaking": false,
+   "summary": [
+    "The Armed Conflict Location and Event Data project reported on Monday that one in six people worldwide was exposed to political violence in 2026, which rose 16 per cent and touched roughly 1.4 billion people. Drone strikes were recorded in 52 countries, more than a quarter of the world's states; a CNN analysis of ACLED data found drone-related incidents up 72 per cent through November against 2025, led by Ukraine, and non-state use up 156 per cent.",
+    "\"The cost of engaging in violence has become very cheap because of drones,\" ACLED's chief executive Clionadh Raleigh said; \"it's less about technological advances and more just mass production\". She linked it to a drastic increase in the destruction of civilian infrastructure — airports, transport systems, undersea cables and data centres — including well away from declared war zones. Myanmar topped the index of most extreme conflicts, with more than 50 non-state armed groups fighting and over 11,800 reported deaths, and across the data gangs and militias, not formal militaries, exposed the most people to violence."
+   ],
+   "geopolitical": "A capability that once required an air force is now spread across fifty-two countries and mostly held by actors that are not states, which is why this year's violence widened rather than deepened. Ruben Stewart of the IISS called it \"a democratization of air power\"; doctrines written for armies address none of it.",
+   "socioeconomic": "If the infrastructure most exposed is airports, cables and data centres, the cost falls first on insurance, routing and siting decisions in countries nowhere near a front line — and the 156 per cent rise in non-state use is what makes it a commercial problem rather than a defence one."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "A GOVERNMENT-BUILT PARKING APP BECOMES THE LATEST TO LOSE ITS RECORDS",
+   "breaking": true,
+   "summary": [
+    "More than 47,800 Parking.sg session records were accessed without authorisation on 12 December, Open Government Products said on 14 December. The access ran from 7.47pm to 8pm through an internal portal that agency officers use to manage parking sessions, and was detected at 8.04pm. An error in a third-party login setup let it through; OGP says it has fixed the flaw, apologised, will add safeguards and will publish a full technical report.",
+    "The records exposed licence plate numbers, parking locations and times and amounts paid, plus historical sessions tied to a plate. Names, phone numbers, e-mail addresses, NRIC and FIN numbers and payment credentials were not touched. Motorists who parked between midnight and 7.59pm on 12 December may be affected; the app and its servers ran normally throughout."
+   ],
+   "geopolitical": "The run of breaches that has taken in Changi Airport Group, Sgcarmart, Atlas Kitchen and James Cook University has reached the government's own development team, erasing the line the state has drawn between its standards and its vendors' — in the same month its regulators are pressing private operators on exactly this.",
+   "socioeconomic": "Licence plates with locations, times and amounts are a movement history, and the historical sessions tied to a plate make it a longitudinal one without a name attached. OGP disclosed in two days against Sgcarmart's eight and Changi Airport Group's four, the only encouraging number here — and still practice, not rule, because nothing in Singapore fixes a disclosure deadline."
+  },
+  {
+   "headline": "AMAZON ASKS FOR ANOTHER HUNDRED MEGAWATTS AND IS ALLOCATED IT OUTSIDE THE TENDER",
+   "breaking": false,
+   "summary": [
+    "Amazon Web Services signed a memorandum of understanding with the Economic Development Board on 14 December to finalise an allocation of 100MW of additional data centre capacity in Singapore, for cloud and AI demand from locally based businesses and public agencies. The two will also work on local ecosystem and talent development, which EDB frames as reinforcing Singapore's standing as a trusted hub for advanced AI and chip technology. AWS would not say what it already operates here.",
+    "It follows Sea's announcement on 10 December of a 40MW AI data centre on Jurong Island, its first here. Neither company won capacity in either of the two Data Centre – Call for Applications exercises held since the 2019 moratorium was lifted in 2022; EDB said both awards were made under the Strategic Digital Infrastructure Scheme instead. Tan See Leng, Minister for Energy, Trade and Industry, attended the signing."
+   ],
+   "geopolitical": "Granting 140MW in five days through a discretionary scheme rather than the competitive exercises tells applicants that strategic fit outranks a tender score, at a moment when chip-export licensing is the live question with Washington.",
+   "socioeconomic": "The moratorium existed because data centres compete with everything else for land, power and water, and 140MW of new load is committed with no published figure for what it adds to national demand. That arrives in the electricity tariff, not the press release."
+  },
+  {
+   "headline": "THE WAR'S TIMETABLE REACHES SINGAPORE AIRLINES' SCHEDULE AS FAR AS MARCH",
+   "breaking": false,
+   "summary": [
+    "Singapore Airlines extended the cancellation of flights SQ494 and SQ495 between Singapore and Dubai to 27 March 2027, from 28 February, in an advisory on 14 December citing the \"geopolitical situation in the Middle East\". It said the situation \"remains fluid\" and other SIA flights may be affected, and offered full refunds on unused tickets."
+   ],
+   "geopolitical": "The national carrier has priced in a Gulf that is not normal before the end of the first quarter of 2027 — the horizon on which the IMF rests its assumption that Hormuz shipments resume. A published schedule is a harder statement of expectation than any ministerial assessment, because seats are withdrawn from sale on the strength of it.",
+   "socioeconomic": "Dubai is a connecting point as much as a destination, so the gap pushes Singapore traffic onto partner carriers and longer routings, on top of the 73.3 million extra kilometres IATA measured across Middle East closures from March to October. The cost sits with passengers and Changi's connectivity, not the cancelled service."
+  }
+ ],
+ "word": {
+  "word": "probity",
+  "pos": "noun",
+  "pronunciation": "PROH-bih-tee",
+  "definition": "Integrity in the discharge of a public trust; being demonstrably upright where honesty cannot simply be assumed.",
+  "etymology": "From Latin probitas, \"honesty, uprightness\", from probus, \"good, honest\" — the root also of probare, \"to test or prove\". The Latin carries the proving as well as the virtue, which is why English keeps the word for integrity that has been examined rather than merely claimed.",
+  "example": "A commission that can subpoena a former prime minister but never prosecute him is an instrument of probity rather than punishment: Israel's new cabinet voted to establish what was done and left the verdict to the electorate."
+ }
+}
