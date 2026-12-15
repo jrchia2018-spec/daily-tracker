@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-16T07:20:00+08:00",
+ "coverage": {
+  "from": "2026-12-15T07:00:00+08:00",
+  "to": "2026-12-16T07:00:00+08:00",
+  "label": "Tuesday 15 December 2026, 0700 SGT → Wednesday 16 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "A BLOOD TEST FOR A HUNDRED CANCERS IS APPROVED, AND MISSES TWO IN THREE",
+   "breaking": true,
+   "summary": [
+    "The US Food and Drug Administration on Tuesday approved the first blood test screening for multiple cancers at once. Grail's Galleri, which reads DNA fragments shed by tumours from a single draw, becomes a prescription screen for adults 50 and over not already being assessed for cancer, and claims a signal from about 100 cancer types and subtypes, most with no routine screening.",
+    "The trial record is thinner than the milestone. In the US and Canadian study it identified 35 per cent of cancers over a year and returned a correct negative in 99.85 per cent of people without cancer; where it flagged cancer it was right 77 per cent of the time, at a false-positive rate of 0.15 per cent against 0.26 in Britain. A 140,000-person NHS trial released in February showed no rise in early-stage detection and no fall in late-stage diagnoses, and no trial has shown it saves a life. The FDA says a negative does not rule cancer out. Grail cut the self-pay price the same day to S$1,023 (US$799) from S$1,215; Medicare cover, authorised in February's spending law, starts in 2028."
+   ],
+   "geopolitical": "The label is the asset, not the biology: a test sold since 2021 through a loophole letting laboratory tests reach the market unreviewed now carries the credential other regulators and health systems read. Britain, which supplied the trial that found no benefit, will be asked to buy what America licensed on it.",
+   "socioeconomic": "The hazard is behavioural and documented. Vershalee Shukla screened 500 Phoenix firefighters on an earlier version and got not one positive; two years passed before they resumed routine screening, and 15 then proved to have cancer. A test missing two cancers in three can displace the mammograms and colonoscopies that work."
+  },
+  {
+   "headline": "A THOUSAND PRISONERS CROSS THE BELARUS BORDER IN THE WAR'S LARGEST EXCHANGE",
+   "breaking": true,
+   "summary": [
+    "Russia and Ukraine each handed over 500 prisoners of war on Tuesday at the Ukraine-Belarus border, the largest single return of the war and Ukraine's 78th exchange. Volodymyr Zelensky said some returnees were seriously ill or severely wounded and some had been held since 2022; the youngest is 27, the oldest 62. Buses carrying Russian prisoners reached the crossing before midday; the freed Ukrainians appeared only after 4pm local time.",
+    "A further 501 each are due on Wednesday and about 700 more each before the holidays, a US official told CNN, under the 3,404-prisoner arrangement Trump announced on Friday after a call with Vladimir Putin — 1,702 a side, agreed at last month's Abu Dhabi talks. Witkoff, Jared Kushner and the US envoy for Belarus, John Coale, attend Wednesday's phase. It remains Abu Dhabi's only tangible product: Putin restated his maximalist demands at his annual press conference last week, and asked at Doral whether they accepted that Russia illegally invaded, Witkoff and Kushner declined to say."
+   ],
+   "geopolitical": "An exchange is the cheapest thing a belligerent can concede, which is why it is the one thing delivered. Moscow takes a humanitarian headline and six days of holiday pauses without moving on territory, sanctions or recognition; Washington gets a deliverable from a mediation whose envoys will not characterise the invasion.",
+   "socioeconomic": "For 1,702 Ukrainian families the war ends this month, and a second bill begins: the returnees go straight to medical centres for examination, treatment and rehabilitation, many after years of captivity, into a health system already carrying the wounded of a fourth winter."
+  },
+  {
+   "headline": "THE G20 SIGNS A DECLARATION WITH NO CLIMATE AND NO UKRAINE",
+   "breaking": true,
+   "summary": [
+    "The Miami summit closed on Tuesday with a text the White House published as the Doral Declaration, named for the host's golf resort. It mentions neither climate change nor the Ukraine war. Reports put endorsement at 19 of the 21 permanent members, South Africa uninvited and Brazil alone refusing to sign over the missing climate language; Lula said the summit ignored climate for the first time in 18 years. China signed after a passage loosening the most-favoured-nation principle was dropped. The text commits leaders to strip back overly burdensome regulation, raise labour-force participation and protect fiscal buffers, condemns using food as a weapon, and affirms each member's sovereign right to set its energy mix.",
+    "On technology it recognises the potential of “superintelligence”, the term adopted at American request, while Trump told the plenary the United States “totally rejects any attempt to construct a globalist regime to restrict or over-regulate Super Intelligence”. He said he was open to narrower guardrails with China and a few other leading countries, and would raise them with Xi Jinping at a private dinner that evening. Sheinbaum and Meloni pressed for safeguards on children and military uses; Stubb said the EU already regulates through its AI Act. Britain chairs in 2027."
+   ],
+   "geopolitical": "The group has produced a leaders' text omitting the two subjects it exists to coordinate on, by replacing consensus with a host's document nineteen members could live with — a workable precedent for any chair wanting an outcome without agreement.",
+   "socioeconomic": "A sovereign right to choose the energy mix, written into the year's only multilateral text, is what a government cites when it drops a target. Eighty-five per cent of the world economy has signed a growth agenda whose first instrument is deregulation and which has no climate section."
+  },
+  {
+   "headline": "THE DOW GIVES UP ITS WHOLE YEAR AS NVIDIA LENDS TO ITS OWN CUSTOMERS",
+   "breaking": false,
+   "summary": [
+    "The Dow fell 786 points, or 1.6 per cent, on Tuesday to 47,714, erasing its entire 2026 gain; it peaked on 5 August just short of 54,350, up almost 11 per cent on the year. The S&P 500 lost 1.3 per cent and is up under 1 per cent for 2026, the Nasdaq 0.9 per cent and already negative. Every sector closed lower, and for the second day running the indexes opened up and sold off. Nvidia fell 3.56 per cent to US$119.22, its lowest since May 2025, 50 per cent below its early-October peak and US$2.9 trillion of value gone.",
+    "Two things drove it. New York Fed president John Williams said further rate rises are needed next year and that the AI boom has “now clearly become a persistent driver of inflation”, a week after the FOMC raised its target range to 4.00-4.25 per cent. And Semafor reported that Nvidia was the unnamed supplier behind the US$15.7bn secured facility Oracle disclosed on its earnings call — 5.5 per cent fixed, five years, secured on the equipment financed — and that it gave Amazon close to a year to pay for billions of dollars of chips. Reuters could not verify it; Nvidia did not respond and Oracle declined to comment. The Bank of Canada warned the same day that AI-financing vulnerabilities could amplify a correction."
+   ],
+   "geopolitical": "A chipmaker financing purchases of its own chips turns a supply chain into a credit chain, inside companies several governments treat as strategic infrastructure. It hands every regulator already examining Nvidia a revenue-recognition question to go with the export-control one.",
+   "socioeconomic": "The index meant to track the whole economy has gone nowhere for a year while the capital went into data centres, and the Fed now cites that build-out as a reason to keep raising the price of money. Mortgage and consumer credit get dearer because of a cycle most households never joined."
+  },
+  {
+   "headline": "A BORDER PATROL AGENT IS CHARGED WITH MURDER AND THE JUSTICE DEPARTMENT RESISTS",
+   "breaking": false,
+   "summary": [
+    "Hennepin County prosecutors charged Border Patrol agent Jesus Ochoa with two counts of second-degree murder on Tuesday over the killing of Alex Pretti, an intensive-care nurse at a Veterans Affairs facility shot in Minneapolis on 24 January as he tried to intervene while agents scuffled with a woman. Each count carries up to 40 years, and county attorney Mary Moriarty said a nationwide arrest warrant is out and Ochoa will be extradited if he does not surrender.",
+    "The complaint says that after another officer had already removed a gun from Pretti's waistband, Ochoa fired at near-contact range under his left shoulder blade while Pretti knelt face down, restrained by at least two officers and holding his phone and glasses, then fired three more rapid shots into his back; he fired eight of the ten shots heard on bystander video. Acting deputy attorney general Trent McCotter said the department would “fight politicized local DAs who weaponize prosecutions against federal officers”. Kristi Noem, then homeland security secretary, had called Pretti a “terrorist” who brandished a weapon and Stephen Miller an “assassin”; the video contradicted both. Gregory Bovino, who ran the surge, called Ochoa a hero. State investigators were barred from the scene and sued for evidence."
+   ],
+   "geopolitical": "This is the first murder charge to reach a federal agent from Operation Metro Surge, and Washington's answer is that the charge itself is illegitimate. A state warrant the Justice Department has promised to resist is a constitutional collision with no settled mechanism.",
+   "socioeconomic": "Eleven months and two lawsuits were needed to obtain the body-camera footage behind the charge, in a killing bystanders filmed in full. Any community policed by federal officers now has a measured price for accountability, paid in litigation."
+  },
+  {
+   "headline": "SOUTH AFRICA'S TOP COURT TAKES AWAY THE UNREASONABLE BELIEF IN CONSENT",
+   "breaking": false,
+   "summary": [
+    "The Constitutional Court ruled by majority on Tuesday that the part of South Africa's sexual offences law allowing an accused to be acquitted of rape on an honest but unreasonable belief that the complainant consented is unconstitutional. Justice Leona Theron wrote the judgment, confirming a high court order; Justice Jafta Kollapen dissented in part, arguing the court should have gone further and amended the definition of “without consent” itself.",
+    "Invalidity is suspended for 24 months to let Parliament legislate. Until then the court has read into the law a requirement that an accused must have taken “objectively reasonable steps” to establish consent. The order covers rape and compelled rape; reports differ on whether it reaches other sexual offences. The challenge was brought by the Embrace Project and the Centre for Applied Legal Studies."
+   ],
+   "geopolitical": "A common-law jurisdiction has moved the fault element in rape from what the accused believed to what a reasonable person would have checked, the shift England made in 2003 — the kind of ruling cited across the Commonwealth.",
+   "socioeconomic": "Where conviction rates for reported rape run in single digits, the effect lands on what a defence may argue rather than on what police investigate, and the reading-in applies to trials now. Parliament has two years, and the court has already written the interim rule."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "WONG TELLS THE G20 THE RISK IS ALSO THAT NOBODY USES TODAY'S AI",
+   "breaking": false,
+   "summary": [
+    "At Tuesday's plenary on energy and innovation, hours after the host rejected global AI regulation, PM Lawrence Wong said concerns about AI getting out of control “are very valid” and “we do need guardrails”, but countries should worry as much that they are not moving fast enough to use what exists. Fewer than half of Singapore's enterprises use AI on business surveys, he said, and those that do use it “very superficially”, as a chatbot that is “just a supercharged Google search”. He cited scam detection in finance and precision medicine in healthcare, and said small modular reactors and later fusion make civilian nuclear thinkable for a city the size of New York: Singapore is studying it, has invested in American frontier energy firms, and wants G20 participation in the Asean Power Grid.",
+    "At Monday's session, reported Tuesday, he warned against creating new trade barriers while addressing market distortions, arguing “not all imbalances are the result of market distortions”. Singapore enters fresh talks on the American levies of up to 20 per cent announced in November and is studying the new US AI-chip export rules. A joint statement with Dutch PM Rob Jetten extends cooperation to maritime security and undersea infrastructure, semiconductors and the Singapore-Rotterdam corridor."
+   ],
+   "geopolitical": "Singapore chairs Asean in 2027 and pitched a summit whose declaration leaves energy to national discretion: a regional grid and a nuclear study are both bids to set terms rather than receive them. The Dutch statement buys the same in Europe, covering semiconductors and undersea cables, two chokepoints Singapore cannot defend alone.",
+   "socioeconomic": "The admission is the news: more than half of Singaporean firms use no AI at all, and those that do have bought a better search box. Every productivity forecast in the Budget rests on a diffusion rate the Prime Minister has told the world is not happening."
+  },
+  {
+   "headline": "THE AIRPORT BREACH REACHES 1.7 MILLION AND A FOODCOURT ADMITS A MAY INTRUSION",
+   "breaking": false,
+   "summary": [
+    "Changi Airport Group said on Tuesday that the roughly 1.7 million passengers' data taken from one of its cloud environments — booking details including passport information, detected on 6 December — all related to flights completed before 1 August, with nothing on or after that date and no image files. It is notifying passengers through airlines and working with CSA, the PDPC, CAAS and the police; it would not say what share are Singaporean.",
+    "Koufu confirmed the same day that an unauthorised party reached an archived backup held by a former IT vendor on 26 May, exposing names, e-mail addresses, mobile numbers and encrypted passwords of users of its discontinued EAT app up to April 2022, with no card details and no count given. It notified the PDPC at the time but told customers only on 13 December, after verifying by 30 September that the database was deleted; the PDPC requires significant breaches to be reported to it within three days. Separately, police said their cybercommand seized Akira ransomware infrastructure here on 9 December in a Europol-coordinated operation across twelve countries that arrested a bulletproof-hosting suspect in Romania and took over 300 servers and domains and more than S$4.2m (€3m) in assets. Akira has hit at least 37 victims here since 2023 for losses of at least S$1.83m, and extorted about €355m from over 12,000 businesses worldwide."
+   ],
+   "geopolitical": "The takedown is the answer to the breach run and it came from Europol: twelve jurisdictions, a Romanian arrest, and a group assessed to be Russia-based and sharing members with Wizard Spider. Singapore's leverage against the people doing this runs entirely through other countries' warrants.",
+   "socioeconomic": "Koufu sat on a May intrusion until December because it wanted the database deleted first, and the three-day clock applies to telling the regulator, not the public. Customers whose reused passwords were exposed had seven months in which nobody told them."
+  }
+ ],
+ "word": {
+  "word": "anodyne",
+  "pos": "adjective, also noun",
+  "pronunciation": "AN-uh-dyne",
+  "definition": "Relieving distress rather than treating its cause; by extension, so inoffensive as to accomplish nothing.",
+  "etymology": "From Greek anōdynos, \"painless\", from an-, \"without\", and odynē, \"pain\", reaching English in the 16th century as a medical term for a drug that dulls pain without curing. The sense of bland harmlessness is a later borrowing of the same idea.",
+  "example": "A negative result from the test the FDA approved on Tuesday is anodyne rather than informative: 500 Phoenix firefighters were screened, none tested positive, and it took two years to get them back to the examinations that eventually found cancer in 15 of them."
+ }
+}

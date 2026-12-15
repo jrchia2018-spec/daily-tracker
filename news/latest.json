@@ -1,112 +1,102 @@
 {
  "schema": 1,
- "date": "2026-12-15",
- "generatedAt": "2026-12-15T07:20:00+08:00",
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-16T07:20:00+08:00",
  "coverage": {
-  "from": "2026-12-14T07:00:00+08:00",
-  "to": "2026-12-15T07:00:00+08:00",
-  "label": "Monday 14 December 2026, 0700 SGT → Tuesday 15 December 2026, 0700 SGT"
+  "from": "2026-12-15T07:00:00+08:00",
+  "to": "2026-12-16T07:00:00+08:00",
+  "label": "Tuesday 15 December 2026, 0700 SGT → Wednesday 16 December 2026, 0700 SGT"
  },
  "global": [
   {
-   "headline": "PUTIN ADDRESSES THE G20 BY VIDEO WHILE THE COUNTRY HE INVADED IS NOT IN THE ROOM",
+   "headline": "A BLOOD TEST FOR A HUNDRED CANCERS IS APPROVED, AND MISSES TWO IN THREE",
    "breaking": true,
    "summary": [
-    "The 21st G20 leaders' summit opened on Monday at Trump National Doral in Florida with Vladimir Putin, who declined to attend in person, given a video slot. He told the leaders the war in Ukraine is not an invasion and blamed Western sanctions for damaging European economies. Dmitry Peskov said Putin was \"not expected to take part in the discussions\"; Sergei Lavrov attended in person. Ukraine and South Africa were not invited. Moscow confirmed last week's holiday pauses, 31 December to 2 January and 6 to 8 January — six days of respite if both hold.",
-    "Rather than walk out, British Prime Minister Andy Burnham used the first roundtable, with Putin waiting to speak, to say: \"There is one person who could end the killing now and bring about a permanent ceasefire, and that is President Putin.\" Calling it out was \"the stronger thing to do\", he said.",
-    "Xi Jinping, there in person, told the opening session that the way to address trade imbalances \"is not to impose restrictions on trade flows, but to expand cooperation\", and called for unimpeded production and logistics chains. He met Ursula von der Leyen, António Costa and Friedrich Merz beforehand, and dines with Trump on Tuesday night with the tariff truce expiring on 10 January."
+    "The US Food and Drug Administration on Tuesday approved the first blood test screening for multiple cancers at once. Grail's Galleri, which reads DNA fragments shed by tumours from a single draw, becomes a prescription screen for adults 50 and over not already being assessed for cancer, and claims a signal from about 100 cancer types and subtypes, most with no routine screening.",
+    "The trial record is thinner than the milestone. In the US and Canadian study it identified 35 per cent of cancers over a year and returned a correct negative in 99.85 per cent of people without cancer; where it flagged cancer it was right 77 per cent of the time, at a false-positive rate of 0.15 per cent against 0.26 in Britain. A 140,000-person NHS trial released in February showed no rise in early-stage detection and no fall in late-stage diagnoses, and no trial has shown it saves a life. The FDA says a negative does not rule cancer out. Grail cut the self-pay price the same day to S$1,023 (US$799) from S$1,215; Medicare cover, authorised in February's spending law, starts in 2028."
    ],
-   "geopolitical": "A belligerent excluded since 2014 was handed a platform while the state it invaded was kept off the guest list, establishing that attendance is the host's gift rather than the group's decision. Burnham's calculation — rebuke from inside the room instead of an empty chair — is the choice every member faces when the next chair sends invitations.",
-   "socioeconomic": "Xi's pitch for unimpeded supply chains is aimed at the 10 January expiry of the tariff and critical-minerals truce, and Tuesday's dinner is the last scheduled chance to extend it. For importers the gap between that language and heavy rare earth licensing matters more than any communiqué."
+   "geopolitical": "The label is the asset, not the biology: a test sold since 2021 through a loophole letting laboratory tests reach the market unreviewed now carries the credential other regulators and health systems read. Britain, which supplied the trial that found no benefit, will be asked to buy what America licensed on it.",
+   "socioeconomic": "The hazard is behavioural and documented. Vershalee Shukla screened 500 Phoenix firefighters on an earlier version and got not one positive; two years passed before they resumed routine screening, and 15 then proved to have cancer. A test missing two cancers in three can displace the mammograms and colonoscopies that work."
   },
   {
-   "headline": "WASHINGTON AND NEW DELHI SIGN A SEVENTEEN PER CENT TARIFF AND CALL IT FIVE HUNDRED BILLION",
+   "headline": "A THOUSAND PRISONERS CROSS THE BELARUS BORDER IN THE WAR'S LARGEST EXCHANGE",
    "breaking": true,
    "summary": [
-    "The United States and India signed a trade deal on the summit's sidelines on Monday, Trump and Narendra Modi witnessing the ceremony. Trump called it \"one of the biggest\" such pacts, put it at \"some $500 billion\" and said it includes Boeing aircraft purchases, giving no further detail; the White House has released none. The rate is 17 per cent on Indian goods, the figure Washington named last month as the price of a pact against up to 25 per cent without one.",
-    "The two reached an interim framework in February, days before the Supreme Court struck down the global tariffs imposed after Trump's return, after which the administration opened excess-capacity investigations into dozens of partners. Marco Rubio had told reporters shortly beforehand that no India deal was expected, noting more progress with New Delhi than with Ottawa. Trump is to sign a trade agreement with Vietnam as well."
+    "Russia and Ukraine each handed over 500 prisoners of war on Tuesday at the Ukraine-Belarus border, the largest single return of the war and Ukraine's 78th exchange. Volodymyr Zelensky said some returnees were seriously ill or severely wounded and some had been held since 2022; the youngest is 27, the oldest 62. Buses carrying Russian prisoners reached the crossing before midday; the freed Ukrainians appeared only after 4pm local time.",
+    "A further 501 each are due on Wednesday and about 700 more each before the holidays, a US official told CNN, under the 3,404-prisoner arrangement Trump announced on Friday after a call with Vladimir Putin — 1,702 a side, agreed at last month's Abu Dhabi talks. Witkoff, Jared Kushner and the US envoy for Belarus, John Coale, attend Wednesday's phase. It remains Abu Dhabi's only tangible product: Putin restated his maximalist demands at his annual press conference last week, and asked at Doral whether they accepted that Russia illegally invaded, Witkoff and Kushner declined to say."
    ],
-   "geopolitical": "The tariff wall the court demolished in February has been rebuilt as bilateral files, and India has shown what the discount costs: a ceremony at the host's own resort, aircraft orders and a purchase commitment for eight percentage points. Every economy under a Section 301 proposal has just been shown the exchange rate.",
-   "socioeconomic": "Singapore is in that queue facing up to 20 per cent, with comments closing 5 January, S$9.4bn of exposure on Gan Kim Yong's figure and no Agreement on Reciprocal Trade. India's 17 per cent is now the benchmark its negotiators will be measured against at home."
+   "geopolitical": "An exchange is the cheapest thing a belligerent can concede, which is why it is the one thing delivered. Moscow takes a humanitarian headline and six days of holiday pauses without moving on territory, sanctions or recognition; Washington gets a deliverable from a mediation whose envoys will not characterise the invasion.",
+   "socioeconomic": "For 1,702 Ukrainian families the war ends this month, and a second bill begins: the returnees go straight to medical centres for examination, treatment and rehabilitation, many after years of captivity, into a health system already carrying the wounded of a fourth winter."
   },
   {
-   "headline": "BRITAIN NAMES AN FSB UNIT FOR AN ATTACK ON ITS ENERGY GRID AND SANCTIONS IT",
+   "headline": "THE G20 SIGNS A DECLARATION WITH NO CLIMATE AND NO UKRAINE",
    "breaking": true,
    "summary": [
-    "Downing Street said on Monday that Russian security services were \"almost certainly behind an offensive cyberattack targeting Britain's energy sector in June\" — the first known attack of its kind by the Russian state against Britain — and sanctioned the unit responsible, the FSB's Centre 16. The impact was limited and never threatened supply \"but the hostile intent was clear\", the statement said, fitting \"a wider pattern of Russian hostile activity against the UK, Poland and our allies\". The same unit attacked Poland's energy grid in December 2025. Moscow \"firmly rejects\" the accusation as groundless.",
-    "A declassified intelligence assessment published alongside it says Putin is \"highly likely\" to intensify pressure on Ukraine in 2027 and to increase sabotage, arson and cyberattacks against NATO states through \"increasingly assertive 'sub-threshold' activity\" meant to weaken and divide them, while \"almost certainly\" not wanting war with NATO. Air Chief Marshal Sir Richard Knighton, head of the armed forces, cited Russia's fast-growing use of attack drones and ballistic missiles, and warned separately that some British capabilities will soon be at their lowest point as old equipment retires."
+    "The Miami summit closed on Tuesday with a text the White House published as the Doral Declaration, named for the host's golf resort. It mentions neither climate change nor the Ukraine war. Reports put endorsement at 19 of the 21 permanent members, South Africa uninvited and Brazil alone refusing to sign over the missing climate language; Lula said the summit ignored climate for the first time in 18 years. China signed after a passage loosening the most-favoured-nation principle was dropped. The text commits leaders to strip back overly burdensome regulation, raise labour-force participation and protect fiscal buffers, condemns using food as a weapon, and affirms each member's sovereign right to set its energy mix.",
+    "On technology it recognises the potential of “superintelligence”, the term adopted at American request, while Trump told the plenary the United States “totally rejects any attempt to construct a globalist regime to restrict or over-regulate Super Intelligence”. He said he was open to narrower guardrails with China and a few other leading countries, and would raise them with Xi Jinping at a private dinner that evening. Sheinbaum and Meloni pressed for safeguards on children and military uses; Stubb said the EU already regulates through its AI Act. Britain chairs in 2027."
    ],
-   "geopolitical": "Naming and designating a specific FSB directorate is a template for answering attacks pitched below the Article 5 threshold: attribution and sanctions, not invocation. It also records that one unit has hit two allied grids in twelve months, which makes the next such attack harder to call isolated.",
-   "socioeconomic": "Energy operators in Britain and Poland are on notice that the actor targeting them is known and persistent, which turns grid cyber-defence from a compliance cost into a priced, insurable risk. Knighton's warning cuts the other way: the deterrent meant to carry it is thinning."
+   "geopolitical": "The group has produced a leaders' text omitting the two subjects it exists to coordinate on, by replacing consensus with a host's document nineteen members could live with — a workable precedent for any chair wanting an outcome without agreement.",
+   "socioeconomic": "A sovereign right to choose the energy mix, written into the year's only multilateral text, is what a government cites when it drops a target. Eighty-five per cent of the world economy has signed a growth agenda whose first instrument is deregulation and which has no climate section."
   },
   {
-   "headline": "ISRAEL'S CABINET VOTES UNANIMOUSLY FOR THE INQUIRY NETANYAHU REFUSED FOR THREE YEARS",
-   "breaking": true,
-   "summary": [
-    "Gadi Eisenkot's cabinet voted unanimously on Monday, four days after being sworn in, to establish a state commission of inquiry into the 7 October 2023 attack. It will examine the policies and decisions of Israel's political leadership and military towards Hamas and the Palestinian Authority, including the years before the attack, so it reaches Benjamin Netanyahu's conduct in office; he had refused one for three years, at first because Israel was still at war.",
-    "It cannot prosecute, but can subpoena witnesses, assign blame and recommend, and its members and chair are chosen by the president of the Supreme Court, not the government. Legal specialists expect years of work, and its reach back into Israel's security posture may summon Eisenkot himself, chief of the general staff from 2015 to 2019. Morocco appointed its first ambassador to Israel the same day, the BBC reported, King Mohammed VI hoping the new prime minister — whose parents were born there — would mend ties with the Arab world; Trump hosts him in Florida next week."
-   ],
-   "geopolitical": "Handing selection of the panel to the chief justice, days after the Knesset repealed the 2025 judicial-selection law, puts the inquiry beyond the government that called it and makes the court guarantor of an investigation into army and cabinet alike. Morocco's appointment shows the accountability move and the diplomatic reopening running together, not traded off.",
-   "socioeconomic": "A commission with subpoena power and no prosecutorial role lands its findings on careers and institutions rather than in court, and over years its first effect is on who will serve in the security establishment."
-  },
-  {
-   "headline": "THE PLANT THAT BLEW UP IN SERBIA WAS ONE OF ONLY TWO IN EUROPE STILL MAKING TNT",
+   "headline": "THE DOW GIVES UP ITS WHOLE YEAR AS NVIDIA LENDS TO ITS OWN CUSTOMERS",
    "breaking": false,
    "summary": [
-    "Saturday's explosions at Prva Iskra in Barič destroyed one of only two plants in Europe still making TNT at scale, leaving Poland's Nitro-Chem the continent's last major producer at about 10,000 tonnes a year against Russia's roughly 50,000. Its director Stanoje Biočanin said at the plant's expansion six years ago that it would make 500kg a day, latterly mostly for Serbian arms factories that export shells worldwide. BBC Verify put the damage at more than 2,000 buildings.",
-    "Krušik, one of its largest customers, has suspended production for a week of safety checks and may be too short of TNT to resume at rate. Former army chief Zdravko Ponoš said exports had slowed but \"certainly haven't stopped\", with 16 tonnes due to the Czech Republic this week, unconfirmed by Serbian authorities. Poland is reviewing security at Nitro-Chem, and the EU's defence commissioner Andrius Kubilius said he \"wouldn't rule out the possibility that this was what I would call a terrorist attack\", citing an \"intensification of unconventional Russian kinetic activities across Europe\"."
+    "The Dow fell 786 points, or 1.6 per cent, on Tuesday to 47,714, erasing its entire 2026 gain; it peaked on 5 August just short of 54,350, up almost 11 per cent on the year. The S&P 500 lost 1.3 per cent and is up under 1 per cent for 2026, the Nasdaq 0.9 per cent and already negative. Every sector closed lower, and for the second day running the indexes opened up and sold off. Nvidia fell 3.56 per cent to US$119.22, its lowest since May 2025, 50 per cent below its early-October peak and US$2.9 trillion of value gone.",
+    "Two things drove it. New York Fed president John Williams said further rate rises are needed next year and that the AI boom has “now clearly become a persistent driver of inflation”, a week after the FOMC raised its target range to 4.00-4.25 per cent. And Semafor reported that Nvidia was the unnamed supplier behind the US$15.7bn secured facility Oracle disclosed on its earnings call — 5.5 per cent fixed, five years, secured on the equipment financed — and that it gave Amazon close to a year to pay for billions of dollars of chips. Reuters could not verify it; Nvidia did not respond and Oracle declined to comment. The Bank of Canada warned the same day that AI-financing vulnerabilities could amplify a correction."
    ],
-   "geopolitical": "Europe's rearmament now runs through one Polish plant that an EU commissioner has publicly flagged as a target, a concentration no amount of procurement money fixes quickly. Calling sabotage plausible before any cause is established also commits Brussels to a conclusion it may have to walk back.",
-   "socioeconomic": "Nitro-Chem is already contracted for 18,000 tonnes of TNT to American military programmes in 2027-2029, and the US$435m Kentucky plant meant to relieve it — the first US TNT production since 1986 — does not open until mid-2029. Shell prices and delivery dates move off that arithmetic, not the Serbian investigation."
+   "geopolitical": "A chipmaker financing purchases of its own chips turns a supply chain into a credit chain, inside companies several governments treat as strategic infrastructure. It hands every regulator already examining Nvidia a revenue-recognition question to go with the export-control one.",
+   "socioeconomic": "The index meant to track the whole economy has gone nowhere for a year while the capital went into data centres, and the Fed now cites that build-out as a reason to keep raising the price of money. Mortgage and consumer credit get dearer because of a cycle most households never joined."
   },
   {
-   "headline": "ONE IN SIX PEOPLE LIVED WITH CONFLICT THIS YEAR, AND MASS-PRODUCED DRONES ARE WHY",
+   "headline": "A BORDER PATROL AGENT IS CHARGED WITH MURDER AND THE JUSTICE DEPARTMENT RESISTS",
    "breaking": false,
    "summary": [
-    "The Armed Conflict Location and Event Data project reported on Monday that one in six people worldwide was exposed to political violence in 2026, which rose 16 per cent and touched roughly 1.4 billion people. Drone strikes were recorded in 52 countries, more than a quarter of the world's states; a CNN analysis of ACLED data found drone-related incidents up 72 per cent through November against 2025, led by Ukraine, and non-state use up 156 per cent.",
-    "\"The cost of engaging in violence has become very cheap because of drones,\" ACLED's chief executive Clionadh Raleigh said; \"it's less about technological advances and more just mass production\". She linked it to a drastic increase in the destruction of civilian infrastructure — airports, transport systems, undersea cables and data centres — including well away from declared war zones. Myanmar topped the index of most extreme conflicts, with more than 50 non-state armed groups fighting and over 11,800 reported deaths, and across the data gangs and militias, not formal militaries, exposed the most people to violence."
+    "Hennepin County prosecutors charged Border Patrol agent Jesus Ochoa with two counts of second-degree murder on Tuesday over the killing of Alex Pretti, an intensive-care nurse at a Veterans Affairs facility shot in Minneapolis on 24 January as he tried to intervene while agents scuffled with a woman. Each count carries up to 40 years, and county attorney Mary Moriarty said a nationwide arrest warrant is out and Ochoa will be extradited if he does not surrender.",
+    "The complaint says that after another officer had already removed a gun from Pretti's waistband, Ochoa fired at near-contact range under his left shoulder blade while Pretti knelt face down, restrained by at least two officers and holding his phone and glasses, then fired three more rapid shots into his back; he fired eight of the ten shots heard on bystander video. Acting deputy attorney general Trent McCotter said the department would “fight politicized local DAs who weaponize prosecutions against federal officers”. Kristi Noem, then homeland security secretary, had called Pretti a “terrorist” who brandished a weapon and Stephen Miller an “assassin”; the video contradicted both. Gregory Bovino, who ran the surge, called Ochoa a hero. State investigators were barred from the scene and sued for evidence."
    ],
-   "geopolitical": "A capability that once required an air force is now spread across fifty-two countries and mostly held by actors that are not states, which is why this year's violence widened rather than deepened. Ruben Stewart of the IISS called it \"a democratization of air power\"; doctrines written for armies address none of it.",
-   "socioeconomic": "If the infrastructure most exposed is airports, cables and data centres, the cost falls first on insurance, routing and siting decisions in countries nowhere near a front line — and the 156 per cent rise in non-state use is what makes it a commercial problem rather than a defence one."
+   "geopolitical": "This is the first murder charge to reach a federal agent from Operation Metro Surge, and Washington's answer is that the charge itself is illegitimate. A state warrant the Justice Department has promised to resist is a constitutional collision with no settled mechanism.",
+   "socioeconomic": "Eleven months and two lawsuits were needed to obtain the body-camera footage behind the charge, in a killing bystanders filmed in full. Any community policed by federal officers now has a measured price for accountability, paid in litigation."
+  },
+  {
+   "headline": "SOUTH AFRICA'S TOP COURT TAKES AWAY THE UNREASONABLE BELIEF IN CONSENT",
+   "breaking": false,
+   "summary": [
+    "The Constitutional Court ruled by majority on Tuesday that the part of South Africa's sexual offences law allowing an accused to be acquitted of rape on an honest but unreasonable belief that the complainant consented is unconstitutional. Justice Leona Theron wrote the judgment, confirming a high court order; Justice Jafta Kollapen dissented in part, arguing the court should have gone further and amended the definition of “without consent” itself.",
+    "Invalidity is suspended for 24 months to let Parliament legislate. Until then the court has read into the law a requirement that an accused must have taken “objectively reasonable steps” to establish consent. The order covers rape and compelled rape; reports differ on whether it reaches other sexual offences. The challenge was brought by the Embrace Project and the Centre for Applied Legal Studies."
+   ],
+   "geopolitical": "A common-law jurisdiction has moved the fault element in rape from what the accused believed to what a reasonable person would have checked, the shift England made in 2003 — the kind of ruling cited across the Commonwealth.",
+   "socioeconomic": "Where conviction rates for reported rape run in single digits, the effect lands on what a defence may argue rather than on what police investigate, and the reading-in applies to trials now. Parliament has two years, and the court has already written the interim rule."
   }
  ],
  "singapore": [
   {
-   "headline": "A GOVERNMENT-BUILT PARKING APP BECOMES THE LATEST TO LOSE ITS RECORDS",
-   "breaking": true,
-   "summary": [
-    "More than 47,800 Parking.sg session records were accessed without authorisation on 12 December, Open Government Products said on 14 December. The access ran from 7.47pm to 8pm through an internal portal that agency officers use to manage parking sessions, and was detected at 8.04pm. An error in a third-party login setup let it through; OGP says it has fixed the flaw, apologised, will add safeguards and will publish a full technical report.",
-    "The records exposed licence plate numbers, parking locations and times and amounts paid, plus historical sessions tied to a plate. Names, phone numbers, e-mail addresses, NRIC and FIN numbers and payment credentials were not touched. Motorists who parked between midnight and 7.59pm on 12 December may be affected; the app and its servers ran normally throughout."
-   ],
-   "geopolitical": "The run of breaches that has taken in Changi Airport Group, Sgcarmart, Atlas Kitchen and James Cook University has reached the government's own development team, erasing the line the state has drawn between its standards and its vendors' — in the same month its regulators are pressing private operators on exactly this.",
-   "socioeconomic": "Licence plates with locations, times and amounts are a movement history, and the historical sessions tied to a plate make it a longitudinal one without a name attached. OGP disclosed in two days against Sgcarmart's eight and Changi Airport Group's four, the only encouraging number here — and still practice, not rule, because nothing in Singapore fixes a disclosure deadline."
-  },
-  {
-   "headline": "AMAZON ASKS FOR ANOTHER HUNDRED MEGAWATTS AND IS ALLOCATED IT OUTSIDE THE TENDER",
+   "headline": "WONG TELLS THE G20 THE RISK IS ALSO THAT NOBODY USES TODAY'S AI",
    "breaking": false,
    "summary": [
-    "Amazon Web Services signed a memorandum of understanding with the Economic Development Board on 14 December to finalise an allocation of 100MW of additional data centre capacity in Singapore, for cloud and AI demand from locally based businesses and public agencies. The two will also work on local ecosystem and talent development, which EDB frames as reinforcing Singapore's standing as a trusted hub for advanced AI and chip technology. AWS would not say what it already operates here.",
-    "It follows Sea's announcement on 10 December of a 40MW AI data centre on Jurong Island, its first here. Neither company won capacity in either of the two Data Centre – Call for Applications exercises held since the 2019 moratorium was lifted in 2022; EDB said both awards were made under the Strategic Digital Infrastructure Scheme instead. Tan See Leng, Minister for Energy, Trade and Industry, attended the signing."
+    "At Tuesday's plenary on energy and innovation, hours after the host rejected global AI regulation, PM Lawrence Wong said concerns about AI getting out of control “are very valid” and “we do need guardrails”, but countries should worry as much that they are not moving fast enough to use what exists. Fewer than half of Singapore's enterprises use AI on business surveys, he said, and those that do use it “very superficially”, as a chatbot that is “just a supercharged Google search”. He cited scam detection in finance and precision medicine in healthcare, and said small modular reactors and later fusion make civilian nuclear thinkable for a city the size of New York: Singapore is studying it, has invested in American frontier energy firms, and wants G20 participation in the Asean Power Grid.",
+    "At Monday's session, reported Tuesday, he warned against creating new trade barriers while addressing market distortions, arguing “not all imbalances are the result of market distortions”. Singapore enters fresh talks on the American levies of up to 20 per cent announced in November and is studying the new US AI-chip export rules. A joint statement with Dutch PM Rob Jetten extends cooperation to maritime security and undersea infrastructure, semiconductors and the Singapore-Rotterdam corridor."
    ],
-   "geopolitical": "Granting 140MW in five days through a discretionary scheme rather than the competitive exercises tells applicants that strategic fit outranks a tender score, at a moment when chip-export licensing is the live question with Washington.",
-   "socioeconomic": "The moratorium existed because data centres compete with everything else for land, power and water, and 140MW of new load is committed with no published figure for what it adds to national demand. That arrives in the electricity tariff, not the press release."
+   "geopolitical": "Singapore chairs Asean in 2027 and pitched a summit whose declaration leaves energy to national discretion: a regional grid and a nuclear study are both bids to set terms rather than receive them. The Dutch statement buys the same in Europe, covering semiconductors and undersea cables, two chokepoints Singapore cannot defend alone.",
+   "socioeconomic": "The admission is the news: more than half of Singaporean firms use no AI at all, and those that do have bought a better search box. Every productivity forecast in the Budget rests on a diffusion rate the Prime Minister has told the world is not happening."
   },
   {
-   "headline": "THE WAR'S TIMETABLE REACHES SINGAPORE AIRLINES' SCHEDULE AS FAR AS MARCH",
+   "headline": "THE AIRPORT BREACH REACHES 1.7 MILLION AND A FOODCOURT ADMITS A MAY INTRUSION",
    "breaking": false,
    "summary": [
-    "Singapore Airlines extended the cancellation of flights SQ494 and SQ495 between Singapore and Dubai to 27 March 2027, from 28 February, in an advisory on 14 December citing the \"geopolitical situation in the Middle East\". It said the situation \"remains fluid\" and other SIA flights may be affected, and offered full refunds on unused tickets."
+    "Changi Airport Group said on Tuesday that the roughly 1.7 million passengers' data taken from one of its cloud environments — booking details including passport information, detected on 6 December — all related to flights completed before 1 August, with nothing on or after that date and no image files. It is notifying passengers through airlines and working with CSA, the PDPC, CAAS and the police; it would not say what share are Singaporean.",
+    "Koufu confirmed the same day that an unauthorised party reached an archived backup held by a former IT vendor on 26 May, exposing names, e-mail addresses, mobile numbers and encrypted passwords of users of its discontinued EAT app up to April 2022, with no card details and no count given. It notified the PDPC at the time but told customers only on 13 December, after verifying by 30 September that the database was deleted; the PDPC requires significant breaches to be reported to it within three days. Separately, police said their cybercommand seized Akira ransomware infrastructure here on 9 December in a Europol-coordinated operation across twelve countries that arrested a bulletproof-hosting suspect in Romania and took over 300 servers and domains and more than S$4.2m (€3m) in assets. Akira has hit at least 37 victims here since 2023 for losses of at least S$1.83m, and extorted about €355m from over 12,000 businesses worldwide."
    ],
-   "geopolitical": "The national carrier has priced in a Gulf that is not normal before the end of the first quarter of 2027 — the horizon on which the IMF rests its assumption that Hormuz shipments resume. A published schedule is a harder statement of expectation than any ministerial assessment, because seats are withdrawn from sale on the strength of it.",
-   "socioeconomic": "Dubai is a connecting point as much as a destination, so the gap pushes Singapore traffic onto partner carriers and longer routings, on top of the 73.3 million extra kilometres IATA measured across Middle East closures from March to October. The cost sits with passengers and Changi's connectivity, not the cancelled service."
+   "geopolitical": "The takedown is the answer to the breach run and it came from Europol: twelve jurisdictions, a Romanian arrest, and a group assessed to be Russia-based and sharing members with Wizard Spider. Singapore's leverage against the people doing this runs entirely through other countries' warrants.",
+   "socioeconomic": "Koufu sat on a May intrusion until December because it wanted the database deleted first, and the three-day clock applies to telling the regulator, not the public. Customers whose reused passwords were exposed had seven months in which nobody told them."
   }
  ],
  "word": {
-  "word": "probity",
-  "pos": "noun",
-  "pronunciation": "PROH-bih-tee",
-  "definition": "Integrity in the discharge of a public trust; being demonstrably upright where honesty cannot simply be assumed.",
-  "etymology": "From Latin probitas, \"honesty, uprightness\", from probus, \"good, honest\" — the root also of probare, \"to test or prove\". The Latin carries the proving as well as the virtue, which is why English keeps the word for integrity that has been examined rather than merely claimed.",
-  "example": "A commission that can subpoena a former prime minister but never prosecute him is an instrument of probity rather than punishment: Israel's new cabinet voted to establish what was done and left the verdict to the electorate."
+  "word": "anodyne",
+  "pos": "adjective, also noun",
+  "pronunciation": "AN-uh-dyne",
+  "definition": "Relieving distress rather than treating its cause; by extension, so inoffensive as to accomplish nothing.",
+  "etymology": "From Greek anōdynos, \"painless\", from an-, \"without\", and odynē, \"pain\", reaching English in the 16th century as a medical term for a drug that dulls pain without curing. The sense of bland harmlessness is a later borrowing of the same idea.",
+  "example": "A negative result from the test the FDA approved on Tuesday is anodyne rather than informative: 500 Phoenix firefighters were screened, none tested positive, and it took two years to get them back to the examinations that eventually found cancer in 15 of them."
  }
 }
