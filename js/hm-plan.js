@@ -45,6 +45,12 @@
 // 15 Dec's threshold session now says to run it by effort and heart rate,
 // with the hot-day pace spelled out. Paces themselves wait for the 29 Dec
 // 10k trial.
+// 16 Dec 2026, the owner's call: the week of 14 Dec becomes the lighter week,
+// as a week of heavy load-bearing training lands on top of the running. 32 →
+// ~24 km: the threshold keeps two of its three 10-min blocks (it's the last
+// read on threshold effort before the 10k trial), the easy run is 5 km and the
+// long run 12 km, not 16. Monday's pull + lower block had already happened,
+// so it stays as it was. Text only: the same kinds of session.
 //
 // The owner's, plus any friend who switches on a copy. A friend can instead
 // load a plan of their own from a file: that lives only on their phone (see
@@ -131,7 +137,8 @@ const HM_WEEKS = [
     sessions: [push(), tue(`5k TIME TRIAL (moved from 24 Nov): 2 km easy + 4 strides, then 5 km all-out at even pace (first km no faster than the rest), 1 km easy — 8 km. ${TT_NOTE}`), lower(3), thu('7 km easy + 6 strides (20 s relaxed-fast, 60–90 s walk)'), sat('12 km easy')] },
   { mon: '2026-12-07', phase: 'Build', note: 'This was the lighter week. It\'s a build week now (your call, 6 Dec): the weeks before came in well under plan, so there\'s little to recover from, and it makes the step up to 32 km next week smaller. The easy run is part of the build, so run it rather than swapping it.',
     sessions: [push(), tue('25 min tempo @ 4:50–4:55 — 8 km'), lower(3), thu('7 km easy + 6 strides (20 s relaxed-fast, 60–90 s walk)'), sat('14 km easy')] },
-  { mon: '2026-12-14', phase: 'Build', sessions: [push(), tue('3×10 min @ 4:50, 2 min jog — 9 km. Run the 10 min by effort: comfortably hard, heart rate settling around 175–185; ease off if it climbs past ~185. Outdoors in the heat that is usually 5:00–5:10; on the treadmill at 1%, 4:50 is fine.'), lower(3), thu('7 km easy'), sat('16 km easy — practise a gel')] },
+  { mon: '2026-12-14', phase: 'Lighter week', note: 'Lighter on purpose (your call, 16 Dec): a week of heavy load-bearing training, so running drops from 32 km to about 24. Two 10-min blocks instead of three, and a 12 km long run instead of 16. Legs heavy from training on the hard-session day? Run it as 5 km easy instead. Don\'t add to this week.',
+    sessions: [push(), tue('2×10 min @ 4:50, 2 min jog — 7 km. Run the 10 min by effort: comfortably hard, heart rate settling around 175–185; ease off if it climbs past ~185. Outdoors in the heat that is usually 5:00–5:10; on the treadmill at 1%, 4:50 is fine.'), lower(3), thu('5 km easy'), sat('12 km easy — practise a gel')] },
   { mon: '2026-12-21', phase: 'Build', note: 'The long run eases this week so the legs are fresh for Tuesday\'s 10k trial.',
     sessions: [push(), tue('6×800m @ 4:30, 2 min jog — 8 km'), lower(3), thu('7 km easy + 6 strides'), sat('14 km easy — practise a gel')] },
   { mon: '2026-12-28', phase: 'Build', sessions: [push(), tue(`10k TIME TRIAL: 2 km easy + 4 strides, then 10 km at even effort, 1 km easy — 13 km. ${TT_NOTE}`), lower(3), thu('7 km easy'), sat('12 km easy — practise a gel')] },
