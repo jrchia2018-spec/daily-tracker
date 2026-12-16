@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T07:25:00+08:00",
+ "coverage": {
+  "from": "2026-12-16T07:00:00+08:00",
+  "to": "2026-12-17T07:00:00+08:00",
+  "label": "Wednesday 16 December 2026, 0700 SGT → Thursday 17 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "ISRAELI ARTILLERY KILLS UN PEACEKEEPERS IN THE ZONE IT WAS MEANT TO WATCH",
+   "breaking": true,
+   "summary": [
+    "An Israeli artillery shell hit a UN Disengagement Observer Force position in the Golan on Wednesday, killing four Nepalese peacekeepers on the Israeli military's count and that of Jean-Pierre Lacroix, the UN under-secretary-general for peace operations. Antonio Guterres put the dead at two and the wounded at 12; Nepal's mission has given three. An initial Israeli inquiry found a reserve battalion fired a shell that deviated from its target; the military has not said what the target was, called the hit inadvertent and promised an inquiry. Wounded were flown to Haifa and Safed.",
+    "The position sits in the buffer zone Israel entered after Assad's fall, where it declared a security zone and took about 400 square miles of Syrian territory. Syria's foreign ministry called the strike an assault on the inviolability of UN premises, accused Israeli troops of blocking Syrian ambulances, and renewed its demand for a pull-back to the 1974 disengagement line the peacekeepers monitor. Gadi Eisenkot expressed deep regret and ordered an investigation six days into office; Nepal's foreign minister Shisir Khanal called the deaths unacceptable. UNDOF has more than 1,000 personnel and Nepal was its largest contributor at 247 as of June; deaths there are rare, and UN data makes this the force's worst year in more than four decades."
+   ],
+   "geopolitical": "It lands on the one file Eisenkot was elected to repair. Washington is trying to carry a weakened Syria to recognition of Israel, and Tom Barrack praised Damascus for restraint rather than Israel for care — the first time an American envoy in this war has commended the Syrian side's conduct over Israel's.",
+   "socioeconomic": "Nepal sells peacekeeping: the deployments are a revenue line and a source of standing for a poor state, paid for in men. Four deaths in one shell, in UNDOF's deadliest year since the 1980s, put the price of that trade before Kathmandu's parliament rather than its finance ministry."
+  },
+  {
+   "headline": "CANADA'S SPY CHIEF READS IRANIAN TRADECRAFT IN DRIVE-BY SHOOTINGS AT HOME",
+   "breaking": true,
+   "summary": [
+    "Daniel Rogers, director of the Canadian Security Intelligence Service, said in a year-end speech on Wednesday that the drive-by shootings at Toronto synagogues, Jewish-owned bakeries and the United States consulate carry the hallmarks of Iranian tradecraft, stopping short of formal attribution. He said CSIS and RCMP coordination on Iran files has grown by nearly 40 per cent in a year, and that one person accused of transnational repression and suspected lethal operations for Iran has been identified and removed from Canada. Toronto police have charged several people over the shootings and tied them to guns-for-hire networks.",
+    "Two men fired on the US consulate in Toronto in March, which the RCMP called a national security incident while declining then to link it to the synagogue attacks. Mark Carney said Canada's message to Tehran is to cease and desist. Rogers also named China, and Russia, which he said considers Canada a legitimate if not a priority target. Nothing new came from the strait in the window: CENTCOM's last statement stands at 13 December and the Revolutionary Guard's unverified mine claims are unchanged."
+   ],
+   "geopolitical": "The war's method, not its front line, is what moved. An intelligence service in a G7 state has put contract criminals on Canadian streets in the same sentence as Iranian statecraft — the pattern alleged in Washington's dirty-bomb intelligence last month, and the hardest kind to deter with a blockade.",
+   "socioeconomic": "Hired gunmen are cheap and deniable, and the cost falls on the targets. Synagogues, bakeries and consulates in a country that has lost no ships and fired no missiles now carry security budgets set by a war 10,000km away."
+  },
+  {
+   "headline": "THE G20 ENDS WITH A CHIP OPENING FOR CHINA AND NO RULES FOR ANYTHING",
+   "breaking": false,
+   "summary": [
+    "Beijing's foreign ministry said on Wednesday that at Tuesday evening's Doral dinner Trump had expressed that the United States was willing to export more chips to China, and that the two sides agreed to cooperate in the chip sector for mutual benefit. It named no category; Washington bars certain high-end chips and tightened third-country routes last month. The White House had not answered the readout, and Xinhua's own account mentioned neither AI guardrails, which Trump had called the summit's most important topic, nor the Iran war.",
+    "The summit closed with the AI split unresolved and televised. Andy Burnham, Macron, Alexander Stubb, Carney, Lawrence Wong and Lula all pressed for urgent action, and Putin warned against uncontrolled use; Stubb predicted an AI catastrophe within six months and Burnham said a dangerous incident was weeks or months away. Trump told his closing news conference that the United States is leading and has to keep it that way, while leaving open that guardrails might follow if China adopted them. Burnham has made ratification of a risk compact — human control, risk disclosure, incident reporting and independent monitors inside the labs — the business of Britain's chair year; trade representative Jamieson Greer said he did not think Britain had a huge role to play."
+   ],
+   "geopolitical": "Export control was the one instrument the United States held alone, and it has been put on the table in the same month its own prosecutors charged a smuggling network and its commerce secretary was summoned to explain how chips reached China. Beijing published the concession; Washington has not confirmed it.",
+   "socioeconomic": "Britain now has a year to turn warnings into a text the two states holding the compute will not sign. Every other leader in the room is simultaneously buying the technology they want constrained, which is why the language is urgent and the commitments are not."
+  },
+  {
+   "headline": "FOUR STATES SUE NINE AI DEVELOPERS AND CALL THE TRAINING ULTRAHAZARDOUS",
+   "breaking": false,
+   "summary": [
+    "The attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire — two Democrats and two Republicans — asked a federal court on Wednesday to treat development of the most advanced AI models as an ultrahazardous activity, the doctrine that holds blasting and the keeping of wild animals liable for harm regardless of fault. The defendants are OpenAI, Anthropic, Google, Meta and SpaceX, with China's Alibaba, DeepSeek, Moonshot AI and Z.ai named alongside them. The complaint also pleads negligence, public nuisance and breaches of federal child privacy law.",
+    "The relief sought is the part with teeth: an order barring the companies from training or releasing new high-risk models until independent monitors certify them safe. New Mexico's Raúl Torrez said big technology leaders cannot be trusted to self-regulate. OpenAI pointed to its security measures; no Anthropic response was reported. The filing lands two days after leaders at Doral demanded guardrails their own governments have not legislated, and in the week Elizabeth Warren, incoming chair of Senate Banking, called for a development slowdown and criminal liability for executives."
+   ],
+   "geopolitical": "Four state capitals are attempting what the G20 declined to write down, and the bipartisan line-up matters more than the legal theory: a Republican attorney general suing firms the administration protects removes the partisan defence. Naming four Chinese laboratories also invites the retort that an injunction binds only the half of the industry a US court can reach.",
+   "socioeconomic": "Strict liability does not require proof that a lab was careless, only that harm followed — which, if the doctrine holds, prices frontier training as an insurable industrial hazard rather than software. That is a balance-sheet question for everyone financing data centres on the assumption that releases continue."
+  },
+  {
+   "headline": "GOOGLE PAYS A BILLION AND GIVES SCHOOLS A SEARCH ENGINE WITHOUT AI",
+   "breaking": false,
+   "summary": [
+    "Google agreed on Wednesday to pay US$1 billion (S$1.28 billion) to settle Federal Trade Commission claims that it switched its Gemini chatbot on by default for children under 13 without parental consent and unlawfully collected children's data. It is the largest settlement under the Children's Online Privacy Protection Act, more than twice the US$400 million the Justice Department took from TikTok in August.",
+    "The remedy reverses a policy rather than fining a past one. Schools and parents may now switch to a web search mode carrying Images, News and Books but no AI Overviews, no AI Mode and no Lens, and parents may disable Gemini outright. Google had previously told schools that opting out of its AI features meant losing search altogether, so administrators who wanted pupils to have a search engine had to accept the AI inside it."
+   ],
+   "geopolitical": "A consumer-protection statute written in 1998 has produced the first enforced right to use a major platform with its AI switched off, in the week the same administration told the G20 that AI must not be over-regulated. Regulators in Britain, Italy and Australia now have a template that needs no new legislation.",
+   "socioeconomic": "The money is the smaller half. Defaults decide what tens of millions of pupils see, and the company that had made AI the price of admission to search has agreed to unbundle it — the first commercial sign that the default, not the data, is the asset being regulated."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "WONG TAKES THE SUPPLY-CHAIN CASE TO OTTAWA, THIRTY-ONE YEARS SINCE THE LAST VISIT",
+   "breaking": false,
+   "summary": [
+    "The Prime Minister's Office said on Wednesday that PM Lawrence Wong travels from Miami to Ottawa on 16 and 17 December, the first bilateral visit there by a Singapore prime minister since Goh Chok Tong in 1995. He and Mark Carney will exchange the Canada-Singapore Economic Partnership Framework, agreed as a joint declaration by Vivian Balakrishnan and Anita Anand in September, covering emerging technologies, energy and food security and investment, and will issue a joint statement on supply chain resilience; agreements on sustainable finance and quantum technology are also to be exchanged.",
+    "Carney hosts dinner on Wednesday, with a courtesy call on Governor-General Louise Arbour and a fireside chat on Thursday; Balakrishnan and Tan See Leng travel with him. Both states founded the CPTPP, in force since December 2018, Singapore is ASEAN's largest source of foreign direct investment in Canada, and ASEAN-Canada free trade talks substantially concluded in Manila in November for signature in 2027. Canada is an early adopter of small modular reactors, which Wong floated at the G20 for a city this size and which Singapore agencies studied at the Darlington project in April."
+   ],
+   "geopolitical": "Two middle powers facing the same tariff file are writing the framework Carney has been calling a coalition of middle powers to balance Washington and Beijing. The substance Singapore wants is nuclear: Canada holds the supply chain and the only Western fleet of small modular reactors under construction, and Singapore has made no adoption decision.",
+   "socioeconomic": "A supply-chain statement is worth what the alternatives cost. With a 20 per cent Section 301 duty unresolved before comments close on 5 January, quantum, sustainable finance and nuclear are the parts of this trade that no American tariff schedule reaches."
+  },
+  {
+   "headline": "SINGAPORE'S POLICE INTELLIGENCE CLOSES 21,700 OF META'S 245,000 SCAM ACCOUNTS",
+   "breaking": false,
+   "summary": [
+    "Meta said on Wednesday it has removed more than 245,000 Facebook and Instagram accounts tied to criminal scam centres, most run from Myanmar, with intelligence from the Singapore Police Force accounting for more than 21,700 accounts used in investment and malware scams. The fifth Joint Disruption Week, hosted in Bangkok from 2 to 4 December by the Royal Thai Police's Anti-Cyber Scam Centre with Meta and the FBI, drew in Microsoft, LinkedIn and law enforcement from 13 jurisdictions.",
+    "It cut unauthorised internet access to more than 18,000 IP addresses serving 40 scam centres in Myanmar, severing telecommunications along the Thai-Myanmar border, identified 422 digital wallets and froze about 231 million baht (S$8.8 million) in digital assets; 50 people were arrested over 36 fraud cases. Most disrupted networks targeted people in Singapore, Australia, Canada, Indonesia, Japan, South Korea, Taiwan, Thailand, Britain, the US, Poland and Vietnam. The two-year SPF-Meta partnership produced action against 113,000 scam-linked accounts and pages, 33,600 e-commerce fraud entities and 3.6 million shell pages in the first half of 2026, when Singaporeans lost more than S$410.6 million to scams."
+   ],
+   "geopolitical": "Enforcement is being done by a platform and a police force rather than the state where the crime sits: the compounds are in Myanmar, the cables run through Thailand, and the arrests were made by whoever could reach them. Singapore's contribution is intelligence, the only instrument it has across a border it cannot police.",
+   "socioeconomic": "Losses of S$410.6 million in half a year against 231 million baht frozen worldwide is the arithmetic: takedowns remove capacity, not proceeds. Accounts are the cheapest thing a syndicate owns, and 245,000 can be rebuilt faster than 50 arrests can be prosecuted."
+  },
+  {
+   "headline": "THE BREACH RUN REACHES THE PASSPORTS OF 80,000 HOLIDAYMAKERS",
+   "breaking": false,
+   "summary": [
+    "Chan Brothers said on Wednesday that about 80,000 customers of Chan Brothers Travel and Chan's World Holidays had data potentially compromised after a server run by a third-party provider supporting its booking systems was accessed without authorisation. Passport details, email addresses and contact numbers are exposed, varying by account, with no card or bank data involved; about 95 per cent of those affected hold Singapore passports. An email to customers dated 15 December says the access was found at about 10.50pm on 10 December, after which foreign IP addresses outside Singapore and Malaysia were blocked. The PDPC is investigating and the Cyber Security Agency has offered mitigation advice; the PDPC warned the same agency in 2020 over a breach exposing more than 500 customers' data.",
+    "Hours earlier the instrument retailer Swee Lee told customers that a service provider's system was flagged on 11 December and confirmed on 13 December that Singapore customers' names, emails and phone numbers had been downloaded, with no sign payment or password data was touched; it has replaced its access keys. Neither firm named the provider or attributed the intrusion. CSA's count of reported incidents has run at three times the January-to-August monthly average since September, which it still attributes to opportunistic attacks rather than a campaign against Singapore."
+   ],
+   "geopolitical": "A passport number with an itinerary attached is the most useful record yet taken in this run, and the second consecutive incident in which the breached party was a vendor nobody chose. Singapore's exposure is being set by suppliers its regulators never licensed.",
+   "socioeconomic": "The agency that lost the data was warned about the same failure six years ago and carries no published penalty, while customers get advice to stay vigilant. Until the PDPC reaches a processor rather than the brand that hired it, the cost of a shared booking server stays with the people on it."
+  }
+ ],
+ "word": {
+  "word": "inviolability",
+  "pos": "noun",
+  "pronunciation": "in-vy-uh-luh-BIL-i-tee",
+  "definition": "The condition of being secure against violation or attack; in law, the protection forbidding any entry, seizure or harm — the standing term for diplomatic and UN premises and personnel.",
+  "etymology": "From Latin inviolabilis, in- 'not' with violare 'to treat with violence', reaching English in the sixteenth century. It became a term of art in the Vienna Conventions, which make missions and their staff untouchable by the host state rather than merely protected by it.",
+  "example": "Syria's foreign ministry called the Israeli shell that killed four Nepalese peacekeepers in the Golan a blatant assault on the inviolability of United Nations premises."
+ }
+}
