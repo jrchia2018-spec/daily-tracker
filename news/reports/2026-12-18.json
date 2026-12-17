@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-18T07:30:00+08:00",
+ "coverage": {
+  "from": "2026-12-17T07:00:00+08:00",
+  "to": "2026-12-18T07:00:00+08:00",
+  "label": "Thursday 17 December 2026, 0700 SGT → Friday 18 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "CONGRESS OVERRIDES A TRUMP VETO FOR THE FIRST TIME IN HIS SECOND TERM",
+   "breaking": true,
+   "summary": [
+    "The House voted 415-5 on Thursday and the Senate 98-1 hours later to override President Trump's veto of the bill compelling release of the Jeffrey Epstein files still withheld by the Justice Department — the first override of his second term and the second of the Trump era. Trump vetoed the bill minutes before it would have become law unsigned, near midnight. Five House Republicans voted against the override — Andy Ogles, Tom McClintock, John Rutherford, Clay Higgins and Chuck Edwards — with Tommy Tuberville the lone Senate Republican.",
+    "Speaker Mike Johnson voted to override while calling it a terrible bill with bad intent behind it, saying the House's will governs. Trump said lawmakers \"have the yips, but I don't have the yips because I have nothing to hide\". Within hours survivors of Epstein's abuse filed a class action against Attorney General Todd Blanche seeking a special master to certify redactions and damages for past redaction failures; Blanche said the department was prepared to challenge parts of the new law in court."
+   ],
+   "geopolitical": "Republicans who absorbed the Iran war and the tariffs without defection broke on a transparency bill in the last act of a Congress they are about to lose: Trump's hold on the party has a limit, and it is corruption, not war powers.",
+   "socioeconomic": "The fight moves from Congress to the courts, where a department promising to contest the law and a class action demanding certified redactions will decide how much is published and how long victims wait."
+  },
+  {
+   "headline": "THE PHILIPPINE SENATE REMOVES ITS VICE-PRESIDENT AND BARS HER FROM OFFICE FOR LIFE",
+   "breaking": true,
+   "summary": [
+    "Sara Duterte was convicted on Thursday and removed as vice-president of the Philippines, 15 senators voting to convict, four to acquit and one abstaining. Only 20 of the Senate's 24 members were present; weeks earlier the chamber ruled conviction required two-thirds of those able to vote, not of all 24. The conviction disqualifies her from public office for life, ending a 2028 candidacy long treated as the Duterte dynasty's succession plan. She was absent for the verdict; her lawyer said she respected it.",
+    "The trial, begun in July, centred on unexplained wealth and undeclared assets and liabilities, and examined her use of her office's intelligence funds and her reticence over Chinese pressure in the South China Sea. She is the fifth Philippine official impeached and only the second whose trial reached a verdict. President Ferdinand Marcos Jr, her estranged running mate of 2022, must nominate a replacement from the legislature. Her father Rodrigo Duterte is on trial at the International Criminal Court; her brother Sebastian is mayor of Davao City."
+   ],
+   "geopolitical": "A vice-president who declined to confront Beijing over the South China Sea has been removed by a chamber that entered that reticence in evidence, handing Marcos both the succession and the argument that the alliance line is the national one.",
+   "socioeconomic": "Lifetime disqualification does not transfer the Duterte vote, concentrated in Mindanao and now carried by a mayor rather than a national office-holder — a durable grievance where dynastic machines, not parties, deliver turnout."
+  },
+  {
+   "headline": "BRUSSELS FINES TIKTOK A RECORD SUM AND ORDERS THE INFINITE SCROLL TURNED OFF",
+   "breaking": false,
+   "summary": [
+    "The European Commission fined TikTok €1.91 billion (about S$2.6 billion, roughly US$2 billion) on Thursday for failing to mitigate the risks its addictive design poses to users' physical and mental wellbeing, a breach of the Digital Services Act and the largest penalty yet under either the DSA or the Digital Markets Act. The commission said infinite scroll, autoplay, short videos and highly personalised feeds \"reinforce the excessive and compulsive use of its service\", that users can easily watch more than 500 videos a day, and that 15 per cent of minors spend over four hours a day on it.",
+    "TikTok has 189 million users in the European Union. Beyond the fine the commission ordered design changes — disabling features such as infinite scroll, adding screen-time breaks and barring minors at night — with an action plan due by May or periodic penalty payments. Tech commissioner Henna Virkkunen said \"the app functions like a slot machine, that even minors can access 24/7\". ByteDance will appeal, saying the commission disregarded its proposals and wrongly treated time spent as a direct measure of harm."
+   ],
+   "geopolitical": "The investigation opened in February 2024 ends with Europe regulating the mechanics of a Chinese-owned feed rather than its ownership — a different instrument from Washington's divest-or-ban, and one any jurisdiction with a design-duty statute can copy.",
+   "socioeconomic": "If the order survives appeal it prices engagement itself: a platform whose revenue tracks session length must build friction into the product in its second-largest market, and every rival running the same loop now has its compliance timetable."
+  },
+  {
+   "headline": "MORE PEOPLE LEFT AMERICA THAN ENTERED IT FOR THE FIRST TIME SINCE 1954",
+   "breaking": false,
+   "summary": [
+    "Census Bureau estimates released on Thursday show net migration out of the United States of 28,344 people between mid-2025 and mid-2026, the first net loss in 72 years. Population growth fell to 0.15 per cent and 17 states and the District of Columbia lost population outright. Senior research scientist Eric Jensen wrote that the last negative net migration was in 1954, the year of a deportation campaign that pressured more than a million Mexicans and Mexican Americans to leave.",
+    "Homeland Security oversaw nearly a million deportations in the first 18 months of Trump's second term, by an October Migration Policy Institute estimate, and the crackdown also deterred arrivals. Voter anger at enforcement helped Democrats take both chambers last month. Ahead of the 2030 census the administration is seeking to exclude immigrants living in the country illegally from the apportionment count; last week the Justice Department withdrew a Reagan-era Office of Legal Counsel opinion holding that they must be counted."
+   ],
+   "geopolitical": "A country that absorbed its demographic shortfall through immigration for seven decades has stopped, just as it moves to redraw who counts for representation — making apportionment, not the border, the durable constitutional question.",
+   "socioeconomic": "Immigration offset a falling birth rate, and its reversal lands on the programmes that need working-age taxpayers: Social Security and Medicare face an ageing population without the inflow quietly financing them."
+  },
+  {
+   "headline": "THE IRAN WAR'S BILL ARRIVES AS COAL, AT THE HIGHEST LEVEL EVER BURNED",
+   "breaking": false,
+   "summary": [
+    "The International Energy Agency reported on Thursday that global coal demand will reach a record 8.9 billion tonnes in 2026, up about 65 million tonnes and the sixth consecutive record, and attributed the rise to the war against Iran. With liquefied natural gas expensive and scarce since Hormuz closed, gas importers have run coal plants harder. The IEA's Shinichi Kihara said that without the conflict, global coal demand would have declined slightly this year.",
+    "India posted the largest increase at 7 per cent, and Germany, Japan and South Korea burned more coal to cut LNG imports; United States demand is expected to fall 8 per cent. The agency's forecast of a slight decline over five years rests on LNG prices returning to pre-war levels by early 2028 — later than the March 2027 Hormuz resumption the IMF assumes. Nothing new came from the strait in window; CENTCOM's last statement stands at 13 December."
+   ],
+   "geopolitical": "The war's energy cost is measurable in the one fuel no sanctions regime controls, and is being paid mostly by Asian importers with no part in the conflict — the argument Delhi and Tokyo bring to any talks on reopening the strait.",
+   "socioeconomic": "A single blockade has rewritten the climate arithmetic of the 2020s, and the IEA's recovery case does not begin until 2028 — a year later than the assumption the IMF's forecasts and Singapore's gas planning still rest on."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "A SINGAPORE-REGISTERED COMPANY SITS AT THE CENTRE OF WASHINGTON'S CHIP FAILURE",
+   "breaking": true,
+   "summary": [
+    "Commerce Secretary Howard Lutnick told the Senate Banking Committee on Thursday that his department had solid evidence as far back as October 2025 that Alice Huang, then an executive of Singapore-registered Megaspeed, was diverting restricted Nvidia chips to China, and had passed the case to the Justice Department expecting indictments then. Megaspeed was not added to the Entity List until 23 November 2026, after the scandal broke, though Commerce had investigated it since 2024. Lutnick said he still expects Alice Huang and her husband Kang Wei to be indicted \"very soon\"; Attorney General Todd Blanche said during the hearing he knew of no impending indictment.",
+    "His defence — that Nvidia's own 2025 \"no sell\" list was \"identical in effect\" to a government ban — was rejected by Republicans on the committee. Chairman Tim Scott drew the line between an \"internal, non-public, non-enforced corporate policy\" and an enforced ban; Katie Britt noted the internal list did not stop other firms selling; John Kennedy asked how China obtained so many chips, and Lutnick replied \"smuggling happens, okay?\" He blamed Treasury Secretary Scott Bessent and trade representative Jamieson Greer for the delay, and the White House for suspending his affiliate rule. Scott will call both men to testify."
+   ],
+   "geopolitical": "The export-control regime governing what Singapore's data centres and resellers may buy runs on interagency bargaining rather than enforcement, and the company proving it is registered here — so Washington's next fix will reach Singapore's monitoring, not only its licensing.",
+   "socioeconomic": "Markets read containment rather than escalation: Nvidia closed about 12 per cent higher, its best day since 23 November, the Nasdaq rose 4.16 per cent to 24,423.41 and the S&P 500 3.20 per cent to 7,197.45, technology up roughly 8 per cent over two sessions."
+  },
+  {
+   "headline": "SINGAPORE AND CANADA ALL BUT CLOSE A NUCLEAR AGREEMENT, AND A MISSION OPENS IN OTTAWA",
+   "breaking": false,
+   "summary": [
+    "Prime Minister Lawrence Wong and Mark Carney exchanged a signed Economic Partnership Framework at Parliament Hill on 16 December, covering trade, investment, energy security, emerging technologies, food security and public service links. The Ministry of Foreign Affairs said afterwards that the two countries have substantially concluded negotiations on a nuclear cooperation agreement — the concrete result of the small modular reactor interest that took Singapore agencies to Canada's Darlington project in April. A joint statement committed both to supply chain resilience and to avoiding unjustified trade barriers, noting Canada's role in agricultural and seafood supply and Singapore's in pharmaceuticals.",
+    "Wong also announced Singapore's first resident diplomatic mission in Canada, a High Commission in Ottawa, opening in 2027. \"This is long overdue, perhaps, but good things in life are worth waiting for,\" he said. Representation has run through non-resident High Commissioner Sam Tan, appointed in January 2023, and honorary consuls-general in Vancouver and Toronto. Carney said Canada has \"no greater friend in Asia-Pacific than Singapore\". It is the first bilateral visit there by a Singapore prime minister since Goh Chok Tong in 1995."
+   ],
+   "geopolitical": "Two middle powers answered a summit week in which the host wrote the declaration by signing their own, and its substance — a nuclear agreement and a supply-chain commitment — reduces dependence on decisions taken in Washington or Beijing.",
+   "socioeconomic": "A concluded nuclear cooperation agreement is the legal precondition for importing Canadian reactor technology or fuel, moving small modular reactors from study to procurement in a country Tan See Leng says will still take half or less of its 2050 energy mix from gas."
+  },
+  {
+   "headline": "A NATIONAL SERVICEMAN WHO FOUGHT FOR UKRAINE IS JAILED FOR THREE AND A HALF YEARS",
+   "breaking": false,
+   "summary": [
+    "Donovan Liaw Wei Heng, 24, was convicted on 17 December by the subordinate military courts of abetting the waging of war against a power at peace with Singapore, under section 125 of the Penal Code, and of desertion under the SAF Act, and jailed three years and six months. The full-time national serviceman left Singapore on 13 September 2022 to join the Ukrainian Armed Forces, failing to report at Nee Soon Camp the next day. He signed a three-year contract as a medic, completed basic training, volunteered for a front-line unit where he took up arms, and was removed after an injury before returning to Singapore, where he was arrested.",
+    "The defence and home affairs ministries said it is an offence for a Singaporean to wage war, or abet or attempt to wage war, against any government in alliance or at peace with Singapore, even overseas, with a maximum penalty of life imprisonment. \"Singaporeans should not participate in foreign armed conflicts that do not involve Singapore, regardless of the cause or motivation,\" they said, warning that involvement could be misconstrued as Singapore taking sides and that returnees may pose a security threat."
+   ],
+   "geopolitical": "The sentence is addressed outward as much as inward: a state whose Ukraine policy is sanctions and law rather than arms has shown it will prosecute a citizen for fighting on the side it agrees with — the only neutrality that survives scrutiny.",
+   "socioeconomic": "For a conscript cohort raised on the same war footage as everyone else, pairing a section 125 conviction with desertion sets the price of leaving mid-service at years rather than months, in a military court before any civilian trial."
+  },
+  {
+   "headline": "NPARKS REVEALS IT HAS CULLED ABOUT 200 MACAQUES A YEAR AND WILL STERILISE MORE",
+   "breaking": false,
+   "summary": [
+    "The National Parks Board said on 17 December that it will sterilise about 80 per cent of the females in identified long-tailed macaque troops in the areas with the most reported conflict with residents, and disclosed for the first time that it culled an average of about 200 macaques a year from 2024 to 2026 — roughly 600 in all. Most were aggressive or repeatedly intrusive, some in poor health or seriously injured. Culling continues to \"address immediate public safety concerns\", since sterilisation works only over a longer horizon.",
+    "Females are sterilised by laparoscopic tubal ligation, removing a section of the fallopian tubes, and trapped males by vasectomy; animals are tattooed for identification. More than 300 have been sterilised since the programme began in 2023. Troops run from eight to 90 animals and the last census, in 2021, estimated nearly 3,000 macaques here; a new count completes in 2027. The species is globally endangered but is not listed as threatened locally in the Singapore Red Data Book, last updated in 2024."
+   ],
+   "geopolitical": "Singapore leads a marine research station network across five ASEAN states, so publishing a cull figure for a globally endangered primate sets the disclosure standard its own neighbours will hold it to.",
+   "socioeconomic": "A five-year-old estimate is a thin basis for either cull or sterilisation targets; the 2027 census will show whether 600 deaths and 300 sterilisations changed anything — the first time the policy can be judged on numbers rather than complaints."
+  }
+ ],
+ "word": {
+  "word": "animadversion",
+  "pos": "noun",
+  "pronunciation": "an-ih-mad-VUR-zhun",
+  "definition": "A critical or censorious remark; formal expression of disapproval or blame, especially one delivered publicly and on the record.",
+  "etymology": "From Latin animadversio, a compound of animus 'mind' and advertere 'to turn towards' — literally a turning of the mind to something. The neutral sense of 'taking notice' narrowed in the sixteenth century to taking notice of a fault, and then to the rebuke itself.",
+  "example": "The 415-5 and 98-1 votes to override the Epstein veto were less a legislative manoeuvre than a collective animadversion, delivered by a party that had absorbed a war and a tariff regime without complaint."
+ }
+}
