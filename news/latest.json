@@ -1,112 +1,112 @@
 {
  "schema": 1,
- "date": "2026-12-18",
- "generatedAt": "2026-12-18T07:30:00+08:00",
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T07:30:00+08:00",
  "coverage": {
-  "from": "2026-12-17T07:00:00+08:00",
-  "to": "2026-12-18T07:00:00+08:00",
-  "label": "Thursday 17 December 2026, 0700 SGT → Friday 18 December 2026, 0700 SGT"
+  "from": "2026-12-18T07:00:00+08:00",
+  "to": "2026-12-19T07:00:00+08:00",
+  "label": "Friday 18 December 2026, 0700 SGT → Saturday 19 December 2026, 0700 SGT"
  },
  "global": [
   {
-   "headline": "CONGRESS OVERRIDES A TRUMP VETO FOR THE FIRST TIME IN HIS SECOND TERM",
+   "headline": "JAPAN BUYS ITS LARGEST REARMAMENT SINCE THE WAR",
    "breaking": true,
    "summary": [
-    "The House voted 415-5 on Thursday and the Senate 98-1 hours later to override President Trump's veto of the bill compelling release of the Jeffrey Epstein files still withheld by the Justice Department — the first override of his second term and the second of the Trump era. Trump vetoed the bill minutes before it would have become law unsigned, near midnight. Five House Republicans voted against the override — Andy Ogles, Tom McClintock, John Rutherford, Clay Higgins and Chuck Edwards — with Tommy Tuberville the lone Senate Republican.",
-    "Speaker Mike Johnson voted to override while calling it a terrible bill with bad intent behind it, saying the House's will governs. Trump said lawmakers \"have the yips, but I don't have the yips because I have nothing to hide\". Within hours survivors of Epstein's abuse filed a class action against Attorney General Todd Blanche seeking a special master to certify redactions and damages for past redaction failures; Blanche said the department was prepared to challenge parts of the new law in court."
+    "Sanae Takaichi's cabinet approved revised versions of all three Japanese security documents on Friday — the National Security Strategy, the National Defense Strategy and the Defense Buildup Program, last written in 2022 — committing about S$525 billion (¥66.3 trillion, roughly US$410 billion) over five years against ¥43 trillion under the expiring plan, a rise of 54 per cent. The 2022 text \"can no longer safeguard Japan's national interests in a rapidly changing world\", the strategy says, and it names China the greatest and most unprecedented strategic challenge to Japanese security.",
+    "The money goes to interceptor drones, AI in command and control and longer-range missiles, and the documents direct an expansion of domestic weapons production so Japan can sustain a prolonged conflict. The three non-nuclear principles survive, but Takaichi said the government will decide by March 2028 whether to acquire a nuclear-powered submarine. August's request for fiscal 2027 alone was a record ¥8.89 trillion, with about 160 line items left blank pending these revisions."
    ],
-   "geopolitical": "Republicans who absorbed the Iran war and the tariffs without defection broke on a transparency bill in the last act of a Congress they are about to lose: Trump's hold on the party has a limit, and it is corruption, not war powers.",
-   "socioeconomic": "The fight moves from Congress to the courts, where a department promising to contest the law and a class action demanding certified redactions will decide how much is published and how long victims wait."
+   "geopolitical": "Japan has stopped describing a threat and started funding an answer: a 54 per cent rise written into a five-year programme is harder for a successor to unwind than any declaration, and it hands Beijing a figure to cite as the militarism it has alleged all year.",
+   "socioeconomic": "The previous ¥43 trillion already strained a government carrying the developed world's heaviest debt, and nothing says who pays the extra ¥23 trillion: the tax rises deferred since 2022 fall due inside the same window as the buildup."
   },
   {
-   "headline": "THE PHILIPPINE SENATE REMOVES ITS VICE-PRESIDENT AND BARS HER FROM OFFICE FOR LIFE",
+   "headline": "THE COUNCIL WINDS UP A FORTY-EIGHT-YEAR MISSION IN LEBANON",
    "breaking": true,
    "summary": [
-    "Sara Duterte was convicted on Thursday and removed as vice-president of the Philippines, 15 senators voting to convict, four to acquit and one abstaining. Only 20 of the Senate's 24 members were present; weeks earlier the chamber ruled conviction required two-thirds of those able to vote, not of all 24. The conviction disqualifies her from public office for life, ending a 2028 candidacy long treated as the Duterte dynasty's succession plan. She was absent for the verdict; her lawyer said she respected it.",
-    "The trial, begun in July, centred on unexplained wealth and undeclared assets and liabilities, and examined her use of her office's intelligence funds and her reticence over Chinese pressure in the South China Sea. She is the fifth Philippine official impeached and only the second whose trial reached a verdict. President Ferdinand Marcos Jr, her estranged running mate of 2022, must nominate a replacement from the legislature. Her father Rodrigo Duterte is on trial at the International Criminal Court; her brother Sebastian is mayor of Davao City."
+    "The Security Council adopted a French-drafted compromise on Friday setting a phased withdrawal of UNIFIL across 2027, two days after an Israeli shell killed Nepalese peacekeepers in the Golan. The mandate itself expires on 31 December. One account puts the vote at 13-0 with China and Russia abstaining. The force of about 7,500 keeps four functions during the drawdown: demining, support to Lebanon's naval forces, reporting to the Council, and liaison between the Lebanese and Israeli militaries.",
+    "A UN spokeswoman said all or nearly all uniformed personnel should be redeployed by mid-2027 and the withdrawal finalised by the end of it, and the Council set 31 March as its deadline for deciding what replaces the mission. Lebanon and France welcomed the text; Lebanon's prime minister said it fell short of what Beirut asked for, which included a call for a permanent ceasefire, and Hezbollah called it dangerous."
    ],
-   "geopolitical": "A vice-president who declined to confront Beijing over the South China Sea has been removed by a chamber that entered that reticence in evidence, handing Marcos both the succession and the argument that the alliance line is the national one.",
-   "socioeconomic": "Lifetime disqualification does not transfer the Duterte vote, concentrated in Mindanao and now carried by a mayor rather than a national office-holder — a durable grievance where dynastic machines, not parties, deliver turnout."
+   "geopolitical": "The only neutral party between two armies on the Blue Line is being removed by agreement rather than failure, leaving the Lebanese army the sole buffer just as Israel's new government asserts it will not leave occupied ground.",
+   "socioeconomic": "South Lebanon loses the largest employer and cash injection it has had since 1978, in a country whose state cannot pay its own salaries, and the Lebanese army must now hold the same ground without UNIFIL's engineering, demining and medical assets."
   },
   {
-   "headline": "BRUSSELS FINES TIKTOK A RECORD SUM AND ORDERS THE INFINITE SCROLL TURNED OFF",
+   "headline": "CONGRESS WRITES ITS FIRST FARM BILL IN EIGHT YEARS",
    "breaking": false,
    "summary": [
-    "The European Commission fined TikTok €1.91 billion (about S$2.6 billion, roughly US$2 billion) on Thursday for failing to mitigate the risks its addictive design poses to users' physical and mental wellbeing, a breach of the Digital Services Act and the largest penalty yet under either the DSA or the Digital Markets Act. The commission said infinite scroll, autoplay, short videos and highly personalised feeds \"reinforce the excessive and compulsive use of its service\", that users can easily watch more than 500 videos a day, and that 15 per cent of minors spend over four hours a day on it.",
-    "TikTok has 189 million users in the European Union. Beyond the fine the commission ordered design changes — disabling features such as infinite scroll, adding screen-time breaks and barring minors at night — with an action plan due by May or periodic penalty payments. Tech commissioner Henna Virkkunen said \"the app functions like a slot machine, that even minors can access 24/7\". ByteDance will appeal, saying the commission disregarded its proposals and wrongly treated time spent as a direct measure of harm."
+    "The Senate passed a five-year farm bill 88-9 on Friday, after the House's 376-43 on 11 December, the first since 2018 and worth about S$1.79 trillion (US$1.4 trillion) over five years; Trump said he intends to sign it. Its central provision delays the cost-sharing that the Republican reconciliation law imposed on states whose food-stamp payment error rates reach 6 per cent — The Hill puts the new start at fiscal 2030, CNN at the end of 2029 — and it extends the Environmental Protection Agency's pesticide safety review deadlines to 2031.",
+    "It also authorises year-round sale of E15, the 15 per cent ethanol blend, which until now needed annual waivers. The hardest fighting was inside the Republican party rather than across it: \"Make America Healthy Again\" campaigners read the pesticide extension as an attempt to outlast their movement, and Senator John Barrasso warned the ethanol provision could raise pump prices, with refinery and storage upgrades still unbuilt."
    ],
-   "geopolitical": "The investigation opened in February 2024 ends with Europe regulating the mechanics of a Chinese-owned feed rather than its ownership — a different instrument from Washington's divest-or-ban, and one any jurisdiction with a design-duty statute can copy.",
-   "socioeconomic": "If the order survives appeal it prices engagement itself: a platform whose revenue tracks session length must build friction into the product in its second-largest market, and every rival running the same loop now has its compliance timetable."
+   "geopolitical": "An eight-year gap in the law that sets American commodity support has been closed in the last weeks of unified Republican control, fixing the terms on which the United States subsidises and exports food into the next administration.",
+   "socioeconomic": "States budgeting for a 2027 start to SNAP cost-sharing now have three or four more years, and the pesticide deadline moving to 2031 defers the regulatory risk that was the chief uncertainty for American agrochemical suppliers."
   },
   {
-   "headline": "MORE PEOPLE LEFT AMERICA THAN ENTERED IT FOR THE FIRST TIME SINCE 1954",
+   "headline": "GERMANY'S UPPER HOUSE OPENS A BAN FILE AND ARMS ITS SPIES",
    "breaking": false,
    "summary": [
-    "Census Bureau estimates released on Thursday show net migration out of the United States of 28,344 people between mid-2025 and mid-2026, the first net loss in 72 years. Population growth fell to 0.15 per cent and 17 states and the District of Columbia lost population outright. Senior research scientist Eric Jensen wrote that the last negative net migration was in 1954, the year of a deportation campaign that pressured more than a million Mexicans and Mexican Americans to leave.",
-    "Homeland Security oversaw nearly a million deportations in the first 18 months of Trump's second term, by an October Migration Policy Institute estimate, and the crackdown also deterred arrivals. Voter anger at enforcement helped Democrats take both chambers last month. Ahead of the 2030 census the administration is seeking to exclude immigrants living in the country illegally from the apportionment count; last week the Justice Department withdrew a Reagan-era Office of Legal Counsel opinion holding that they must be counted."
+    "The Bundesrat voted on Friday to set up a federal-state working group to examine legal options against the AfD, a ban among them, 12 of the 16 states in favour, Bavaria and Saxony-Anhalt against and two abstaining; it reports by 1 November 2027. It was the first session attended by an AfD state premier, Ulrich Siegmund of Saxony-Anhalt, elected on 9 December, who called the motion an attack on democracy. Only the Bundestag, the Bundesrat or the federal government may petition for a ban, and only the Federal Constitutional Court may grant one.",
+    "The chamber then cleared the intelligence overhaul the Bundestag passed 309-190 with 71 abstentions on 13 November. The BND may now act abroad rather than only report, including disabling servers of state-backed hacking groups, and the domestic BfV may under strict conditions covertly enter homes to install surveillance software, alter devices or disable weapons. Both may use AI for bulk analysis and biometric matching, BND metadata retention rises to 13 months, and neither gains police powers. The interior ministry calls it the biggest change to German intelligence law in the Federal Republic's history; critics say it erases the police-intelligence separation and will go to Karlsruhe."
    ],
-   "geopolitical": "A country that absorbed its demographic shortfall through immigration for seven decades has stopped, just as it moves to redraw who counts for representation — making apportionment, not the border, the durable constitutional question.",
-   "socioeconomic": "Immigration offset a falling birth rate, and its reversal lands on the programmes that need working-age taxpayers: Social Security and Medicare face an ageing population without the inflow quietly financing them."
+   "geopolitical": "Germany answered Russian hybrid pressure and its own far right on the same day with the same instrument, and both answers now rest with Karlsruhe — asked to test the surveillance law, perhaps later to ban the party leading several state polls.",
+   "socioeconomic": "A service licensed to break into homes and sabotage foreign servers changes the calculus for anyone hosting German data, and 13-month metadata retention lands on telecoms operators as a cost before any court has tested it."
   },
   {
-   "headline": "THE IRAN WAR'S BILL ARRIVES AS COAL, AT THE HIGHEST LEVEL EVER BURNED",
+   "headline": "THE FIRST TWO-HORMONE OBESITY DRUG CLEARS THE FDA",
    "breaking": false,
    "summary": [
-    "The International Energy Agency reported on Thursday that global coal demand will reach a record 8.9 billion tonnes in 2026, up about 65 million tonnes and the sixth consecutive record, and attributed the rise to the war against Iran. With liquefied natural gas expensive and scarce since Hormuz closed, gas importers have run coal plants harder. The IEA's Shinichi Kihara said that without the conflict, global coal demand would have declined slightly this year.",
-    "India posted the largest increase at 7 per cent, and Germany, Japan and South Korea burned more coal to cut LNG imports; United States demand is expected to fall 8 per cent. The agency's forecast of a slight decline over five years rests on LNG prices returning to pre-war levels by early 2028 — later than the March 2027 Hormuz resumption the IMF assumes. Nothing new came from the strait in window; CENTCOM's last statement stands at 13 December."
+    "Late on Thursday the Food and Drug Administration approved Novo Nordisk's Glemway, developed as CagriSema — the first weight-loss medicine to pair a GLP-1 with an amylin analogue. It combines semaglutide, the active ingredient in Ozempic and Wegovy, with cagrilintide, a long-acting amylin analogue not previously approved in the United States, at up to 2.4mg of each in one weekly self-injection. In the REDEFINE 1 trial it produced mean weight loss of 22.7 per cent at 68 weeks, with about one participant in four losing 30 per cent or more.",
+    "It is approved for adults with obesity, or overweight plus at least one weight-related condition, and replaces nothing: Wegovy and the Wegovy pill stay on sale. Novo set introductory self-pay pricing at about S$191 (US$149) for a first fill of a lower dose and S$383 (US$299) thereafter, matching Eli Lilly's starter Zepbound dose, and expects wide American availability in early January."
    ],
-   "geopolitical": "The war's energy cost is measurable in the one fuel no sanctions regime controls, and is being paid mostly by Asian importers with no part in the conflict — the argument Delhi and Tokyo bring to any talks on reopening the strait.",
-   "socioeconomic": "A single blockade has rewritten the climate arithmetic of the 2020s, and the IEA's recovery case does not begin until 2028 — a year later than the assumption the IMF's forecasts and Singapore's gas planning still rest on."
+   "geopolitical": "Obesity medicine is now a two-company industry split between Denmark and Indiana, and the gap it opens is national as much as clinical: a drug priced for American self-payers at launch reaches the countries carrying the heaviest obesity burdens years later, if at all.",
+   "socioeconomic": "A 22.7 per cent average takes a weekly injection into territory that used to require bariatric surgery, which is why the US$299 refill price matters more than the trial result: the second-generation drugs have launched at a number payers can argue about rather than simply refuse."
+  },
+  {
+   "headline": "THE INCOMING SPEAKER PUTS ENDING THE IRAN WAR IN HIS FIRST HUNDRED HOURS",
+   "breaking": false,
+   "summary": [
+    "On a private caucus call on Friday Hakeem Jeffries, who becomes Speaker when the new Congress convenes on 3 January, set out a 15-point plan split into the first 100 hours, the first month and the first 100 days. The three bills in the first 100 hours would reverse the Republican cuts to Medicaid, repeal Trump's tariffs, and direct the president to end the war against Iran. Later items repeal the food-stamp cuts in full, restore the Affordable Care Act premium tax credits, cap insulin at US$35 (about S$45) a month and ban congressional stock trading.",
+    "Nothing came from the Strait of Hormuz inside the window for a fourth consecutive day. CENTCOM's last statement still stands at 13 December, rejecting the Revolutionary Guard's claim that five tankers had struck mines and saying no ship has hit one in the recognised traffic lanes; the Joint Maritime Information Center counts four tankers struck in the strait since 1 December and treats every mine claim as unconfirmed."
+   ],
+   "geopolitical": "None of the three bills survives a veto, and Jeffries knows it: their function is to force the first recorded House vote on the war since February and put every member on record before the 2028 cycle.",
+   "socioeconomic": "A tariff repeal bill arriving in the same hundred hours that comments close on the Section 301 duties, on 5 January, gives every economy negotiating a lower rate, Singapore included, a reason to wait rather than concede."
   }
  ],
  "singapore": [
   {
-   "headline": "A SINGAPORE-REGISTERED COMPANY SITS AT THE CENTRE OF WASHINGTON'S CHIP FAILURE",
+   "headline": "THE CHIP BLACKLIST REACHES TWO MORE SINGAPORE COMPANIES",
    "breaking": true,
    "summary": [
-    "Commerce Secretary Howard Lutnick told the Senate Banking Committee on Thursday that his department had solid evidence as far back as October 2025 that Alice Huang, then an executive of Singapore-registered Megaspeed, was diverting restricted Nvidia chips to China, and had passed the case to the Justice Department expecting indictments then. Megaspeed was not added to the Entity List until 23 November 2026, after the scandal broke, though Commerce had investigated it since 2024. Lutnick said he still expects Alice Huang and her husband Kang Wei to be indicted \"very soon\"; Attorney General Todd Blanche said during the hearing he knew of no impending indictment.",
-    "His defence — that Nvidia's own 2025 \"no sell\" list was \"identical in effect\" to a government ban — was rejected by Republicans on the committee. Chairman Tim Scott drew the line between an \"internal, non-public, non-enforced corporate policy\" and an enforced ban; Katie Britt noted the internal list did not stop other firms selling; John Kennedy asked how China obtained so many chips, and Lutnick replied \"smuggling happens, okay?\" He blamed Treasury Secretary Scott Bessent and trade representative Jamieson Greer for the delay, and the White House for suspending his affiliate rule. Scott will call both men to testify."
+    "The Bureau of Industry and Security added 47 companies to the Entity List on Friday, a day after Howard Lutnick's Senate testimony, citing a significant risk of diverting advanced computing commodities to end users of concern. Among them are Megaspeed International Indonesia and, registered here, Aolani Cloud Pte Ltd and ZData Cloud Technology Pte, alongside Malaysia's Aolani Cloud Sdn Bhd and ZData Computility. A listing carries a presumption of denial on exports and re-exports. The parent, Megaspeed International, was listed on 23 November, and Senator Chris Van Hollen noted only seven companies had been added in all of 2026 before Friday.",
+    "In Ottawa, PM Lawrence Wong said Singapore has been investigating Megaspeed and related companies and people since February 2025 for potential false declarations on server purchases and other offences, and will continue. \"We take the impact on our reputation seriously, because trust is a major reason why Singapore is successful as an international business and technology hub,\" he said, adding that Singapore will ensure companies here do not abuse their position to circumvent its laws or any other country's. He repeated that the right tariff is zero and said Singapore puts its case to Washington in January; the Americans say relief is possible if it adopts certain measures, which it has yet to see."
    ],
-   "geopolitical": "The export-control regime governing what Singapore's data centres and resellers may buy runs on interagency bargaining rather than enforcement, and the company proving it is registered here — so Washington's next fix will reach Singapore's monitoring, not only its licensing.",
-   "socioeconomic": "Markets read containment rather than escalation: Nvidia closed about 12 per cent higher, its best day since 23 November, the Nasdaq rose 4.16 per cent to 24,423.41 and the S&P 500 3.20 per cent to 7,197.45, technology up roughly 8 per cent over two sessions."
+   "geopolitical": "The export-control perimeter now runs through all three corners of the Singapore-Malaysia-Indonesia cloud triangle rather than one Singapore address, turning the region's shared selling point — cheap, fungible, borderless compute — into the thing Washington regulates.",
+   "socioeconomic": "February 2025 is the figure that matters: 22 months of investigation without a charge, and until there is one, cloud and data-centre operators here are priced by counterparties on American listings rather than Singapore's findings."
   },
   {
-   "headline": "SINGAPORE AND CANADA ALL BUT CLOSE A NUCLEAR AGREEMENT, AND A MISSION OPENS IN OTTAWA",
+   "headline": "SINGAPORE IS NOW THE FIRST PLACE AMERICAN PROFITS GO",
    "breaking": false,
    "summary": [
-    "Prime Minister Lawrence Wong and Mark Carney exchanged a signed Economic Partnership Framework at Parliament Hill on 16 December, covering trade, investment, energy security, emerging technologies, food security and public service links. The Ministry of Foreign Affairs said afterwards that the two countries have substantially concluded negotiations on a nuclear cooperation agreement — the concrete result of the small modular reactor interest that took Singapore agencies to Canada's Darlington project in April. A joint statement committed both to supply chain resilience and to avoiding unjustified trade barriers, noting Canada's role in agricultural and seafood supply and Singapore's in pharmaceuticals.",
-    "Wong also announced Singapore's first resident diplomatic mission in Canada, a High Commission in Ottawa, opening in 2027. \"This is long overdue, perhaps, but good things in life are worth waiting for,\" he said. Representation has run through non-resident High Commissioner Sam Tan, appointed in January 2023, and honorary consuls-general in Vancouver and Toronto. Carney said Canada has \"no greater friend in Asia-Pacific than Singapore\". It is the first bilateral visit there by a Singapore prime minister since Goh Chok Tong in 1995."
+    "Singapore's Finance Ministry and tax practitioners said the billions American multinationals save in tax here do not by themselves prove artificial profit shifting. A list from the US Financial Accountability and Corporate Transparency Coalition is topped by Micron, which broke ground on an advanced wafer fab here this year, then Apple at S$3.46 billion (US$2.7 billion) and Dell at S$801 million (US$626 million); with Visa, Marvell, Mastercard, PayPal, Qualcomm, PepsiCo and IBM the ten total nearly S$14 billion (US$11 billion). The Financial Times reported on 9 December that Singapore has overtaken Ireland and Switzerland as the leading jurisdiction for such savings, at over a third of the total.",
+    "MOF said profits should be taxed where the substantive activity is performed and value created, that Singapore applies the OECD transfer-pricing guidelines and the arm's-length principle, and that IRAS runs risk-based audits and exchanges country-by-country reports. Its domestic top-up tax, in force for financial years from 1 January 2025, collects the difference where a group's effective Singapore rate falls below 15 per cent, and applies to groups with revenue of €750 million (about S$1.03 billion) in two of the preceding four years. NUS's Simon Poh said genuine operations do not automatically justify every dollar booked here; the coalition's Zorka Milin tied the shift to the AI boom."
    ],
-   "geopolitical": "Two middle powers answered a summit week in which the host wrote the declaration by signing their own, and its substance — a nuclear agreement and a supply-chain commitment — reduces dependence on decisions taken in Washington or Beijing.",
-   "socioeconomic": "A concluded nuclear cooperation agreement is the legal precondition for importing Canadian reactor technology or fuel, moving small modular reactors from study to procurement in a country Tan See Leng says will still take half or less of its 2050 energy mix from gas."
+   "geopolitical": "A ranking produced by an American transparency group is the evidence USTR's excess-capacity case feeds on, and it lands three weeks before comments close on a proposed 20 per cent duty premised on Singapore's economic settlement being distortionary.",
+   "socioeconomic": "The top-up tax turned the incentive regime into a transfer from the Treasury's own forgone revenue to a 15 per cent floor it now collects itself, and the practitioners' question — what is paid, not what is disclosed as saved — cannot be answered until the first full year of collections."
   },
   {
-   "headline": "A NATIONAL SERVICEMAN WHO FOUGHT FOR UKRAINE IS JAILED FOR THREE AND A HALF YEARS",
+   "headline": "WONG MAKES THE CHAIR YEAR THE ANSWER TO A NARROWER WORLD",
    "breaking": false,
    "summary": [
-    "Donovan Liaw Wei Heng, 24, was convicted on 17 December by the subordinate military courts of abetting the waging of war against a power at peace with Singapore, under section 125 of the Penal Code, and of desertion under the SAF Act, and jailed three years and six months. The full-time national serviceman left Singapore on 13 September 2022 to join the Ukrainian Armed Forces, failing to report at Nee Soon Camp the next day. He signed a three-year contract as a medic, completed basic training, volunteered for a front-line unit where he took up arms, and was removed after an injury before returning to Singapore, where he was arrested.",
-    "The defence and home affairs ministries said it is an offence for a Singaporean to wage war, or abet or attempt to wage war, against any government in alliance or at peace with Singapore, even overseas, with a maximum penalty of life imprisonment. \"Singaporeans should not participate in foreign armed conflicts that do not involve Singapore, regardless of the cause or motivation,\" they said, warning that involvement could be misconstrued as Singapore taking sides and that returnees may pose a security threat."
+    "Wrapping up Miami and Ottawa, Wong said Singapore should enter 2027 with some confidence, the economy having stayed resilient and its ties with many countries strengthened. Diplomacy, he said, is \"not a luxury\" for a small country but \"essential for us to carve out strategic space\" and to shape its own destiny. As ASEAN chair in 2027 Singapore will push the bloc's internal integration and harder engagement with outside partners; he is confident the ASEAN-Canada free trade agreement will be signed in 2027, and said Singapore and the EU are examining an upgrade after his meeting with Ursula von der Leyen.",
+    "On the nuclear cooperation agreement substantially concluded with Canada, he said Singapore wants to learn from a country that already has a commercially deployed small modular reactor, has signed nuclear pacts with Malaysia, Britain and the United States, and will submit to an International Atomic Energy Agency review in 2027, with no decision taken on deployment. Air Canada drops Singapore-Vancouver, the only non-stop service, in January 2027 citing unmet business targets, after SIA ended its own in 2023."
    ],
-   "geopolitical": "The sentence is addressed outward as much as inward: a state whose Ukraine policy is sanctions and law rather than arms has shown it will prosecute a citizen for fighting on the side it agrees with — the only neutrality that survives scrutiny.",
-   "socioeconomic": "For a conscript cohort raised on the same war footage as everyone else, pairing a section 125 conviction with desertion sets the price of leaving mid-service at years rather than months, in a military court before any civilian trial."
-  },
-  {
-   "headline": "NPARKS REVEALS IT HAS CULLED ABOUT 200 MACAQUES A YEAR AND WILL STERILISE MORE",
-   "breaking": false,
-   "summary": [
-    "The National Parks Board said on 17 December that it will sterilise about 80 per cent of the females in identified long-tailed macaque troops in the areas with the most reported conflict with residents, and disclosed for the first time that it culled an average of about 200 macaques a year from 2024 to 2026 — roughly 600 in all. Most were aggressive or repeatedly intrusive, some in poor health or seriously injured. Culling continues to \"address immediate public safety concerns\", since sterilisation works only over a longer horizon.",
-    "Females are sterilised by laparoscopic tubal ligation, removing a section of the fallopian tubes, and trapped males by vasectomy; animals are tattooed for identification. More than 300 have been sterilised since the programme began in 2023. Troops run from eight to 90 animals and the last census, in 2021, estimated nearly 3,000 macaques here; a new count completes in 2027. The species is globally endangered but is not listed as threatened locally in the Singapore Red Data Book, last updated in 2024."
-   ],
-   "geopolitical": "Singapore leads a marine research station network across five ASEAN states, so publishing a cull figure for a globally endangered primate sets the disclosure standard its own neighbours will hold it to.",
-   "socioeconomic": "A five-year-old estimate is a thin basis for either cull or sterilisation targets; the 2027 census will show whether 600 deaths and 300 sterilisations changed anything — the first time the policy can be judged on numbers rather than complaints."
+   "geopolitical": "Singapore is buying optionality rather than alignment, and the chair year is the vehicle: a middle power that cannot change the terms set in Washington or Beijing can still decide which agreements its region signs, and with whom.",
+   "socioeconomic": "The air-link admission measures the gap between framework and traffic: two governments signed an economic partnership in Ottawa the same week the last non-stop between them was withdrawn for want of demand."
   }
  ],
  "word": {
-  "word": "animadversion",
-  "pos": "noun",
-  "pronunciation": "an-ih-mad-VUR-zhun",
-  "definition": "A critical or censorious remark; formal expression of disapproval or blame, especially one delivered publicly and on the record.",
-  "etymology": "From Latin animadversio, a compound of animus 'mind' and advertere 'to turn towards' — literally a turning of the mind to something. The neutral sense of 'taking notice' narrowed in the sixteenth century to taking notice of a fault, and then to the rebuke itself.",
-  "example": "The 415-5 and 98-1 votes to override the Epstein veto were less a legislative manoeuvre than a collective animadversion, delivered by a party that had absorbed a war and a tariff regime without complaint."
+  "word": "abjure",
+  "pos": "verb",
+  "pronunciation": "ab-JOOR",
+  "definition": "To renounce or repudiate formally and on the record, especially an oath, a claim or a previously held position; to give something up by solemn declaration rather than by quietly abandoning it.",
+  "etymology": "From Latin abiurare, from ab- 'away' and iurare 'to swear', itself from ius, 'law' or 'oath'. English took it in the fifteenth century for a renunciation made under oath — to abjure the realm was to swear to leave England and not return — and the sense of formality has never left it.",
+  "example": "Takaichi committed ¥66.3 trillion to rearmament and named China the greatest challenge to Japanese security without abjuring the three non-nuclear principles, leaving the submarine question to March 2028."
  }
 }
