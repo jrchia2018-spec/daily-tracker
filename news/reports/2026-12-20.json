@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T07:08:00+08:00",
+ "coverage": {
+  "from": "2026-12-19T07:00:00+08:00",
+  "to": "2026-12-20T07:00:00+08:00",
+  "label": "Saturday 19 December 2026, 0700 SGT → Sunday 20 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "RUSSIA'S SHADOW WAR REACHES INSIDE NATO'S OWN WATERS",
+   "breaking": true,
+   "summary": [
+    "President Nicușor Dan said on Friday there was \"no doubt\" Russian drones struck three merchant ships off Romania's coast: the Panama-flagged tanker Oris Sofi, bound for the Ukrainian Danube port of Izmail and previously used to carry grain, the Togo-flagged GMA Sultan and the Cyprus-flagged container ship Queen B II. Two were hit inside Romanian territorial waters, the third about a nautical mile outside. The Oris Sofi caught fire; 13 of its 14 crew were taken to Sulina, and officials still called the captain missing on Saturday morning after Friday reports he had been found injured. Dan cited flight paths and recovered wreckage in placing the launch point in Crimea. NATO jets scrambled on radar warnings and the Romanian air force downed a drone of unknown origin. Reuters counts 18 ships hit off Romania and Bulgaria since October.",
+    "The New York Times reported on Saturday that US intelligence assesses Russia's GRU deliberately sabotaged the Prva Iskra explosives plant at Barič, where blasts shortly after 3am on 12 December killed at least 14, citing US and allied intelligence officials. Serbia has announced no cause and declined to comment; the plant was due to ship 16 tonnes of explosives to a Czech firm supplying Ukraine. Poland's special services coordinator Tomasz Siemoniak said phone forensics on five Ukrainians aged 17 to 21 showed GRU-linked handlers recruited them over Telegram and paid US$200 to US$500 in cryptocurrency per piece of graffiti praising the wartime Ukrainian Insurgent Army, with arson and assault also offered. Of more than 50 Russia-linked sabotage cases in Poland, he said, nearly all used cheap disposable agents."
+   ],
+   "geopolitical": "Moscow is striking shipping inside a member state's territorial sea and the alliance is answering with scrambled jets rather than Article 4, which prices the next attack cheaply. Attribution is no longer the obstacle — Bucharest names Crimea, Washington the GRU, Warsaw the handlers — and the gap between naming and answering is the finding.",
+   "socioeconomic": "Eighteen hulls in under three months on the Danube approaches will move war-risk premiums on Ukraine's last working grain corridor faster than owners can re-route, and the cost lands on Ukrainian export earnings, not Russian ones."
+  },
+  {
+   "headline": "WASHINGTON STARTS GUARDING ITS CABINET AGAINST A CHEMICAL ATTACK",
+   "breaking": true,
+   "summary": [
+    "Intelligence reporting that Iran was weighing chemical, biological or dirty-bomb attacks on senior officials in Washington was judged credible enough to enter the President's Daily Brief, CNN reported, drawing on American and Israeli material. There is no specific plot, the FBI doubts the near-term feasibility, and some officials think the danger overstated. Defence officials still held briefings with the FBI and Secret Service and pressed for arrests of suspected Iran-linked individuals; Treasury Secretary Scott Bessent, already moved into military housing, Secretary of State Marco Rubio and Joint Chiefs chairman Dan Caine all had protection raised. The warnings follow a failed Iranian plot against US bombers in England.",
+    "In Tehran, an interior ministry official told a televised briefing that 497 smuggled weapons had been seized over the past month and that the intelligence ministry had broken up four armed separatist cells and arrested 27 people in West Azerbaijan, displaying rifles, pistols and explosive components said to carry a foreign fingerprint, without documentary evidence of American direction. Trump said he needs Congress to pass a defence bill to finish the war; the stopgap signed to 19 March carries no Iran provision. Maritime security sources put at least eight tankers hit in the 24 hours to 17 December, the most in a single day of the war; the IRGC Navy again blamed mines on unauthorised routes, and CENTCOM repeated that all primary transit routes were cleared earlier this year and remain clear — a formula denying mines, not attacks."
+   ],
+   "geopolitical": "A government that opened this war with decapitation strikes is hardening its own cabinet against unconventional weapons at home — the clearest measure yet that Tehran's retaliation has moved from the Gulf to the capital.",
+   "socioeconomic": "Eight tankers in a day against a CENTCOM statement that only rules out mines leaves underwriters pricing a strait where neither side's account of what is sinking ships can be relied on, which keeps hulls out whatever the clearance claims."
+  },
+  {
+   "headline": "THE HOUTHIS ORDER SHIPPING OUT OF SAUDI ARABIA'S RED SEA PORTS",
+   "breaking": true,
+   "summary": [
+    "Houthi military spokesman Yahya Saree declared all Saudi Red Sea ports targets on Saturday and urged shipping companies to evacuate their vessels immediately, hours after a Saudi-led coalition struck storage facilities at the Houthi-held port of Ras Isa in western Yemen. The coalition said it had acted against three vessels carrying supplies to the port without permits and outside the UN inspection mechanism, giving no further detail about them. Earlier the same day the Houthis said they had hit three power stations in Saudi Arabia's Jazan region, and they put the toll from Saudi strikes on Sanaa at ten, which the coalition has not acknowledged.",
+    "It is the sharpest exchange since the Houthis took ground along Yemen's Red Sea coast in September and began moving toward the Bab el-Mandeb strait, and follows their 7 December drone strikes on Riyadh towers and the 13 December Saada prison strike attributed to Saudi Arabia."
+   ],
+   "geopolitical": "With Hormuz shut, Saudi Arabia's Red Sea coast is the route around it — and an evacuation order aimed at those ports puts Riyadh's workaround under the same threat as the chokepoint it was meant to bypass, which is why the war's second front now matters more than its casualty figures.",
+   "socioeconomic": "A credible threat to Yanbu and Jazan does not have to be executed to work: owners who cannot insure a Red Sea call will take the Cape, adding weeks to Europe-Asia voyages already lengthened by Hormuz."
+  },
+  {
+   "headline": "SIX BILLION DOLLARS OF ARMS CLEAR CONGRESS BEFORE THE DEMOCRATS DO",
+   "breaking": false,
+   "summary": [
+    "The State Department notified Congress on Friday of 13 arms cases to four countries worth US$7.75 billion, about US$6 billion of it offensive weapons for Israel, overriding holds that Senator Jeanne Shaheen and Representative Gregory Meeks — the ranking Democrats on the two committees that oversee foreign arms sales — had kept on a US$2.8 billion heavy-bomb package since September. Shaheen condemned the decision to disregard the concerns she had raised, Meeks said he was outraged at the bypass, and Hakeem Jeffries called the sale unacceptable and said it violates guardrails meant to protect Palestinian civilians. A State Department spokesman said the purchases restock Israeli stockpiles after years of operations and called the commitment to Israel's security ironclad and unwavering.",
+    "Under the Arms Export Control Act, Congress has 15 calendar days to pass legislation blocking most such sales, and the clock runs through recess — so the window closes just before Democrats take control of both chambers in January. The notification landed days before a planned Trump meeting with Prime Minister Gadi Eisenkot, and Democrats have not said whether they will attempt blocking legislation."
+   ],
+   "geopolitical": "The hold on a major sale is an informal courtesy, not a statute, and once an administration shows it will simply publish the notification anyway the courtesy is gone for every future sale — a change to how American arms are governed that outlasts this particular shipment.",
+   "socioeconomic": "Timing the 15-day clock through a recess turns a procedural calendar into the substance of the decision, leaving the incoming majority to inherit a delivered sale rather than a pending one."
+  },
+  {
+   "headline": "AMERICA REVOKES REFUGEE STATUS FOR AN ENTIRE NATIONALITY",
+   "breaking": false,
+   "summary": [
+    "The State Department said on Friday it had set removal proceedings in motion against Somali nationals admitted to the United States as refugees who never obtained permanent residency, a group the White House fact sheet puts at more than 4,440 people. It cited a persistent terrorist threat emanating from Somali territory, said Somali nationals cannot be properly screened or vetted, and argued that Somali refugees disproportionately draw federal welfare.",
+    "No enforcement timetable was given and the department did not say how removals would be carried out. The administration has separately suspended green-card processing for refugees, leaving many of those affected with applications frozen rather than refused. The move follows the Minnesota benefits-fraud controversy, and the administration has not publicly established that those affected individually engaged in crime, terrorism or fraud."
+   ],
+   "geopolitical": "Terminating protection by nationality rather than by case is the step that matters: it treats refugee status as revocable in bulk on a country assessment, which is a template any future administration can apply to any origin country it names.",
+   "socioeconomic": "Minnesota holds the largest Somali community in the country, much of it in work and long settled, and a group of this size facing proceedings without a timetable freezes employment, tenancy and schooling decisions long before any hearing."
+  },
+  {
+   "headline": "CHINA FINDS ITS FIRST MERS CASES IN ELEVEN YEARS",
+   "breaking": false,
+   "summary": [
+    "Health officials in Urumqi, Xinjiang, confirmed three cases of Middle East respiratory syndrome on 17 December, China's first since 2015, in patients whose pneumonia was picked up from 30 November. A 79-year-old woman with underlying conditions died; a 54-year-old man has recovered clinically and an 83-year-old woman has improved. No further cases or symptoms were found among close contacts, and the national disease control administration has not said whether the infections originated overseas.",
+    "The World Health Organization counts 2,646 laboratory-confirmed cases and 966 deaths worldwide from 2012 to the end of November 2026, a reported case fatality rate of 36.5 per cent. There is no licensed vaccine and no specific treatment; the virus ordinarily reaches people from camels, and the 2015 South Korean outbreak that killed 38 spread almost entirely inside hospitals."
+   ],
+   "geopolitical": "Three cases with no onward transmission is not an outbreak, but where it surfaced and how fast Beijing says so is the test — a coronavirus with a 36.5 per cent reported fatality rate appearing in a city of four million is the scenario every post-2020 reporting rule was written for.",
+   "socioeconomic": "MERS is contained in hospitals or lost there: in Korea a single undiagnosed admission produced 186 cases, so this cluster's cost will be set by Urumqi's infection control, not the camel trade."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "SINGAPORE'S FIRST F-35B COMES OFF THE LINE IN TEXAS",
+   "breaking": false,
+   "summary": [
+    "The Republic of Singapore Air Force rolled out its first F-35B at Lockheed Martin's Fort Worth plant on 18 December US time, 19 December in Singapore, with Chief of Air Force Major-General Kelvin Fan presiding — 462 days after Defence Minister Chan Chun Sing signed the wing of the same aircraft during assembly on 12 September 2025. It is the first of 20 jets — 12 F-35Bs and eight F-35As — under a programme reported at about S$5.1 billion (US$4 billion).",
+    "Aircrew training begins in 2027 at Ebbing Air National Guard Base in Arkansas, where the first Singaporean pilots will be taught by US Air Force instructors. MINDEF announced no date for formal delivery of the aircraft, which has still to fly and be handed over. The F-16s it replaces retire progressively from the mid-2030s."
+   ],
+   "geopolitical": "The B variant is the point: short take-off and vertical landing is what a country with no strategic depth and a handful of runways buys when it assumes its airbases are targeted in the first hour, and the training base in Arkansas ties the capability to continued American access for a decade.",
+   "socioeconomic": "A mid-2030s F-16 retirement commits successor governments to the sustainment bill, not just the purchase price, and locks the air force's industrial dependencies to one supplier."
+  },
+  {
+   "headline": "SINGAPORE STARTS FORECASTING ITS OWN EPIDEMICS",
+   "breaking": false,
+   "summary": [
+    "The Communicable Diseases Agency's Disease Forecasting Hub now issues weekly projections of COVID-19 and influenza activity up to four weeks ahead, built from an ensemble of six models — three deep-learning, one epidemiological and two time-series foundation models — fed on case numbers, test positivity and hospital admissions. The hub forecasts selected diseases and is not designed to detect new pathogens or emerging threats, and the agency reads its projections alongside other surveillance rather than in place of it.",
+    "COVID-19 forecasting came first, with influenza added in recent years. The agency says community influenza activity has risen in recent weeks, and the hub's output is meant to tell hospitals and the public when a wave is likely to peak or subside."
+   ],
+   "geopolitical": "A four-week national forecast is of limited use if neighbours cannot produce one, and the MERS cluster confirmed in Urumqi this week is exactly the class of event the hub explicitly does not cover — which is the argument for making this an ASEAN capability in the chair year rather than a Singaporean one.",
+   "socioeconomic": "Four weeks is roughly the lead time a hospital needs to move staff rosters and elective surgery, so the value is measured in beds held open rather than in infections avoided."
+  },
+  {
+   "headline": "THE BREACH WAVE REACHES BANK BALANCES",
+   "breaking": false,
+   "summary": [
+    "Seedly found unauthorised access to user data on 15 December and contained it the same day, exposing names, email addresses and phone numbers and, for some users, bank account details and transaction records drawn from its discontinued expense-tracking feature. It says there is no evidence passwords were taken. It has notified the Personal Data Protection Commission, which is seeking further information, and the Cyber Security Agency has sent remediation advice; the number of users affected has not been disclosed.",
+    "MoneyMax told the Singapore Exchange on 18 December that it detected unauthorised access to some servers on 16 December, isolated them and changed access codes, and is still assessing whether personal data was taken, with no material business impact so far. Beyond The Vines was alerted on 11 December by its loyalty-programme provider Yotpo — the same vendor behind the Robinsons disclosure last week — that email addresses and, where held, names, phone numbers and order details were exposed, with its own systems uncompromised."
+   ],
+   "geopolitical": "Two of the three were breached through a vendor, not their own systems, and Malaysian banks this week capped some digital payments at about S$3,100 (US$2,400) over cyber-threat concerns: the regional pattern is intermediaries, and no national regime reaches a loyalty platform in another jurisdiction.",
+   "socioeconomic": "Seedly is the first of this wave to leak balances and transactions rather than contact details, which is the data that makes a convincing impersonation of a bank — and the users most exposed are the ones who trusted an aggregator with read access years ago and then stopped using it."
+  }
+ ],
+ "word": {
+  "word": "maskirovka",
+  "pos": "noun",
+  "pronunciation": "mas-kee-ROV-ka",
+  "definition": "The whole apparatus of military deception — concealment, disinformation, denial and decoys — treated not as a trick in one operation but as standing doctrine across a campaign, so that the adversary's picture of events is itself a weapon.",
+  "etymology": "Russian маскировка, from maskirovat', 'to mask or disguise', borrowed from the French masquer. Formalised in Soviet staff doctrine between the wars and taught as a discipline in its own right, it entered English through Cold War analysis of Red Army planning, keeping an institutional sense the French verb never had.",
+  "example": "Bucharest traced drone wreckage back to Crimea, Washington named the GRU behind the Barič blasts and Warsaw priced the graffiti handlers at US$500 a wall — three capitals stripping the maskirovka off the same campaign in a single day, and none of them answering it."
+ }
+}
