@@ -200,6 +200,31 @@ function migrate(s) {
     changed = true;
   }
 
+  // Sick again Sat 19–Sun 20 Dec 2026 (see hm-plan.js), on the days their
+  // planner held the week's hard run (Sat night) and long run (Sun morning).
+  // Both are dropped, and Tue 22's hard run becomes the comeback week's first
+  // easy run. Same care as above: only a slot still holding exactly that
+  // session, with nothing logged that day. A friend on the copy of the plan
+  // gets the same comeback-week text, so their Tue 22 follows too; the
+  // dropped weekend was the owner's alone.
+  if (!s.migrations.sickDec2026) {
+    const ranOn = key => (s.runs || []).some(r => r.date === key);
+    if (s.owner && s.plan) {
+      const take = (key, slot, kind) => {
+        if (s.plan[key]?.[slot] !== kind || ranOn(key)) return;
+        delete s.plan[key][slot];
+        if (!Object.keys(s.plan[key]).length) delete s.plan[key];
+      };
+      take('2026-12-19', 'night', 'run-hard');
+      take('2026-12-20', 'am', 'run-long');
+    }
+    if ((s.owner || (s.hmOptIn && !s.customPlan)) && s.plan?.['2026-12-22']?.am === 'run-hard' && !ranOn('2026-12-22')) {
+      s.plan['2026-12-22'].am = 'run-easy';
+    }
+    s.migrations.sickDec2026 = true;
+    changed = true;
+  }
+
   // No off weeks before January after all (14 Nov 2026, see hm-plan.js). The
   // weeks of 23 Nov and 14 Dec were off, so the planner holds nothing there:
   // their sessions go in, on days still empty. The weeks after them were

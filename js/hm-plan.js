@@ -51,6 +51,16 @@
 // read on threshold effort before the 10k trial), the easy run is 5 km and the
 // long run 12 km, not 16. Monday's pull + lower block had already happened,
 // so it stays as it was. Text only: the same kinds of session.
+// 20 Dec 2026: the owner was sick Sat 19–Sun 20 Dec, the days their planner
+// had moved that week's threshold and long run to. Both are dropped, not made
+// up, and marked with drop() so they show as dropped instead of waiting to be
+// placed. At the owner's yes, the week of 21 Dec becomes a comeback week like 9
+// Nov's: Tuesday's 6×800 becomes 5 km easy (once symptom-free), lower block 2
+// sets, 6 km easy with strides only if they feel normal (so the app doesn't
+// assume them), 12 km long, not 14 — 23 km. The 29 Dec 10k trial stays if
+// those runs feel normal, else it swaps with that Thursday's easy run. The
+// sickDec2026 migration in store.js clears the two missed slots and turns
+// Tue 22's planned hard run into an easy one.
 //
 // The owner's, plus any friend who switches on a copy. A friend can instead
 // load a plan of their own from a file: that lives only on their phone (see
@@ -116,6 +126,11 @@ const tue = (text, kind = 'run-hard') => S(1, 'am', kind, text);
 const thu = text => S(3, 'am', 'run-easy', text);
 const fri = text => S(4, 'am', 'run-easy', text);
 const sat = (text, kind = 'run-long') => S(5, 'am', kind, text);
+// A session dropped after the fact (sick, 20 Dec 2026): kept as the record of
+// what was planned, but it no longer counts toward the week, takes a planner
+// slot, or waits under "Not in your planner yet". Missed sessions are never
+// made up, so it simply shows as dropped.
+const drop = s => ({ ...s, dropped: true });
 
 const PEAK_FOOD = 'Biggest training weeks: don\'t cut food. Extra carbs around Tuesday and Saturday.';
 const TT_NOTE = 'Early, before the heat; a flat route or the treadmill at 1%. Put the time and average HR in the run notes: the paces get reset from them.';
@@ -137,11 +152,11 @@ const HM_WEEKS = [
     sessions: [push(), tue(`5k TIME TRIAL (moved from 24 Nov): 2 km easy + 4 strides, then 5 km all-out at even pace (first km no faster than the rest), 1 km easy — 8 km. ${TT_NOTE}`), lower(3), thu('7 km easy + 6 strides (20 s relaxed-fast, 60–90 s walk)'), sat('12 km easy')] },
   { mon: '2026-12-07', phase: 'Build', note: 'This was the lighter week. It\'s a build week now (your call, 6 Dec): the weeks before came in well under plan, so there\'s little to recover from, and it makes the step up to 32 km next week smaller. The easy run is part of the build, so run it rather than swapping it.',
     sessions: [push(), tue('25 min tempo @ 4:50–4:55 — 8 km'), lower(3), thu('7 km easy + 6 strides (20 s relaxed-fast, 60–90 s walk)'), sat('14 km easy')] },
-  { mon: '2026-12-14', phase: 'Lighter week', note: 'Lighter on purpose (your call, 16 Dec): a week of heavy load-bearing training, so running drops from 32 km to about 24. Two 10-min blocks instead of three, and a 12 km long run instead of 16. Legs heavy from training on the hard-session day? Run it as 5 km easy instead. Don\'t add to this week.',
-    sessions: [push(), tue('2×10 min @ 4:50, 2 min jog — 7 km. Run the 10 min by effort: comfortably hard, heart rate settling around 175–185; ease off if it climbs past ~185. Outdoors in the heat that is usually 5:00–5:10; on the treadmill at 1%, 4:50 is fine.'), lower(3), thu('5 km easy'), sat('12 km easy — practise a gel')] },
-  { mon: '2026-12-21', phase: 'Build', note: 'The long run eases this week so the legs are fresh for Tuesday\'s 10k trial.',
-    sessions: [push(), tue('6×800m @ 4:30, 2 min jog — 8 km'), lower(3), thu('7 km easy + 6 strides'), sat('14 km easy — practise a gel')] },
-  { mon: '2026-12-28', phase: 'Build', sessions: [push(), tue(`10k TIME TRIAL: 2 km easy + 4 strides, then 10 km at even effort, 1 km easy — 13 km. ${TT_NOTE}`), lower(3), thu('7 km easy'), sat('12 km easy — practise a gel')] },
+  { mon: '2026-12-14', phase: 'Lighter week', note: 'Lighter on purpose (your call, 16 Dec): a week of heavy load-bearing training, so running drops from 32 km to about 24. Two 10-min blocks instead of three, and a 12 km long run instead of 16. Legs heavy from training on the hard-session day? Run it as 5 km easy instead. Don\'t add to this week. Sick Sat 19–Sun 20 Dec: the weekend\'s hard run and long run are dropped, not made up.',
+    sessions: [push(), drop(tue('2×10 min @ 4:50, 2 min jog — 7 km. Run the 10 min by effort: comfortably hard, heart rate settling around 175–185; ease off if it climbs past ~185. Outdoors in the heat that is usually 5:00–5:10; on the treadmill at 1%, 4:50 is fine.')), lower(3), thu('5 km easy'), drop(sat('12 km easy — practise a gel'))] },
+  { mon: '2026-12-21', phase: 'Comeback', note: 'Back from being sick (Sat 19–Sun 20 Dec): everything this week is easy, and the 800s are dropped. Run only once you\'ve had a full day without symptoms (48 h after any fever); if Tuesday is too soon, skip it rather than moving it. Strides on Thursday only if you feel completely normal (add them with + Strides). Gym the same: back once you feel normal.',
+    sessions: [push(), tue('5 km easy — only after a full day without symptoms; otherwise rest', 'run-easy'), lower(2), thu('6 km easy'), sat('12 km easy — practise a gel')] },
+  { mon: '2026-12-28', phase: 'Build', note: 'Run the 10k trial only if last week\'s comeback runs felt normal. If they didn\'t, swap it with Thursday\'s easy run: the trial on Thursday, 7 km easy on Tuesday.', sessions: [push(), tue(`10k TIME TRIAL: 2 km easy + 4 strides, then 10 km at even effort, 1 km easy — 13 km. ${TT_NOTE}`), lower(3), thu('7 km easy'), sat('12 km easy — practise a gel')] },
   { mon: '2027-01-04', phase: 'Off', sessions: [], note: JAN },
   { mon: '2027-01-11', phase: 'Off', sessions: [], note: JAN },
   { mon: '2027-01-18', phase: 'Off', sessions: [], note: JAN },
@@ -175,7 +190,7 @@ function addDaysKey(key, n) {
 
 // Every session with its date, for filling the planner.
 export function hmSessions(weeks) {
-  return weeks.flatMap((w, i) => w.sessions.map(s => ({ ...s, date: addDaysKey(w.mon, s.day), week: i })));
+  return weeks.flatMap((w, i) => w.sessions.filter(s => !s.dropped).map(s => ({ ...s, date: addDaysKey(w.mon, s.day), week: i })));
 }
 
 // The plan week containing a date (any day Mon–Sun), with its 1-based number.
@@ -190,6 +205,6 @@ export function hmWeekOf(key, weeks) {
 // What the week asks for — the planner's weekly target while the plan runs.
 export function hmTargets(week) {
   let gym = 0, run = 0;
-  for (const s of week.sessions) { if (s.kind.startsWith('run')) run++; else gym++; }
+  for (const s of week.sessions) { if (s.dropped) continue; if (s.kind.startsWith('run')) run++; else gym++; }
   return { gym, run };
 }

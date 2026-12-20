@@ -651,7 +651,7 @@ function hmTextFor(key, slotId) {
   for (const k of weekKeys(parseKey(key))) {
     for (const s of PLAN_SLOTS) if (planFor(k)[s.id] === kind) planned.push(`${k}|${s.id}`);
   }
-  const written = week.sessions.filter(s => s.kind === kind).sort((a, b) => a.day - b.day);
+  const written = week.sessions.filter(s => s.kind === kind && !s.dropped).sort((a, b) => a.day - b.day);
   return written[planned.indexOf(`${key}|${slotId}`)]?.text || null;
 }
 
@@ -1876,7 +1876,7 @@ function hmKmLine(hm, week, today) {
   }
   if (!planned && !logged) return '';
   const short = r1(planned - logged);
-  const whole = hm.sessions.reduce((t, s) => t + (hmSessionKm(s.text) || 0), 0);
+  const whole = hm.sessions.reduce((t, s) => t + (s.dropped ? 0 : hmSessionKm(s.text) || 0), 0);
   const word = short > 0 ? `${short} km short` : short < 0 ? `${-short} km ahead` : 'On track';
   return `
     <p class="small" style="margin:8px 0 0">📏 <b style="color:${short > 0 ? 'var(--orange)' : 'var(--green)'}">${word}</b>
@@ -1940,10 +1940,13 @@ function hmPlanCard(hm, week, today) {
       if (kind) planned.push({ k, kind, text: hmTextFor(k, s.id), status: planSlotStatus(k, s.id) });
     }
   }
-  // Plan sessions with no planned slot of their kind left to land on.
+  // Plan sessions with no planned slot of their kind left to land on. Ones
+  // dropped after the fact (sick) are listed apart: nothing to place.
+  const live = hm.sessions.filter(s => !s.dropped);
+  const dropped = hm.sessions.filter(s => s.dropped).sort((a, b) => a.day - b.day);
   const unplanned = [];
-  for (const kind of new Set(hm.sessions.map(s => s.kind))) {
-    const written = hm.sessions.filter(s => s.kind === kind).sort((a, b) => a.day - b.day);
+  for (const kind of new Set(live.map(s => s.kind))) {
+    const written = live.filter(s => s.kind === kind).sort((a, b) => a.day - b.day);
     unplanned.push(...written.slice(planned.filter(p => p.kind === kind).length));
   }
   const mark = st => (st === 'done' ? ' <span style="color:var(--green)">✓</span>' : st === 'missed' ? ' <span style="color:var(--orange)">!</span>' : '');
@@ -1964,7 +1967,14 @@ function hmPlanCard(hm, week, today) {
         <span class="small muted" style="min-width:34px">—</span>
         <span class="small muted" style="flex:1">${icon(s.kind)} ${esc(s.text)}</span>
       </div>`).join('')}` : ''}
-    ${!planned.length && !unplanned.length ? '<p class="small muted" style="margin:0">Nothing planned this week.</p>' : ''}
+    ${dropped.length ? `
+      <p class="small muted" style="margin:10px 0 2px">Dropped, not made up:</p>
+      ${dropped.map(s => `
+      <div class="item" style="align-items:flex-start;padding:6px 0">
+        <span class="small muted" style="min-width:34px">—</span>
+        <span class="small muted" style="flex:1;text-decoration:line-through">${icon(s.kind)} ${esc(s.text)}</span>
+      </div>`).join('')}` : ''}
+    ${!planned.length && !unplanned.length && !dropped.length ? '<p class="small muted" style="margin:0">Nothing planned this week.</p>' : ''}
     ${reference}
     ${stopLink}
   </div>`;
