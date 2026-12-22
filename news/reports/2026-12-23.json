@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T07:35:00+08:00",
+ "coverage": {
+  "from": "2026-12-22T07:00:00+08:00",
+  "to": "2026-12-23T07:00:00+08:00",
+  "label": "Tuesday 22 December 2026, 0700 SGT → Wednesday 23 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "AN AMERICAN DRONE KILLS FOUR ON AN IRAQI HIGHWAY AND TEHRAN PROMISES A PAINFUL REVENGE",
+   "breaking": true,
+   "summary": [
+    "A drone struck a vehicle on the Baghdad-Basra highway in southern Iraq on Monday, killing four by the interior ministry's count. Iran's foreign ministry and Kataib Hezbollah said three Iranians and one Iraqi died, Press TV putting the Iraqi as a senior Kataib Hezbollah commander and regional officials telling Reuters the other three were Revolutionary Guard members. Washington has claimed nothing, the Washington Post and Axios reported US forces were responsible, and Central Command declined to comment. Prime Minister Ali al-Zaidi met Steven Fagin, the most senior American diplomat in Iraq, to say he would not tolerate any violation of Iraq's sovereignty or the targeting of its citizens.",
+    "Iran's foreign ministry said it will use \"all available means and resources\" against aggression by the United States and its accomplices, and security council secretary Mohsen Rezaei said \"a painful revenge awaits them\". Kuwait reported intercepting Iranian drones and missiles early Tuesday. An Iraqi official said the strike had undermined Baghdad just as it moved against the militias, days after factions resisted an order to dismantle three Popular Mobilisation Forces brigades tied to the group. Gadi Eisenkot landed in Florida the same day for his first meeting with Trump, closed to the press, where an official in his office said he would argue that Iran's government cannot be toppled from the air."
+   ],
+   "geopolitical": "If the reporting holds this is the first American strike inside Iraq in months, taken without Baghdad's knowledge against a government that has been spending its own authority disarming the same militias. Al-Zaidi must now answer for a killing he did not sanction and cannot punish, which is exactly the position the armed factions need him in.",
+   "socioeconomic": "Kuwait's interception puts a fourth Gulf state back under air-defence alert in a week, and insurers price Gulf aviation and port risk off such events rather than off the strait alone — including on the southern export route Iraq's whole budget rests on."
+  },
+  {
+   "headline": "MOSCOW CONFIRMS THE WAR'S FIRST CHRISTMAS TRUCE WHILE BOTH SIDES SHOOT AT BRIDGES",
+   "breaking": true,
+   "summary": [
+    "Dmitry Peskov said on Tuesday that Russia confirms the Christmas and New Year ceasefire and that the weekend strikes on the Crimean Bridge change nothing. The defence ministry set out three 48-hour pauses — 24-26 December, 31 December to 2 January and 6-8 January for Orthodox Christmas — against the nine continuous days Kyiv proposed, and Peskov said the Black Sea is covered provided Ukraine mounts no strikes there. A Ukrainian Joint Forces spokesman said there is no sign of Russian troops preparing for any pause.",
+    "A three-hour bombardment of Zaporizhzhia, a city of 700,000 before the war, killed at least six and injured nine, a child among them; Zelensky said Russia means to take out every bridge and split it in two. Ballistic missiles hit Kyiv the same day, injuring at least five and disrupting power, heating and water, with Mayor Vitali Klitschko reporting several infrastructure sites struck. Ukraine hit the Kerch bridge for the second time in three days with its Flamingo cruise missile, and Zelensky said a Ukrainian-made FP-7 ballistic missile had struck a Russian target successfully for the first time, reportedly in occupied Kherson."
+   ],
+   "geopolitical": "A truce announced by one side's defence ministry in 48-hour instalments, with a Black Sea carve-out conditional on the other side's restraint, is a schedule rather than an agreement — and it leaves Moscow the sole authority to declare it broken.",
+   "socioeconomic": "Zaporizhzhia's bridges and Kyiv's heat and water are the real targets of this fortnight, which makes the pauses a repair window as much as a gesture; whether crews can restore supply to two cities inside 48 hours is the test the schedule sets."
+  },
+  {
+   "headline": "DRONES, NOT SABOTEURS: TWENTY DEAD AT THE PLANT THAT MADE EUROPE'S TNT",
+   "breaking": true,
+   "summary": [
+    "Caretaker interior minister Ivica Dacic said the toll from the 12 December explosions at the Prva Iskra explosives plant in Baric rose from 16 to 20 after one of the injured died and forensic authorities confirmed three further deaths; more than 1,700 were injured. The New York Times reported that Western intelligence believes armed drones ignited the plant on Russian orders, American and allied agencies attributing the attack to the GRU as part of Moscow's sabotage campaign in Europe — an anonymous-source assessment, not an official finding.",
+    "Peskov called the accusations \"completely baseless\" and a Russian minister called them an information campaign against Russian-Serbian relations. Serbia's caretaker leadership has still named no cause and has not ruled out sabotage; the European investigators it asked for at the weekend arrived on Monday. The plant was one of the last large producers of TNT and other high explosives left in Europe and was due to ship 16 tonnes to a Czech supplier of Ukraine."
+   ],
+   "geopolitical": "Drones move the campaign from deniable arson by hired locals to a military strike on a European state, and on one that has refused to sanction Moscow. Belgrade's silence is the point: naming Russia would cost it the relationship its energy supply rests on, so the attribution comes from capitals with nothing to lose by making it.",
+   "socioeconomic": "Europe's shell programmes are short of explosive fill rather than casings, so losing one of the continent's few high-explosive plants tightens that bottleneck directly — in a town with no other large employer."
+  },
+  {
+   "headline": "CHINA, EUROPE AND JAPAN OBJECT AS NVIDIA PARTS TURN UP INSIDE IRANIAN DRONES",
+   "breaking": false,
+   "summary": [
+    "Beijing's commerce ministry called the chip export legislation now on Trump's desk \"egregious\" and warned of unspecified countermeasures. Ursula von der Leyen urged both sides to find common ground before enforcement, a Commission spokesman promising \"necessary steps\"; the bloc's objection is the MATCH Act's demand that allies align their chipmaking-equipment controls with Washington's. Japan's trade minister said the measures could undermine other nations' right to set their own export controls. Semiconductor shares fell worldwide, and Trump has still not said whether he will sign.",
+    "The same day the New York Times reported that American intelligence had found Nvidia Jetson modules — the Orin and Thor lines, introduced in 2022 and 2025 — inside Iranian drones used against US forces and allies, after examining aircraft recovered partly intact when they failed to detonate, and traced them to intermediaries routing the parts through South-east Asia and China. Nvidia said it opposes use of its products by any adverse military and sold the chips in compliance with export rules; how they reached the drones is unexplained."
+   ],
+   "geopolitical": "The drone finding is the strongest public evidence yet for the law the three objectors are protesting, and it moves the argument from hypothetical diversion to American components in weapons that have killed Americans — the one framing that survives a change of Congress.",
+   "socioeconomic": "The MATCH Act's cost falls on allies rather than China: Japanese and Dutch equipment makers would have to match a list drawn in Washington on 60 days' notice, with loss of the American market the penalty for refusing. That is why the sell-off hit suppliers and not only Nvidia."
+  },
+  {
+   "headline": "THE WHOLE ROCKET COMES BACK: BOTH STARSHIP STAGES CAUGHT IN ONE FLIGHT",
+   "breaking": false,
+   "summary": [
+    "Starship Flight 16 launched from Texas on Tuesday, a day after Sunday's attempt was called off over propellant leaks at the pad. The Super Heavy booster was caught by the launch tower's arms after separation, and the upper stage was caught by the same arms on its return from orbit — the first time both stages of an orbital rocket have been recovered. \"Today marks the first time in history that an orbital rocket has been recovered in its entirety,\" Elon Musk wrote on X. November's Flight 15 caught the upper stage for the first time but lost the booster, diverted on low fuel to a Gulf of Mexico splashdown where it exploded before hitting the water."
+   ],
+   "geopolitical": "Full reuse of the largest rocket ever flown concentrates heavy-lift capacity in one private company in one country, and every programme budgeted against expendable launch — the lunar schedules that depend on Starship as a lander included — now prices against a vehicle that may fly again within weeks.",
+   "socioeconomic": "Recovering both stages removes the largest single line in launch cost, the airframe itself. What it does not yet prove is turnaround: the economics only arrive if a recovered stage re-flies without being rebuilt."
+  },
+  {
+   "headline": "AMERICAN EXERCISES OFF CUBA, MARINES AT GUANTANAMO AND A PLAN FOR ITS DRONES",
+   "breaking": false,
+   "summary": [
+    "US Southern Command confirmed on Tuesday that it is running exercises near Cuba and Guantanamo Bay covering maritime interdiction, personnel recovery and casualty evacuation. The New York Times reported that planning has been stepped up for possible strikes or covert operations against Cuban military facilities and equipment, the island's drone fleet among them, with Trump yet to decide; surveillance flights have increased and the Pentagon intends to send hundreds of Marines and special operations personnel to Guantanamo and the surrounding area. One official cautioned the 19 December planning meeting, chaired by Hegseth's chief of staff Rick Buria, was not a sign of imminent action.",
+    "General Roberto Legra Sotolongo told Cuba's National Assembly that defence plans had been updated and reservist and militia training stepped up. Jack Reed, incoming chairman of the Senate Armed Services Committee, said Congress must be consulted because there is no imminent threat from Cuba."
+   ],
+   "geopolitical": "An exercise programme and a Marine deployment are reversible; a confirmed exercise 90 miles off a country whose equipment is being target-listed is also how a decision gets pre-positioned. Havana's answer — mobilising reservists rather than appealing to allies — shows it expects nobody to intervene for it.",
+   "socioeconomic": "Cuba is in its worst energy and food crisis since the Special Period, and calling up militia labour removes workers an economy this short cannot spare. A strike would also open a second simultaneous American war while the 2027 defence authorisation remains unpassed."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "NINE DOLLARS ONE WAY, NINE RINGGIT THE OTHER: THE RTS LINK PRICES ITSELF",
+   "breaking": false,
+   "summary": [
+    "RTS Operations fixed standard one-way fares on the Johor Bahru-Singapore rail link at S$9 from Woodlands North and RM9, about S$2.80, from Bukit Chagar, each charged in the currency of the departure country, saying the levels came from ridership studies and financial modelling of projected demand. The service runs daily from 6am to midnight, the crossing takes about five minutes, and no booking is needed: commuters tap at the fare gates or buy digital tickets through the RTS Link app or website, with station machines taking ringgit at Bukit Chagar and Singapore dollars at Woodlands North. Passenger service is expected in February 2027, a date not yet confirmed.",
+    "These are not two quotations of one price but two prices: the Johor-side commuter pays roughly a third of what the Singapore-side one does for the same five minutes."
+   ],
+   "geopolitical": "Pricing in the departure currency at a matched number lets each government quote a fare its own voters accept, and buries the exchange-rate question that would otherwise be renegotiated every time the ringgit moves.",
+   "socioeconomic": "At S$9 each way the link costs a Singapore-based commuter about S$18 a day against a few dollars by bus across the causeway — a time-for-money trade aimed at those whose time is expensive. For the Malaysians who make up most daily crossings, RM9 is priced to be the default."
+  },
+  {
+   "headline": "THE NRIC NUMBER STOPS BEING A PASSWORD IN THE CLINIC",
+   "breaking": false,
+   "summary": [
+    "From 1 January healthcare providers will no longer accept a full or partial NRIC number on its own as proof of identity, on the reasoning that a number other people may also know proves nothing. Patients may instead be asked to show a physical or digital NRIC, verify themselves through Singpass or an SMS one-time password, or answer questions drawn from the provider's own records; anyone collecting medication for someone else may present that person's physical NRIC or a letter of authorisation with a copy. Patients who have lost or forgotten their documents are treated first and verified afterwards.",
+    "The change follows the Personal Data Protection Commission's requirement that private organisations stop using NRIC numbers for authentication by 31 December 2026, with enforcement stepping up from 1 January."
+   ],
+   "geopolitical": "Singapore is retiring a national identifier as a credential while other governments are still issuing new ones, making the healthcare rollout the case they read before deciding whether a universal number can be kept for identification and dropped for authentication.",
+   "socioeconomic": "The cost lands on front desks and on patients holding no smartphone and no Singpass, which in a super-aged population is not a small group; the treat-first rule is the only thing standing between a password change and someone turned away from care."
+  },
+  {
+   "headline": "THE PUBLIC SERVICE'S REPORT CARD FINDS THE PROFESSIONAL RUNG THINNING",
+   "breaking": false,
+   "summary": [
+    "A public sector report card published on 22 December calls the labour market resilient — employment up and unemployment down between 2021 and 2025, demand for professionals, managers, executives and technicians holding, residents still shifting into those jobs — while flagging what has changed underneath. PMET vacancies have fallen to 41,500 in 2025 from 51,400 in 2021 and from a post-pandemic peak of 63,700 in 2022, retrenched workers are taking longer to find new work, and long-term unemployment has edged from 0.6 per cent in 2022 to 0.9 per cent in 2025.",
+    "The Manpower Ministry's second-quarter figures run the same way: vacancies fell from 73,300 in March 2026 to 68,600 in June, mainly on PMET roles in financial services and infocomm, and the average monthly recruitment rate slipped from 1.6 to 1.4 per cent. There are still more vacancies than unemployed people."
+   ],
+   "geopolitical": "A shrinking professional vacancy pool is the measurable form of the complaint Singapore has been making in Washington and Brussels: the multinationals that book profit here are the ones that have stopped opening the mid-career roles the model promised.",
+   "socioeconomic": "A third fewer PMET openings than in 2022, with longer searches and more long-term unemployment, is the statistical shape of the broken entry rung Prime Minister Wong has described — and it lands as Budget 2027 is being written."
+  }
+ ],
+ "word": {
+  "word": "provenance",
+  "pos": "noun",
+  "pronunciation": "PROV-uh-nuhnss",
+  "definition": "The place a thing came from, and the documented record of every hand it passed through on the way; in export control, the chain of custody a component can be shown to have travelled.",
+  "etymology": "From French provenance, from provenir, \"to come forth\", from Latin provenire — pro-, \"forth\", with venire, \"to come\". In English from the late 18th century, first of art and manuscripts, where a gap in the record is itself the finding.",
+  "example": "Nvidia says the Jetson modules found in Iranian drones were sold in compliance with export rules, which is true and beside the point: it is their provenance between that sale and a warhead over Iraq that nobody can account for."
+ }
+}
