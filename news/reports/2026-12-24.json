@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T07:20:00+08:00",
+ "coverage": {
+  "from": "2026-12-23T07:00:00+08:00",
+  "to": "2026-12-24T07:00:00+08:00",
+  "label": "Wednesday 23 December 2026, 0700 SGT → Thursday 24 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "TRUMP TELLS A NEW ISRAELI PRIME MINISTER THERE IS NO IMMEDIATE PLAN FOR IRAN, AND NO MORE MONEY",
+   "breaking": true,
+   "summary": [
+    "Gadi Eisenkot flew to Mar-a-Lago for a 15-hour visit and about two hours of talks, the first meeting Trump has held with an Israeli leader who is not Benjamin Netanyahu, with Vance, Rubio, Hegseth and Joint Chiefs chairman Dan Caine present. Trump said there was \"no immediate plan\" for further military action against Iran; Eisenkot said afterwards that neither country would allow Tehran to obtain chemical weapons and that anyone using one would pay, citing what Israel reads as recent progress in Iran's chemical programme. Israel Hayom reported the two agreed to form a joint strategic team to run the continuing campaign.",
+    "On money they diverged: Trump's position, as reported in Israel, is that Israel no longer needs American military aid, while Eisenkot argued that ending the roughly US$3.8bn (S$4.9bn) a year in 2027 would damage Israeli defence planning. Nothing was settled and the 2018-2028 memorandum still lapses on 31 December. Hours earlier Netanyahu claimed he had ordered a fresh strike prepared the day before the new government was sworn in and that Eisenkot cancelled it; Eisenkot called the directive militarily insignificant. Brent crude fell about 3 per cent to US$91.01 a barrel on Trump's remark, ending a five-day rise."
+   ],
+   "geopolitical": "The deterrence holding this war together was the standing threat of the next strike, and the president has now said in public there is no immediate plan for one — handing Tehran the one thing sanctions cannot take from it, time, and leaving Netanyahu free to argue from opposition that the window is closing.",
+   "socioeconomic": "A 3 per cent fall in Brent on one sentence shows how much of the oil price is political premium rather than supply fact: importers including Singapore are paying for the expectation of strikes, and that premium moves on what one man says at a press conference."
+  },
+  {
+   "headline": "RUSSIA EMPTIES ITS MAGAZINE AT UKRAINE AND THEN STOPS FIRING",
+   "breaking": true,
+   "summary": [
+    "The first of three agreed holiday ceasefires began at midnight Moscow time, 11pm in Kyiv, both defence ministries issuing near-simultaneous orders to cease fire along the whole line of contact. In the 20 hours before it Russia fired more than 30 ballistic missiles, 40 cruise missiles and 240 drones, killing at least 20 people: a 34-year-old woman and her daughters aged 11 and 13 in a Zaporizhzhia apartment block, four on a Kyiv road where 14 cars burned. Air-raid alerts ran over ten hours and emergency power cuts followed. A drone hit the Red Cross's Kyiv offices and injured a staff member.",
+    "Zelensky said he had warned Trump by phone on Tuesday that the attack was coming and asked him to intervene; Trump told Axios \"I asked them not to do it\" and that \"you can only do so much\". Moscow said it struck defence, energy, transport and port infrastructure and that its air defences downed more than 850 Ukrainian drones; mayor Vitaliy Klitschko called that a lie and said damage to bridges has cut the city's two banks apart. Russia also hit the dam of Kyiv's hydroelectric plant."
+   ],
+   "geopolitical": "A ceasefire beginning the hour after the heaviest barrage of the war is a demonstration, not a concession: Moscow has shown it can switch the violence off on request, and therefore chooses every other day not to.",
+   "socioeconomic": "Striking a hydroelectric dam and the capital's bridges in late December attacks the two things a city cannot improvise in winter, heat and movement, and adds to a reconstruction bill European rather than Russian taxpayers are expected to meet."
+  },
+  {
+   "headline": "WASHINGTON AND BEIJING BUY SIX MONTHS WHILE THE PRESIDENT THREATENS A VETO",
+   "breaking": true,
+   "summary": [
+    "Treasury Secretary Scott Bessent and trade representative Jamieson Greer announced a six-month extension of the Busan agreement to 10 July 2027, saying it \"avoids unnecessary disruption to the economy\". The truce was to expire on 10 January, and China took six months rather than the 90 days of the previous extension; under the 2025 bargain Washington held off on technology restrictions and Beijing suspended its rare-earth controls. Francesca Ghiretti of CSIS noted the new expiry falls about when the export controls Congress has just passed could be expected to take effect, and that Beijing will judge retaliation by how fast the law is implemented.",
+    "Trump, who has not signed the Export Controls Modernization Act, told the Wall Street Journal the chip act \"could drive these stocks down very substantially\" and would \"likely cause a large-scale trade war, and worse\", and that America should shield only Blackwell and future elite chips. It passed 331-0 in the House and by unanimous consent in the Senate, margins that survive a veto. Beijing, which called the legislation \"egregious\" on Tuesday, is reported to be weighing an outright rare-earth export ban."
+   ],
+   "geopolitical": "The extension dates the next confrontation rather than removing it: both capitals have agreed to be calm precisely until American enforcement would start to bite, so the question is no longer whether the controls pass but whether a president who dislikes them will have Commerce enforce them.",
+   "socioeconomic": "Six more months of suspended rare-earth controls is the only reason heavy rare earths are obtainable outside China at all, and a president forecasting a trade war over a law he must execute prices uncertainty into semiconductor equities and into the manufacturers, Singapore's included, sitting between them."
+  },
+  {
+   "headline": "A FINNISH FIGHTER SHOOTS SOMETHING DOWN OVER ITS OWN FOREST",
+   "breaking": true,
+   "summary": [
+    "A Finnish Air Force jet destroyed a suspected drone or missile at 11.55am local time over Havukkamäki in central Finland, after tracking it for an extended period and waiting for sparsely populated ground; Defence Minister Antti Häkkänen said he personally granted permission to fire in a safe area. Air force photographs showed a contained fire in snow-covered forest and no injuries. The border guard is investigating a suspected airspace violation and said it is in contact with Russia's border guard service; the Russian embassy in Helsinki did not respond.",
+    "President Alexander Stubb wrote that \"war is being waged close to our borders, and we are feeling the effects\", and Swedish Prime Minister Ulf Kristersson said Sweden stood ready to help. It follows Russian missiles landing in Poland last month, Italian jets under NATO command downing drones over Latvia and Lithuania in August and September, and Romania's attribution last week of drone strikes on merchant ships to launches from Crimea."
+   ],
+   "geopolitical": "NATO's eastern members have spent two years treating incursions as policing matters and writing reports; a minister authorising a shoot-down over his own country sets a precedent the alliance now has to apply consistently, because the next object may not fall in an empty forest.",
+   "socioeconomic": "Each shoot-down is an expensive answer to a cheap provocation, a fighter sortie and a missile against a drone, and that asymmetry is the economic case European states keep making for ground-based counter-drone systems they have not yet bought."
+  },
+  {
+   "headline": "SPACEX ADMITS IT SWITCHED OFF UKRAINE'S DRONES",
+   "breaking": false,
+   "summary": [
+    "After months of mutual blame, SpaceX confirmed it caused October's disruption to Ukraine's long-range drone strikes inside Russia, saying neither Ukraine nor the US government had bought \"aerial use\", that it had not agreed to provide it, and that drone warfare \"does not conform to the terms of the contract\". It cut access for terminals moving faster than 80mph, then lifted the limit on devices registered under the US-sponsored contract. Ukraine's top diplomat in Washington, Denys Sienik, said Kyiv had no warning and the restrictions \"came as a surprise\", and that it has repeatedly asked both parties for clarification.",
+    "Air Force Secretary Troy Meink, answering Senator Richard Blumenthal, said SpaceX complied with its contract but that the Air Force and Space Force now question whether a commercial internet contract is \"appropriate\" for dynamic combat operations, and are moving to the government-owned Starshield Space Data Network as fast as practicable. SpaceX president Gwynne Shotwell said on 5 December the company does not want its network \"used in the kill chain\". Blumenthal, who chairs the Senate's investigations subcommittee next year, said nobody has yet said who at SpaceX took the decision."
+   ],
+   "geopolitical": "Kyiv's deepest strike capability depended on a contract clause a company could read against it without notice, and allies planning around American-enabled capabilities must now price in a private veto no treaty covers.",
+   "socioeconomic": "The Pentagon's answer is to own the network itself, converting a cheap commercial subscription into a capital programme, and Congress holds a lever it has already threatened: blocking SpaceX-related funds until the decision chain is explained."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "SINGAPORE POLICE SHOOT A BUS DRIVER DEAD AFTER HE RAMS FORTY-FIVE VEHICLES",
+   "breaking": true,
+   "summary": [
+    "A 40-year-old Indian national driving a private workers' bus for YYX Transport was shot by at least two Special Operations Command officers on the BKE near the Mandai exit and died in hospital of gunshot wounds to the upper torso. A colleague had called police at about 6.50pm on 23 December saying the man's \"mind is something wrong\", that he said he wanted to \"go drive see alien\", and that he feared harm to other road users. Traffic Police trailed the bus from Bukit Timah to Changi, across to Tuas, south then north; when it began hitting vehicles on the CTE near Braddell Road, SOC officers were deployed and the bus was stopped by 9.10pm.",
+    "At least 45 vehicles were damaged and 21 people taken to hospital with injuries that are not life-threatening. Police said in the early hours of 24 December that the man had a history of mental illness and showed signs of an altered state of mind, held a Work Permit, had worked here since about 2010 and had one public nuisance advisory in 2024; there is no evidence of terror links and he acted alone. Shanmugam said he had told police that public safety comes first and officers \"should use lethal force as necessary and justified under the law\"."
+   ],
+   "geopolitical": "A home affairs minister stating the lethal-force rule publicly within hours, before any inquiry reports, is a deliberate signal to a population unused to police shootings, and it sets the standard against which these officers will be judged.",
+   "socioeconomic": "Twenty-one people hurt and 45 vehicles wrecked by one man in an altered state exposes a gap in a system built on trust: private operators ferrying workers screen drivers nothing like public transport does, which is now a question for LTA and for the employers who hire them."
+  },
+  {
+   "headline": "SINGAPORE RAISES ITS NATIONAL CYBER ALERT AND PUTS COMPANIES ON NOTICE",
+   "breaking": true,
+   "summary": [
+    "The Cyber Security Agency disclosed on 23 December that it raised the National Cyber Threat Alert Level on 21 December as a precaution, and Commissioner of Cybersecurity Gwenda Fong told every board and chief executive in an open letter to review their defences at once: \"Do not wait for your next budget cycle, your next cybersecurity audit or a cyberincident to take action.\" At least 33 incidents involving local organisations or their service providers were publicly reported between 24 October and 23 December, most exposing personal data, with monthly reports since September running at three times the January-to-August average. The last known raising was July 2025, after the UNC3886 attack on the four major telcos.",
+    "Josephine Teo said the move \"does not mean that disruptions to essential services are about to happen. But we are not assuming they won't either.\" The Personal Data Protection Commission said the same day it will step up enforcement where known risks and established guidance have been disregarded, and advised organisations that cannot protect data to take databases offline or hold less of it. Fong attributed the surge to AI making attacks cheaper, faster and available to less skilled attackers, and cited overseas attacks on operational technology, including refrigeration systems in Europe. Experts told CNA no new law is needed yet: the PDPA cap is already S$1m or 10 per cent of local turnover, while the largest recent penalty was S$315,000 on Marina Bay Sands over 665,000 customers."
+   ],
+   "geopolitical": "Raising a national alert without naming an adversary states that the threat is ambient rather than state-directed, and commits Singapore to acting through disclosure and regulation just as it argues abroad, in its ASEAN chair year, for using AI faster rather than only governing it.",
+   "socioeconomic": "The regulator has told firms that holding customer data is now a liability to be reduced, and the penalty debate shows why: S$315,000 for 665,000 exposed customers is cheaper than the systems that would have prevented it, so either fines rise or the smallest firms stop collecting."
+  },
+  {
+   "headline": "THE CAR LICENCE FALLS THIRTY PER CENT IN A WEEK OF NOBODY BIDDING",
+   "breaking": false,
+   "summary": [
+    "The Category B certificate of entitlement closed at S$90,001 on 23 December, down 30.2 per cent from S$128,989 and under S$100,000 for the first time since March 2024. Category A fell 10.7 per cent to S$115,001, staying above Category B for the seventh time in 2026 and by S$25,000, the widest margin recorded. Open category COEs fell 9.2 per cent to S$117,042 and commercial vehicles 1.5 per cent to S$91,589; only motorcycles rose, from S$10,501 to S$10,801. LTA attributed the broad fall to reduced demand over the holiday period.",
+    "It was the last tender of a year in which Category A hit an all-time high of S$139,001 on 4 November, above the open category for the first time. That inversion prompted the review LTA began in March, whose proposals to merge the two categories and add value-based fees and rebates drew more than 4,000 responses by 2 November. The EV Early Adoption Incentive expires on 31 December and the Vehicular Emissions Scheme is scaled down from 1 January."
+   ],
+   "geopolitical": "Not applicable: this is a domestic allocation mechanism, though Category A's dependence on electric-vehicle incentives makes the next few tenders a test of how much of Singapore's EV transition is price-driven rather than preference-driven.",
+   "socioeconomic": "A buyer who waited a fortnight for a large car saved nearly S$39,000, the clearest evidence yet that the premium reflects bidding behaviour more than scarcity, and the strongest argument for the merged category and value-based rebates now before the authorities ahead of a review due by the first half of 2027."
+  }
+ ],
+ "word": {
+  "word": "tocsin",
+  "pos": "noun",
+  "pronunciation": "TOK-sin",
+  "definition": "An alarm bell, or the signal it sounds; by extension, any public warning of approaching danger.",
+  "etymology": "From French toquassen, from Old Provençal tocasenh — tocar, to strike, and senh, a bell, from Latin signum, a signal. English has used it since the sixteenth century for the bell rung to call a town to arms.",
+  "example": "Gwenda Fong's open letter to every board in Singapore, published as the national cyber threat alert level was raised, was less a circular than a tocsin: do not wait for the next budget cycle, the next audit or the next incident."
+ }
+}
