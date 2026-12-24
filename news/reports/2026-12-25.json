@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T07:20:00+08:00",
+ "coverage": {
+  "from": "2026-12-24T07:00:00+08:00",
+  "to": "2026-12-25T07:00:00+08:00",
+  "label": "Thursday 24 December 2026, 0700 SGT → Friday 25 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "TRUMP SAYS HE WILL SIGN THE CHIP LAW HE CALLED A LIKELY TRADE WAR",
+   "breaking": true,
+   "summary": [
+    "Trump told NBC News by phone on Thursday that he will sign the Export Controls Modernization Act \"soon, as it gets sent to me\": \"I think it's a bill that can cause lots of problems but I'm going to sign it.\" Two days earlier he was noncommittal — \"We'll see, I'm looking at it now\" — having told the Wall Street Journal it would likely cause \"a large-scale trade war, and worse\". It passed the Senate by unanimous consent on Sunday and the House 331-0 on Monday.",
+    "The same day the New York Times reported that Super Micro, Nvidia's oldest server partner, became a route for about US$2.5bn (S$3.2bn) of servers and restricted chips sold to Chinese buyers, its board warned from 2024 by whistleblowers, compliance staff and investigators; prosecutors say co-founder Wally Liaw used a firm called OBON as a front. Neither it nor chief executive Charles Liang is charged."
+   ],
+   "geopolitical": "A signature converts a bargaining chip into a statute. Until now the controls were policy the White House could trade away, as the Busan truce and the Doral chip opening implied it might. The MATCH Act makes Japanese and Dutch equipment makers match a Commerce list on 60 days' notice, which is why two allies lobbied against a law neither can vote on.",
+   "socioeconomic": "Markets read the week the other way round, closing higher on Christmas Eve on a trade truce that runs to 10 July 2027 — about when this law's machinery would bite. The Super Micro account also moves the diversion story from one rogue reseller to the supply chain Nvidia built: a disclosure problem rather than an export one."
+  },
+  {
+   "headline": "THE WAR'S FIRST HOLIDAY CEASEFIRE HOLDS WHILE EACH ARMY COUNTS THE OTHER'S VIOLATIONS",
+   "breaking": true,
+   "summary": [
+    "The first of three 48-hour pauses held through Thursday with no missile strikes, air strikes or deep bombing reported by either side. Zelensky said most of the front stayed \"calm\" but recorded drone attacks and shelling and said civilians had died, without a number; Kyiv's General Staff logged more than 100 Russian violations, Russia's defence ministry claimed 346 Ukrainian ones without describing them, and the monitoring group DeepState said Russia was \"systematically\" striking military and civilian targets. Putin called any breaches \"minor\".",
+    "Zelensky proposed extending the three windows — Christmas, New Year and Orthodox Christmas on 7 January — across the whole fortnight. Macron, Burnham and the German chancellor backed him in a joint statement calling it \"a unique opportunity to move towards a more permanent peace\". Putin said Moscow had received no proposal beyond the three pauses. Negotiator David Arakhamia said Washington has opened a monitoring cell inside European Command, with Ukrainian and Russian military intelligence represented; the Kremlin said it knew nothing of it."
+   ],
+   "geopolitical": "The asymmetry is in who can refuse. Kyiv and its European backers asked for an extension in public; Moscow answered that nothing had been received, which costs it nothing while its forces advance in Donetsk. A pause neither side can be held to tests whether any mechanism exists to hold them — hence the EUCOM cell, which one party says does not exist.",
+   "socioeconomic": "The truce changed the shelling, not the winter: Kyiv residents interviewed on Thursday were without heating, electricity or water after a month of strikes on the grid, and new strikes left Kramatorsk without gas during the ceasefire itself. Repairs need quiet weeks, not 48-hour windows."
+  },
+  {
+   "headline": "A SUICIDE BOMBER KILLS 27 AT A FUNERAL AS PAKISTAN AND THE TALIBAN TRADE AIR STRIKES AGAIN",
+   "breaking": true,
+   "summary": [
+    "A bomber walked into funeral prayers at Qambar Khel village in Khyber district, north-western Pakistan, on Thursday, where hundreds had gathered. Tolls rose through the day from 13 dead and 24 wounded to at least 19 on police counts and then 27 dead with 52 injured, among the deadliest attacks in Pakistan in years. No group claimed it and the Pakistani Taliban disowned it.",
+    "It followed a second cross-border exchange in a fortnight. Pakistani jets struck Barmal district in Paktika early on 23 December; information minister Attaullah Tarar said 19 TTP and Hafiz Gul Bahadur fighters died at a training centre, while Taliban spokesman Hamdullah Fitrat said homes were hit, killing at least 12 civilians, and called it a war crime. Kabul then claimed an overnight strike on a joint intelligence facility in North Waziristan, which Islamabad called \"baseless and fabricated\"."
+   ],
+   "geopolitical": "The Nimroz and Nushki exchange on 10 December was the first on that frontier; this is the second inside three weeks, and the pattern now includes each side claiming strikes the other denies happened at all. Neither government is producing verifiable accounts, which removes the usual off-ramp: there is nothing agreed to de-escalate from.",
+   "socioeconomic": "Khyber district sits on the Torkham trade corridor, and every round of strikes closes crossings carrying Afghanistan's imports. Barrick's Reko Diq mine, holding US$1.25bn (S$1.6bn) of US Export-Import Bank financing, has been shut since the 5 December attack Islamabad has twice made its reason for bombing another country."
+  },
+  {
+   "headline": "FLOODS KILL 115 IN A CAPITAL OF SEVENTEEN MILLION",
+   "breaking": true,
+   "summary": [
+    "A Congolese health ministry report seen on Thursday put deaths from this week's flooding in Kinshasa at at least 115, with 12 missing: 34 on Monday and Tuesday, then 81 on Wednesday and Thursday alone. More than 5,600 households were affected and over 7,000 people directly hit, among them more than 1,000 children under five. Governor Daniel Bumba blamed collapsing walls, landslides and overflowing rivers.",
+    "At least ten health facilities were damaged along with wells and latrines, and the ministry has ordered water purification and latrine disinfection to head off cholera. A 2022 flood in the same city killed at least 120, an April 2025 flood about 30. The exposure is a function of unregulated building up ravines and watercourses rather than of rainfall alone."
+   ],
+   "geopolitical": "Congo is simultaneously running the Ebola response that has killed 6,767 people in the east, where Tedros has asked since 9 December for six-month truces no armed group has accepted. The ministry now has a second emergency in the one place it cannot afford one, with Kisangani's 121 cases two weeks upriver of a capital whose water and sanitation have just failed.",
+   "socioeconomic": "Damaged latrines and wells in a dense city are the standard precondition for cholera, and ten damaged clinics reduce the capacity to treat it. The cost falls on households that built in the ravines because nothing else was available: the same ground has killed on this scale three times in four years without the zoning changing."
+  },
+  {
+   "headline": "A DUTCH COURT ORDERS META'S CAMERA GLASSES OFF THE MARKET AND OUT OF ITS TRAINING DATA",
+   "breaking": false,
+   "summary": [
+    "The Amsterdam District Court ruled on Thursday in two interim-relief cases — brought by the foundations Offlimits and The Firewall and by the consumer association Consumentenbond — that Meta must stop selling its camera-equipped Ray-Ban and Oakley smart glasses in the Netherlands and may not use recordings of people there to train AI models. It found a breach of the GDPR, holding that the glasses' discreet design and weak recording light make it easy to film people who do not know it, so that \"people can no longer be themselves without inhibition\".",
+    "Non-compliance carries EUR 100,000 a day from 18 January 2027, capped at EUR 10m in the court's own summary, with one report putting combined exposure across the two judgments at EUR 30m. Claims against EssilorLuxottica, which makes and distributes the glasses, were dismissed as unsubstantiated. Meta said the ruling rests on \"an incorrect assessment of how our products and privacy protections work\" and will appeal."
+   ],
+   "geopolitical": "Brussels fined TikTok EUR 1.91bn a week ago for addictive design; this is a national court doing what a fine cannot, removing a product from sale. The remedy also reaches backwards into the training set, and that is the part other regulators will copy: recorded bystanders treated as an input to be excluded rather than data subjects to be notified.",
+   "socioeconomic": "Meta's exposure is trivial — one analyst put the impact at \"little to no\" — and that is the point. The decision prices the bystander, not the buyer, and if it survives appeal every wearable camera sold in Europe inherits a design test an indicator light does not pass. Singapore's own smart-glasses review, opened on 10 December, now has a precedent to read."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "A HEALTHCARE CLUSTER LOSES 1.1 MILLION PEOPLE'S DATA AND THE MINISTER SAYS IT WILL NOT BE THE LAST",
+   "breaking": true,
+   "summary": [
+    "NHG Health and Synapxe said on Thursday that the personal information of about 1.1 million people was accessed in three unauthorised entries to NHG's customer relationship management system between August and September, detected only on 22 December during a threat check. Exposed are names, contact details, NRIC numbers, age and administrative codes for chronic diseases; medical, credit card and banking records sit in separate systems and were not reached. Entry was through an internet-facing feedback survey app commissioned in June, with a session key misused so authorised and unauthorised access were hard to tell apart.",
+    "Health Minister Ong Ye Kung said what he had \"been dreading has happened\", with no evidence yet of data tampered with, downloaded or exfiltrated and no ransom demand, suggesting \"yet another opportunistic attack using AI tools to exploit vulnerabilities\". Initial checks found no similar breach at SingHealth or NUHS. CSA, the PDPC and the police were notified. NHG runs Tan Tock Seng, Khoo Teck Puat, Woodlands and Yishun Community hospitals and the northern polyclinics."
+   ],
+   "geopolitical": "Ong put the structural point plainly: \"A cyber wall that takes many parties to build over months can be breached by a lone attacker equipped with a widely accessible but powerful AI tool.\" It is the asymmetry Ottawa cited last week in telling Canadians to hold 72 hours of cash, advice that has since emptied branch tills.",
+   "socioeconomic": "The timing is awkward in a specific way: from 1 January healthcare providers may no longer accept an NRIC number as proof of identity, and 1.1 million NRIC numbers have just left a healthcare system. CSA raised the national alert level on 21 December and the PDPC promised stepped-up enforcement two days later; the first test of that promise is a public body."
+  },
+  {
+   "headline": "MEGASPEED WILL BE CHARGED ON MONDAY WITH HANDLING THE PROCEEDS OF CRIME",
+   "breaking": true,
+   "summary": [
+    "Court records published on Thursday show Megaspeed International is to be handed two charges on 28 December over the alleged handling of criminal proceeds, one reported as converting or transferring benefits from another party's criminal conduct, under the 1992 corruption and drug-trafficking proceeds act. No conduct is described; details come only when the charges are read. The company is alleged to sit at the centre of a network that moved restricted Nvidia chips to China, a scheme the US Justice Department puts at about US$2.5bn (S$3.2bn).",
+    "MOF said on 21 December that Megaspeed, Monster Investment, Aurica and Luxuriate Your Life would be examined by a court-appointed inspector, Nicky Tan Ng Kuang, after accounts filed on 1 December showed a substantial rise in Megaspeed's FY2025 revenue and assets. Singapore's investigation into false declarations on server purchases began in February 2025."
+   ],
+   "geopolitical": "Shanmugam said on Monday that Singapore will not enforce American export law, and this is the alternative: a proceeds-of-crime charge under a 1992 statute rather than anything about chips. It answers Washington's \"broad-brush\" complaint with a domestic prosecution, eight days before the Section 301 comment period closes on 5 January.",
+   "socioeconomic": "A charge for handling criminal benefits reaches money rather than hardware, and the inspector's remit over four companies reaches further than a criminal case can. For the cloud trade routed through Singapore, the signal is that booking and financing a transaction here is enough to attract a charge even where, as Shanmugam said, most of the chips never arrived."
+  },
+  {
+   "headline": "THE COE CALENDAR IS PUT BACK A WEEK TO REBUILD THE SYSTEM BEHIND IT",
+   "breaking": false,
+   "summary": [
+    "The LTA told motor dealers in a circular dated 23 December that every certificate of entitlement bidding exercise from January to March 2027 moves back a week, the first round shifting from 4-6 January to 11-13 January and leaving a three-week gap instead of the usual two. The stated reason is system changes preparing for changes to the COE regime in the first half of 2027; schedules moved the same way for the vehicle tax changes of 2013 and 2017.",
+    "It lands a day after Category B fell 30.2 per cent to S$90,001, and moves the next tender to after the Singapore Motorshow of 7-10 January rather than before it, which dealers expect to push premiums up: Tan Chong's Ron Lim put the Category B rebound at roughly S$113,000 to S$118,000, and Kah Motor's Nicholas Wong said there is now \"no chance\" of a further fall. The EV Early Adoption Incentive expires on 31 December and the Vehicular Emissions Scheme is scaled down from 1 January, cutting the maximum combined rebate from S$30,000 to S$20,000."
+   ],
+   "geopolitical": "Nothing external, but the review is the point. The LTA has proposed merging Categories A and B and introducing value-based fees and rebates, and a bidding system does not need downtime for a schedule change — it needs it for new logic. Dealers expect the design in January or at the February Budget.",
+   "socioeconomic": "The three-week gap and the motorshow fall on the same side of the expiring EV incentive, so buyers face a rebate cut of up to S$10,000 and a premium rebound at once. A longer gap lets dealers accumulate orders, which historically raises premiums: the cheapest Category B in three years may have been available for one week only."
+  }
+ ],
+ "word": {
+  "word": "panopticon",
+  "pos": "noun",
+  "pronunciation": "pan-OP-ti-kon",
+  "definition": "A structure arranged so that everyone inside can be watched at any moment from one point; by extension, any condition in which people behave as though they may always be observed.",
+  "etymology": "Coined by Jeremy Bentham in 1787 from Greek pan-, all, and optikon, of sight, for a circular prison in which one unseen warder could watch every cell. His point was that the watching need not be constant, only possible.",
+  "example": "The Amsterdam court did not find that Meta's glasses were recording everyone; it found that nobody could tell whether they were, and took them off the Dutch market because a street in which any spectacles might be a camera is a panopticon with no warder."
+ }
+}
