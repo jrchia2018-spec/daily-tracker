@@ -1,102 +1,102 @@
 {
  "schema": 1,
- "date": "2026-12-25",
- "generatedAt": "2026-12-25T07:20:00+08:00",
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-26T07:20:00+08:00",
  "coverage": {
-  "from": "2026-12-24T07:00:00+08:00",
-  "to": "2026-12-25T07:00:00+08:00",
-  "label": "Thursday 24 December 2026, 0700 SGT → Friday 25 December 2026, 0700 SGT"
+  "from": "2026-12-25T07:00:00+08:00",
+  "to": "2026-12-26T07:00:00+08:00",
+  "label": "Friday 25 December 2026, 0700 SGT → Saturday 26 December 2026, 0700 SGT"
  },
  "global": [
   {
-   "headline": "TRUMP SAYS HE WILL SIGN THE CHIP LAW HE CALLED A LIKELY TRADE WAR",
+   "headline": "THE FIRST TRUCE ENDS ON TIME AND MOSCOW WILL NOT EXTEND IT",
    "breaking": true,
    "summary": [
-    "Trump told NBC News by phone on Thursday that he will sign the Export Controls Modernization Act \"soon, as it gets sent to me\": \"I think it's a bill that can cause lots of problems but I'm going to sign it.\" Two days earlier he was noncommittal — \"We'll see, I'm looking at it now\" — having told the Wall Street Journal it would likely cause \"a large-scale trade war, and worse\". It passed the Senate by unanimous consent on Sunday and the House 331-0 on Monday.",
-    "The same day the New York Times reported that Super Micro, Nvidia's oldest server partner, became a route for about US$2.5bn (S$3.2bn) of servers and restricted chips sold to Chinese buyers, its board warned from 2024 by whistleblowers, compliance staff and investigators; prosecutors say co-founder Wally Liaw used a firm called OBON as a front. Neither it nor chief executive Charles Liang is charged."
+    "The 48-hour pause that began at 11.01pm Kyiv time on Wednesday expired at the same hour on Christmas Day, and at least two explosions were heard in Kyiv about an hour later, after an alert over incoming missiles. Russia rejected the call to run the three holiday windows together across the fortnight, made on Thursday by the leaders of Britain, France, Germany, Italy and Poland with the European Commission and Council, for \"a full and continuous ceasefire, on land, in the sky and at sea\".",
+    "Neither side fired a long-range strike for two days. US European Command said publicly that \"after nearly five years of war there have been no major long range strikes reported by either side since the ceasefire began\" — the first output of the monitoring cell Kyiv disclosed on Thursday and the Kremlin disclaims. The counting was lopsided: Russia's defence ministry claimed 3,210 Ukrainian violations in 24 hours against Ukraine's log of more than 100 Russian ones, and smaller attacks killed two and wounded eight on Friday, a drone hitting a residential block in Kherson. Two more pauses are set for 31 December to 2 January and 6 to 8 January."
    ],
-   "geopolitical": "A signature converts a bargaining chip into a statute. Until now the controls were policy the White House could trade away, as the Busan truce and the Doral chip opening implied it might. The MATCH Act makes Japanese and Dutch equipment makers match a Commerce list on 60 days' notice, which is why two allies lobbied against a law neither can vote on.",
-   "socioeconomic": "Markets read the week the other way round, closing higher on Christmas Eve on a trade truce that runs to 10 July 2027 — about when this law's machinery would bite. The Super Micro account also moves the diversion story from one rogue reseller to the supply chain Nvidia built: a disclosure problem rather than an export one."
+   "geopolitical": "Moscow has now priced the thing it will sell: discrete 48-hour windows, repeatable, but never joined into a continuous ceasefire that would start to look like a settlement. By refusing the extension while keeping the next two dates, Putin keeps the diplomatic credit of restraint and the military freedom of the intervals between.",
+   "socioeconomic": "Two days without long-range strikes is the first measurable break in the attacks on Ukraine's grid this winter, and EUCOM's public attestation gives insurers, hauliers and energy traders a verification source they did not have. It is also the benchmark the New Year window will be judged against, which is why the hour after midnight matters more than the two quiet days."
   },
   {
-   "headline": "THE WAR'S FIRST HOLIDAY CEASEFIRE HOLDS WHILE EACH ARMY COUNTS THE OTHER'S VIOLATIONS",
+   "headline": "FINLAND SAYS THE OBJECT IT SHOT DOWN WAS A RUSSIAN MISSILE AIMED AT A WEAPONS DEPOT",
    "breaking": true,
    "summary": [
-    "The first of three 48-hour pauses held through Thursday with no missile strikes, air strikes or deep bombing reported by either side. Zelensky said most of the front stayed \"calm\" but recorded drone attacks and shelling and said civilians had died, without a number; Kyiv's General Staff logged more than 100 Russian violations, Russia's defence ministry claimed 346 Ukrainian ones without describing them, and the monitoring group DeepState said Russia was \"systematically\" striking military and civilian targets. Putin called any breaches \"minor\".",
-    "Zelensky proposed extending the three windows — Christmas, New Year and Orthodox Christmas on 7 January — across the whole fortnight. Macron, Burnham and the German chancellor backed him in a joint statement calling it \"a unique opportunity to move towards a more permanent peace\". Putin said Moscow had received no proposal beyond the three pauses. Negotiator David Arakhamia said Washington has opened a monitoring cell inside European Command, with Ukrainian and Russian military intelligence represented; the Kremlin said it knew nothing of it."
+    "Finnish authorities said on Friday that the unmanned object destroyed over central Finland on Wednesday was \"very likely\" a Russian Kh-101 cruise missile launched from an aircraft, and President Alexander Stubb said it likely contained explosives. Air Force commander Major General Timo Herranen said the force was warned by St Petersburg regional air traffic control that an unidentified object was entering Finnish airspace, that the missile spent about 30 minutes inside it, and that it had to be destroyed because it was heading for a weapons depot at Haapajärvi. The Kh-101 carries up to 450kg of explosives and was used in the November 2025 strike on a Thernopil apartment block that killed at least 31.",
+    "Stubb said there is no reason to believe this was deliberate and that Finland faces no military threat, but called it \"extremely serious and exceptional\" — the first shoot-down in Finnish airspace since the Second World War. The foreign ministry summoned the Russian ambassador; Peskov had said the object \"could have come from anywhere\", and Moscow has not answered the identification. NATO's Mark Rutte and the EU's Kaja Kallas called it a consequence of the war rather than an attack on the alliance."
    ],
-   "geopolitical": "The asymmetry is in who can refuse. Kyiv and its European backers asked for an extension in public; Moscow answered that nothing had been received, which costs it nothing while its forces advance in Donetsk. A pause neither side can be held to tests whether any mechanism exists to hold them — hence the EUCOM cell, which one party says does not exist.",
-   "socioeconomic": "The truce changed the shelling, not the winter: Kyiv residents interviewed on Thursday were without heating, electricity or water after a month of strikes on the grid, and new strikes left Kramatorsk without gas during the ceasefire itself. Repairs need quiet weeks, not 48-hour windows."
+   "geopolitical": "Naming the missile while refusing to call it deliberate is the whole policy: it lets Helsinki summon an ambassador and brief allies without triggering the Article 4 or Article 5 machinery that an attributed attack would force. The same Kh-101 landed in Poland in July and the same choice was made.",
+   "socioeconomic": "The warning came from Russian civil air traffic control, which means the two states' aviation authorities are still talking across a front they are otherwise shut off along — the quiet infrastructure that keeps a stray missile from becoming a war, and the thing to watch if it stops."
   },
   {
-   "headline": "A SUICIDE BOMBER KILLS 27 AT A FUNERAL AS PAKISTAN AND THE TALIBAN TRADE AIR STRIKES AGAIN",
-   "breaking": true,
-   "summary": [
-    "A bomber walked into funeral prayers at Qambar Khel village in Khyber district, north-western Pakistan, on Thursday, where hundreds had gathered. Tolls rose through the day from 13 dead and 24 wounded to at least 19 on police counts and then 27 dead with 52 injured, among the deadliest attacks in Pakistan in years. No group claimed it and the Pakistani Taliban disowned it.",
-    "It followed a second cross-border exchange in a fortnight. Pakistani jets struck Barmal district in Paktika early on 23 December; information minister Attaullah Tarar said 19 TTP and Hafiz Gul Bahadur fighters died at a training centre, while Taliban spokesman Hamdullah Fitrat said homes were hit, killing at least 12 civilians, and called it a war crime. Kabul then claimed an overnight strike on a joint intelligence facility in North Waziristan, which Islamabad called \"baseless and fabricated\"."
-   ],
-   "geopolitical": "The Nimroz and Nushki exchange on 10 December was the first on that frontier; this is the second inside three weeks, and the pattern now includes each side claiming strikes the other denies happened at all. Neither government is producing verifiable accounts, which removes the usual off-ramp: there is nothing agreed to de-escalate from.",
-   "socioeconomic": "Khyber district sits on the Torkham trade corridor, and every round of strikes closes crossings carrying Afghanistan's imports. Barrick's Reko Diq mine, holding US$1.25bn (S$1.6bn) of US Export-Import Bank financing, has been shut since the 5 December attack Islamabad has twice made its reason for bombing another country."
-  },
-  {
-   "headline": "FLOODS KILL 115 IN A CAPITAL OF SEVENTEEN MILLION",
-   "breaking": true,
-   "summary": [
-    "A Congolese health ministry report seen on Thursday put deaths from this week's flooding in Kinshasa at at least 115, with 12 missing: 34 on Monday and Tuesday, then 81 on Wednesday and Thursday alone. More than 5,600 households were affected and over 7,000 people directly hit, among them more than 1,000 children under five. Governor Daniel Bumba blamed collapsing walls, landslides and overflowing rivers.",
-    "At least ten health facilities were damaged along with wells and latrines, and the ministry has ordered water purification and latrine disinfection to head off cholera. A 2022 flood in the same city killed at least 120, an April 2025 flood about 30. The exposure is a function of unregulated building up ravines and watercourses rather than of rainfall alone."
-   ],
-   "geopolitical": "Congo is simultaneously running the Ebola response that has killed 6,767 people in the east, where Tedros has asked since 9 December for six-month truces no armed group has accepted. The ministry now has a second emergency in the one place it cannot afford one, with Kisangani's 121 cases two weeks upriver of a capital whose water and sanitation have just failed.",
-   "socioeconomic": "Damaged latrines and wells in a dense city are the standard precondition for cholera, and ten damaged clinics reduce the capacity to treat it. The cost falls on households that built in the ravines because nothing else was available: the same ground has killed on this scale three times in four years without the zoning changing."
-  },
-  {
-   "headline": "A DUTCH COURT ORDERS META'S CAMERA GLASSES OFF THE MARKET AND OUT OF ITS TRAINING DATA",
+   "headline": "A GOVERNMENT ID PORTAL AND EUROPE'S LARGEST PAYMENTS GROUP BOTH LOSE DATA",
    "breaking": false,
    "summary": [
-    "The Amsterdam District Court ruled on Thursday in two interim-relief cases — brought by the foundations Offlimits and The Firewall and by the consumer association Consumentenbond — that Meta must stop selling its camera-equipped Ray-Ban and Oakley smart glasses in the Netherlands and may not use recordings of people there to train AI models. It found a breach of the GDPR, holding that the glasses' discreet design and weak recording light make it easy to film people who do not know it, so that \"people can no longer be themselves without inhibition\".",
-    "Non-compliance carries EUR 100,000 a day from 18 January 2027, capped at EUR 10m in the court's own summary, with one report putting combined exposure across the two judgments at EUR 30m. Claims against EssilorLuxottica, which makes and distributes the glasses, were dismissed as unsubstantiated. Meta said the ruling rests on \"an incorrect assessment of how our products and privacy protections work\" and will appeal."
+    "Japan's digital agency said on Friday that about 300,000 people's data may have been exposed in an attack on Mynaportal, the government services portal used to file taxes and official paperwork; most of it is names and addresses, but 9,000 identification numbers and 11,000 bank account numbers may also be compromised. Those affected are a fraction of the roughly 87 million people registered, Digital Transformation Minister Toshiharu Furukawa said in apologising; the service has been offline for nearly a week and the agency hopes to restore it next month.",
+    "The same day Italy's Nexi, continental Europe's largest payments processor, confirmed in a blog post dated 21 December that payment transaction data including card details was stolen in an incident it detected on 10 December, with the security code compromised in a limited number of cases and contact details in fewer still. Nexi said stolen data alone cannot complete payments requiring app or biometric authentication. Italy's national cybersecurity agency warned this week that AI-assisted attacks pose a heightened threat over the year-end holidays."
    ],
-   "geopolitical": "Brussels fined TikTok EUR 1.91bn a week ago for addictive design; this is a national court doing what a fine cannot, removing a product from sale. The remedy also reaches backwards into the training set, and that is the part other regulators will copy: recorded bystanders treated as an input to be excluded rather than data subjects to be notified.",
-   "socioeconomic": "Meta's exposure is trivial — one analyst put the impact at \"little to no\" — and that is the point. The decision prices the bystander, not the buyer, and if it survives appeal every wearable camera sold in Europe inherits a design test an indicator light does not pass. Singapore's own smart-glasses review, opened on 10 December, now has a precedent to read."
+   "geopolitical": "Both states built the thing that was breached: Japan has spent a decade pushing citizens onto Mynaportal to cut administrative cost, and the EU has spent one consolidating card processing into a handful of acquirers. Centralising identity and payment raises the value of a single intrusion faster than it raises the cost of mounting one.",
+   "socioeconomic": "Nexi's 10 December detection surfaced publicly on 25 December, and Singapore's NHG breach ran from August to a 22 December discovery — the recurring failure is not the intrusion but the interval. That interval is what a disclosure deadline fixed by rule, rather than by the breached party's judgment, would close."
+  },
+  {
+   "headline": "JAPAN WILL PAY HALF AGAIN AS MUCH TO KEEP AMERICAN TROOPS",
+   "breaking": false,
+   "summary": [
+    "Tokyo announced on Friday that it will raise its financial support for the American military presence by more than 50 per cent over five years, to US$10.25bn (S$13.1bn). Japan hosts the largest US troop deployment outside America — more than 53,000 personnel, at installations including Kadena and Yokosuka — and most of the money pays the wages of over 25,000 Japanese workers plus construction, maintenance and utilities; Washington still carries the troops' payroll, equipment and operations. Foreign Minister Toshimitsu Motegi called the tentative agreement necessary as \"the regional security environment becomes increasingly severe and complex\".",
+    "Prime Minister Sanae Takaichi's cabinet separately approved a 50 per cent rise in overall defence spending, weighted towards weapons stockpiles and new drone and AI capabilities, to be put to the Diet next session for passage by end-March 2027. It follows this month's first revamp of Japan's national security strategy in four years, which called the alliance \"stronger than ever before\" while recording Washington's position that the days of America alone propping up the world order are over."
+   ],
+   "geopolitical": "This is the clearest win yet for the administration's demand that allies pay for the bases on their soil, and it was conceded without the public bargaining that preceded the last host-nation agreement. Seoul, Manila and Berlin now negotiate against a published number rather than a principle.",
+   "socioeconomic": "Stockpiles and drones, not platforms, are where the extra money goes, which is a procurement signal for the whole region: Japan is buying depth of inventory for a long war rather than more ships. Singapore's own F-35B and munitions decisions sit inside the same read of the threat."
+  },
+  {
+   "headline": "HASINA FIXES A DATE TO WALK BACK INTO A DEATH SENTENCE",
+   "breaking": false,
+   "summary": [
+    "Sheikh Hasina will return to Bangladesh on the morning of 28 December through the Benapole land port on the Indian border, her Awami League party announced on Friday, calling the right of return \"black-letter international law\" and asking supporters to gather in Jashore district. She is 79, fled to India in August 2024 after the uprising that ended her government, was sentenced to death in November last year for ordering a crackdown the UN estimates killed up to 1,400 people, and told Reuters in July she intends to surrender in court.",
+    "Dhaka wants India to extradite her \"as a convict\" rather than let her walk in. \"Under the law, she has been sentenced to death; therefore, all measures will be taken to carry out her sentence,\" the press minister at Bangladesh's high commission in New Delhi said. Clashes between her supporters and security forces killed at least 10 and injured nearly 100 last week; extra border guards are deployed across 11 districts behind sandbag bunkers and barbed wire, and four prison vans able to hold 250 to 300 detainees were stationed at Dhaka airport on Friday as Awami League leaders flew in."
+   ],
+   "geopolitical": "Hasina has converted an extradition request India was free to leave unanswered into a border crossing it must either permit or physically stop, forcing Delhi to choose in public between the government it sheltered and the one it must work with. Tarique Rahman faces the dilemma in reverse: executing her makes a martyr, not executing her makes the verdict decorative.",
+   "socioeconomic": "Bangladesh is the world's second-largest garment exporter after China, and its buyers plan sourcing around the certainty that Dhaka stays calm. A detention and a funeral are different risks to the same order book, and the hedging starts before Monday morning."
   }
  ],
  "singapore": [
   {
-   "headline": "A HEALTHCARE CLUSTER LOSES 1.1 MILLION PEOPLE'S DATA AND THE MINISTER SAYS IT WILL NOT BE THE LAST",
-   "breaking": true,
-   "summary": [
-    "NHG Health and Synapxe said on Thursday that the personal information of about 1.1 million people was accessed in three unauthorised entries to NHG's customer relationship management system between August and September, detected only on 22 December during a threat check. Exposed are names, contact details, NRIC numbers, age and administrative codes for chronic diseases; medical, credit card and banking records sit in separate systems and were not reached. Entry was through an internet-facing feedback survey app commissioned in June, with a session key misused so authorised and unauthorised access were hard to tell apart.",
-    "Health Minister Ong Ye Kung said what he had \"been dreading has happened\", with no evidence yet of data tampered with, downloaded or exfiltrated and no ransom demand, suggesting \"yet another opportunistic attack using AI tools to exploit vulnerabilities\". Initial checks found no similar breach at SingHealth or NUHS. CSA, the PDPC and the police were notified. NHG runs Tan Tock Seng, Khoo Teck Puat, Woodlands and Yishun Community hospitals and the northern polyclinics."
-   ],
-   "geopolitical": "Ong put the structural point plainly: \"A cyber wall that takes many parties to build over months can be breached by a lone attacker equipped with a widely accessible but powerful AI tool.\" It is the asymmetry Ottawa cited last week in telling Canadians to hold 72 hours of cash, advice that has since emptied branch tills.",
-   "socioeconomic": "The timing is awkward in a specific way: from 1 January healthcare providers may no longer accept an NRIC number as proof of identity, and 1.1 million NRIC numbers have just left a healthcare system. CSA raised the national alert level on 21 December and the PDPC promised stepped-up enforcement two days later; the first test of that promise is a public body."
-  },
-  {
-   "headline": "MEGASPEED WILL BE CHARGED ON MONDAY WITH HANDLING THE PROCEEDS OF CRIME",
-   "breaking": true,
-   "summary": [
-    "Court records published on Thursday show Megaspeed International is to be handed two charges on 28 December over the alleged handling of criminal proceeds, one reported as converting or transferring benefits from another party's criminal conduct, under the 1992 corruption and drug-trafficking proceeds act. No conduct is described; details come only when the charges are read. The company is alleged to sit at the centre of a network that moved restricted Nvidia chips to China, a scheme the US Justice Department puts at about US$2.5bn (S$3.2bn).",
-    "MOF said on 21 December that Megaspeed, Monster Investment, Aurica and Luxuriate Your Life would be examined by a court-appointed inspector, Nicky Tan Ng Kuang, after accounts filed on 1 December showed a substantial rise in Megaspeed's FY2025 revenue and assets. Singapore's investigation into false declarations on server purchases began in February 2025."
-   ],
-   "geopolitical": "Shanmugam said on Monday that Singapore will not enforce American export law, and this is the alternative: a proceeds-of-crime charge under a 1992 statute rather than anything about chips. It answers Washington's \"broad-brush\" complaint with a domestic prosecution, eight days before the Section 301 comment period closes on 5 January.",
-   "socioeconomic": "A charge for handling criminal benefits reaches money rather than hardware, and the inspector's remit over four companies reaches further than a criminal case can. For the cloud trade routed through Singapore, the signal is that booking and financing a transaction here is enough to attract a charge even where, as Shanmugam said, most of the chips never arrived."
-  },
-  {
-   "headline": "THE COE CALENDAR IS PUT BACK A WEEK TO REBUILD THE SYSTEM BEHIND IT",
+   "headline": "THE POLICE PUBLISH THE RAMPAGE TIMELINE AND THE EXPERTS REFUSE TO BLAME MENTAL ILLNESS",
    "breaking": false,
    "summary": [
-    "The LTA told motor dealers in a circular dated 23 December that every certificate of entitlement bidding exercise from January to March 2027 moves back a week, the first round shifting from 4-6 January to 11-13 January and leaving a three-week gap instead of the usual two. The stated reason is system changes preparing for changes to the COE regime in the first half of 2027; schedules moved the same way for the vehicle tax changes of 2013 and 2017.",
-    "It lands a day after Category B fell 30.2 per cent to S$90,001, and moves the next tender to after the Singapore Motorshow of 7-10 January rather than before it, which dealers expect to push premiums up: Tan Chong's Ron Lim put the Category B rebound at roughly S$113,000 to S$118,000, and Kah Motor's Nicholas Wong said there is now \"no chance\" of a further fall. The EV Early Adoption Incentive expires on 31 December and the Vehicular Emissions Scheme is scaled down from 1 January, cutting the maximum combined rebate from S$30,000 to S$20,000."
+    "Special Operations Command officers had assessed there was no risk to other road users or to police before firing, the Singapore Police Force told The Straits Times in an account published on Friday. The employer called 999 at 6.52pm on 23 December — his colleague \"say that he wants to go drive see alien\" and \"I fear he might cause harm and danger to other road users\" — and the bus was located at 7.08pm. About 20 Traffic Police and 30 SOC officers were deployed over a 90-minute pursuit in which officers leapfrogged ahead to clear traffic rather than force a stop, because immobilising a heavy vehicle risks a loss of control. The ramming began at 8.46pm on the CTE; the driver was shot and stopped on the BKE at 9.10pm and died of gunshot wounds to the upper torso.",
+    "Mental health specialists and veteran driving instructors told ST the existing vocational-licence checks are adequate, and rejected the idea that a psychiatric history should disqualify a driver. Applicants with a history of anxiety, depression, schizophrenia or bipolar disorder already need a psychiatrist's or physician's memo certifying fitness to drive a public service vehicle. Clinical psychologist Cherie Chan distinguished a diagnosis from an \"altered state of mind\", and the experts warned that online speculation would entrench stigma while investigations are still open."
    ],
-   "geopolitical": "Nothing external, but the review is the point. The LTA has proposed merging Categories A and B and introducing value-based fees and rebates, and a bidding system does not need downtime for a schedule change — it needs it for new logic. Dealers expect the design in January or at the February Budget.",
-   "socioeconomic": "The three-week gap and the motorshow fall on the same side of the expiring EV incentive, so buyers face a rebate cut of up to S$10,000 and a premium rebound at once. A longer gap lets dealers accumulate orders, which historically raises premiums: the cheapest Category B in three years may have been available for one week only."
+   "geopolitical": "Publishing the minute-by-minute decision record within two days, including why the bus was not forced to stop earlier, pre-empts an inquiry the Home Team cannot control — the same instinct as Shanmugam stating the lethal-force rule within hours.",
+   "socioeconomic": "The pressure after an incident like this runs towards screening everyone who holds a vocational licence, and the specialists have moved first to say that would cost tens of thousands of drivers their livelihoods without predicting the next episode. Whether that holds will be decided by what the firearms investigation finds, not by the expert consensus."
+  },
+  {
+   "headline": "A SINGAPORE DEVELOPER IS SUED IN TOKYO IN JAPAN'S FIRST DATA CENTRE CASE",
+   "breaking": false,
+   "summary": [
+    "Eight residents of Akishima in western Tokyo filed for an injunction at the Tokyo District Court on Friday against GLP Japan — the Japanese arm of the Singapore-based logistics and data centre group, now owned by US-based Ares Management — and four special-purpose companies, to halt three logistics centres and eight data centres planned on a 58.8ha former golf course. Their lawyers say it is the first suit in Japan brought directly against a data centre developer. The plaintiffs argue the complex violates their rights to life, health and peaceful living; metropolitan government mediation collapsed in August, and a protest was held outside GLP's Tokyo office on 18 December.",
+    "Construction of the logistics buildings has started, but no building permit has yet been issued for the data centres. \"We couldn't sit and watch,\" said Shunichi Teranishi, co-head of the citizens' group. \"The only route left for us was this injunction suit.\""
+   ],
+   "geopolitical": "Siting, not chips or power, is becoming the binding constraint on AI capacity in dense Asian cities, and a first injunction suit gives every affected neighbourhood a template. Singapore has sold itself as the regional base for this business; its developers now carry a litigation risk abroad that does not exist at home, where land is allocated rather than contested.",
+   "socioeconomic": "The permit for the data centres is still outstanding, so an injunction would bite before the expensive construction rather than after it — the point in the cycle where a court order actually changes the project. Capital committed to Japanese data centre pipelines will reprice on how the Tokyo District Court treats the right to peaceful living."
+  },
+  {
+   "headline": "THE CAUSEWAY GETS A DIGITAL IDENTITY ON 1 JANUARY",
+   "breaking": false,
+   "summary": [
+    "Malaysia's Home Ministry said on Friday that foreigners using the MyNIISe immigration app will be issued biometric-based Foreign Digital Identification numbers from 1 January 2027, on a \"One Individual, One Digital Identity\" basis, to tighten identity checks and cut forgery. Existing registered users will have numbers generated automatically and emailed to them; new users must enrol their biometrics first. The ministry stressed MyNIISe remains voluntary: travellers who do not use it can still clear with a physical passport at NIISe autogates, subject to eligibility, or at manual counters.",
+    "It lands with the change that is not voluntary: from the same date every Singapore passport holder must file a Digital Arrival Card within three days of arrival, through MyNIISe or the NIISe portal and with a new health declaration, ending the exemption Singaporeans have held since 2023."
+   ],
+   "geopolitical": "Kuala Lumpur is assembling a single identity spine under the whole crossing — arrival card, digital ID, autogates — in the year before the Johor Bahru rail link opens and immigration for both countries sits inside one Woodlands building. Whatever Malaysia standardises now is what Singapore will have to interoperate with then.",
+   "socioeconomic": "Roughly a third of a million people cross the Causeway on a busy day, and the January change moves the friction from the booth to the phone: the clearance is faster for those enrolled and slower for those who are not. For Singaporeans the practical effect is that a day trip now begins with a form."
   }
  ],
  "word": {
-  "word": "panopticon",
+  "word": "casuistry",
   "pos": "noun",
-  "pronunciation": "pan-OP-ti-kon",
-  "definition": "A structure arranged so that everyone inside can be watched at any moment from one point; by extension, any condition in which people behave as though they may always be observed.",
-  "etymology": "Coined by Jeremy Bentham in 1787 from Greek pan-, all, and optikon, of sight, for a circular prison in which one unseen warder could watch every cell. His point was that the watching need not be constant, only possible.",
-  "example": "The Amsterdam court did not find that Meta's glasses were recording everyone; it found that nobody could tell whether they were, and took them off the Dutch market because a street in which any spectacles might be a camera is a panopticon with no warder."
+  "pronunciation": "KAZH-oo-is-tree",
+  "definition": "Reasoning that applies general rules to particular cases; now used almost always in the second sense, of clever argument employed to evade an obligation or to excuse what the rule plainly forbids.",
+  "etymology": "From Latin casus, a case or fall, through French casuiste. It began as a respectable branch of moral theology — the study of how a principle bears on a hard case — and acquired its bad name in the seventeenth century, when Pascal mocked the Jesuits for case-reasoning a sin into permission.",
+  "example": "Russia's defence ministry counted 3,210 Ukrainian violations of a truce in which it fired drones and artillery of its own and called its own breaches minor — casuistry fine enough to let a ceasefire be both honoured and ignored for forty-eight hours."
  }
 }
