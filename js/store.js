@@ -225,6 +225,28 @@ function migrate(s) {
     changed = true;
   }
 
+  // Running again from Mon 28 Dec 2026 (see hm-plan.js): the 10k trial's Tue
+  // 29 slot goes, and Monday gets the first easy run back. Left alone: a hard
+  // run they've moved, a Monday they've blocked or already put a run on, and
+  // the gym slots, which the owner moves themselves. Opened after Monday with
+  // no run logged, Monday stays empty rather than showing as missed.
+  if (!s.migrations.backDec2026) {
+    if ((s.owner || (s.hmOptIn && !s.customPlan)) && s.plan) {
+      const ranOn = key => (s.runs || []).some(r => r.date === key);
+      if (s.plan['2026-12-29']?.am === 'run-hard' && !ranOn('2026-12-29')) {
+        delete s.plan['2026-12-29'].am;
+        if (!Object.keys(s.plan['2026-12-29']).length) delete s.plan['2026-12-29'];
+      }
+      const mon = s.plan['2026-12-28'] || {};
+      const hasRun = Object.values(mon).some(k => String(k).startsWith('run'));
+      if (!hasRun && !mon.am && !s.blocked?.['2026-12-28'] && (dateKey() <= '2026-12-28' || ranOn('2026-12-28'))) {
+        s.plan['2026-12-28'] = { ...mon, am: 'run-easy' };
+      }
+    }
+    s.migrations.backDec2026 = true;
+    changed = true;
+  }
+
   // No off weeks before January after all (14 Nov 2026, see hm-plan.js). The
   // weeks of 23 Nov and 14 Dec were off, so the planner holds nothing there:
   // their sessions go in, on days still empty. The weeks after them were

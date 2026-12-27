@@ -61,6 +61,15 @@
 // those runs feel normal, else it swaps with that Thursday's easy run. The
 // sickDec2026 migration in store.js clears the two missed slots and turns
 // Tue 22's planned hard run into an easy one.
+// 27 Dec 2026: sick right through to Sun 27 Dec, so the week of 21 Dec is
+// dropped whole. The owner expects to run again on Mon 28 Dec and asked for
+// the week to be planned around that: 5 km easy Monday, 6 km easy Thursday,
+// 10 km easy Saturday (21 km, the same shape as 9 Nov's comeback). The 10k
+// trial is dropped, not moved: a flat-out 10 km days after nine days sick
+// would be slow for the wrong reason, so the paces reset from it would be
+// wrong too. The 20 Feb checkpoint judges the goal instead. Push sits on
+// Friday, the owner's rule until February. The backDec2026 migration in
+// store.js moves the planner's runs to match.
 //
 // The owner's, plus any friend who switches on a copy. A friend can instead
 // load a plan of their own from a file: that lives only on their phone (see
@@ -154,9 +163,10 @@ const HM_WEEKS = [
     sessions: [push(), tue('25 min tempo @ 4:50–4:55 — 8 km'), lower(3), thu('7 km easy + 6 strides (20 s relaxed-fast, 60–90 s walk)'), sat('14 km easy')] },
   { mon: '2026-12-14', phase: 'Lighter week', note: 'Lighter on purpose (your call, 16 Dec): a week of heavy load-bearing training, so running drops from 32 km to about 24. Two 10-min blocks instead of three, and a 12 km long run instead of 16. Legs heavy from training on the hard-session day? Run it as 5 km easy instead. Don\'t add to this week. Sick Sat 19–Sun 20 Dec: the weekend\'s hard run and long run are dropped, not made up.',
     sessions: [push(), drop(tue('2×10 min @ 4:50, 2 min jog — 7 km. Run the 10 min by effort: comfortably hard, heart rate settling around 175–185; ease off if it climbs past ~185. Outdoors in the heat that is usually 5:00–5:10; on the treadmill at 1%, 4:50 is fine.')), lower(3), thu('5 km easy'), drop(sat('12 km easy — practise a gel'))] },
-  { mon: '2026-12-21', phase: 'Comeback', note: 'Back from being sick (Sat 19–Sun 20 Dec): everything this week is easy, and the 800s are dropped. Run only once you\'ve had a full day without symptoms (48 h after any fever); if Tuesday is too soon, skip it rather than moving it. Strides on Thursday only if you feel completely normal (add them with + Strides). Gym the same: back once you feel normal.',
-    sessions: [push(), tue('5 km easy — only after a full day without symptoms; otherwise rest', 'run-easy'), lower(2), thu('6 km easy'), sat('12 km easy — practise a gel')] },
-  { mon: '2026-12-28', phase: 'Build', note: 'Run the 10k trial only if last week\'s comeback runs felt normal. If they didn\'t, swap it with Thursday\'s easy run: the trial on Thursday, 7 km easy on Tuesday.', sessions: [push(), tue(`10k TIME TRIAL: 2 km easy + 4 strides, then 10 km at even effort, 1 km easy — 13 km. ${TT_NOTE}`), lower(3), thu('7 km easy'), sat('12 km easy — practise a gel')] },
+  { mon: '2026-12-21', phase: 'Comeback', note: 'Back from being sick (Sat 19–Sun 20 Dec): everything this week is easy, and the 800s are dropped. Run only once you\'ve had a full day without symptoms (48 h after any fever); if Tuesday is too soon, skip it rather than moving it. Strides on Thursday only if you feel completely normal (add them with + Strides). Gym the same: back once you feel normal. Still sick through Sun 27 Dec: the whole week is dropped, not made up.',
+    sessions: [push(), tue('5 km easy — only after a full day without symptoms; otherwise rest', 'run-easy'), lower(2), thu('6 km easy'), sat('12 km easy — practise a gel')].map(drop) },
+  { mon: '2026-12-28', phase: 'Comeback', note: 'First week back after nine days sick, so everything is easy and there\'s no 10k trial. Monday\'s run is a test: if anything has moved to your chest, you\'re feverish, or it feels much harder than it should, stop and rest. Every run after it depends on the one before feeling normal. Strides on Thursday only if you feel completely normal (add them with + Strides). Long run heavy? Cut it to 8 km.',
+    sessions: [S(0, 'am', 'run-easy', '5 km easy — first run back, at a pace you could chat at'), drop(tue(`10k TIME TRIAL: 2 km easy + 4 strides, then 10 km at even effort, 1 km easy — 13 km. ${TT_NOTE}`)), S(2, 'night', 'pull', `${lower(2).text}. Light weights: first gym session back`), thu('6 km easy'), S(4, 'night', 'push', 'Push — keep it light'), sat('10 km easy')] },
   { mon: '2027-01-04', phase: 'Off', sessions: [], note: JAN },
   { mon: '2027-01-11', phase: 'Off', sessions: [], note: JAN },
   { mon: '2027-01-18', phase: 'Off', sessions: [], note: JAN },
