@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T07:10:00+08:00",
+ "coverage": {
+  "from": "2026-12-27T07:00:00+08:00",
+  "to": "2026-12-28T07:00:00+08:00",
+  "label": "Sunday 27 December 2026, 0700 SGT → Monday 28 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "TRUMP REFUSES TO SIGN THE CHIP LAW AND LETS IT TAKE EFFECT ANYWAY",
+   "breaking": true,
+   "summary": [
+    "Four days after telling NBC News he would sign the Export Controls Modernization Act \"soon, as it gets sent to me\", Trump wrote on Truth Social that he will not sign it: \"I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security.\" Taking no action lets it become law without him. Both chambers passed it unanimously, so a veto was overridable; not signing registers his objection without a second override vote, weeks after Congress overrode his Epstein files veto.",
+    "He called himself the \"lone voice of reason\", said farmers, drug manufacturers and taxpayers will be hurt, and wrote that \"one week ago, we had the Best Relationship with China in our History. Now, because of this hostile and insulting Legislation, that is all washed away.\" He said the law will make China \"greatly accelerate their Chipmaking process\", and his letter to lawmakers said an attack on Taiwan, impossible while he is president, is \"now inevitable\". Beijing's commerce ministry called it \"a serious interference in the sovereignty of other nations\" and an abuse of \"unilateral hegemony\", having promised countermeasures."
+   ],
+   "geopolitical": "A president who spent a week calling the law dangerous is now bound to enforce it, and the gap between statute and will is where Beijing will probe: licensing decisions, not the text, decide whether the controls bite before the Busan truce expires on 10 July 2027.",
+   "socioeconomic": "Chinese retaliation now has a target no presidential goodwill can trade away, making the threatened rare-earth export ban likelier and leaving the farm and pharmaceutical exporters Trump named exposed to countermeasures aimed at a law he says he opposes."
+  },
+  {
+   "headline": "SERBIA'S STUDENTS TAKE THE PRESIDENCY TWO WEEKS AFTER THE FACTORY BLASTS",
+   "breaking": true,
+   "summary": [
+    "Radomir Saicic, a 65-year-old chemistry academic at the University of Belgrade and a member of the Serbian Academy of Sciences and Arts, took 86.6 per cent against 9 per cent for outgoing interior minister and Socialist Party leader Ivica Dacic, on the student movement's count and a similar independent tally; official results are pending. \"We want a Serbia that other countries will look up to,\" he said. Aleksandar Vucic's Serbian Progressive Party boycotted the vote, citing detentions and abuse-of-power investigations, and turnout fell far below the nearly 70 per cent of the 25 October election that ended 14 years of his party's rule.",
+    "The Students List won that October election and picked former central bank governor Dejan Soskic as prime minister-designate last week, but his government is not expected to take office before mid-January, leaving Vucic's party in charge until then. The vote fell two weeks after the 12 December explosions at the Prva Iskra plant in Baric, one of Europe's few TNT producers, which killed 20 and injured more than 1,700; US and allied intelligence agencies suspect Russian sabotage, Moscow calls that \"entirely empty accusations\", and organised-crime prosecutors have asked Eurojust for help without publishing findings."
+   ],
+   "geopolitical": "The presidency commands the army and shapes foreign policy, and Saicic is a conservative who wants EU accession reforms but opposes sanctions on Russia: the movement that removed a pro-Moscow strongman has installed a head of state who will not break with Moscow either — the question hanging over the sabotage investigation he inherits.",
+   "socioeconomic": "Serbia's defence industry was one of the few able to replenish European ammunition stocks, and the new president inherits it with its largest explosives plant destroyed; whether Belgrade reaches the GRU decides if European buyers treat Serbian supply as a risk or a casualty."
+  },
+  {
+   "headline": "HEZBOLLAH CONFIRMS ITS COMMANDER DEAD AS ISRAEL WIDENS THE STRIKES",
+   "breaking": true,
+   "summary": [
+    "Hezbollah acknowledged that Bilal Abu Issa, its chief of staff, was killed in Saturday's strike on Dohat al-Hoss in Mount Lebanon, calling it a \"treacherous Israeli assassination\"; the Lebanese health ministry said two other people died. Israel struck again on Sunday: a weapons store the IDF said held a ready-to-fire launcher in a civilian area near a mosque in the Bekaa Valley, and a site at Jonta it said was used to make missiles. President Joseph Aoun called the strikes \"a dangerous escalation and a flagrant violation of Lebanon's sovereignty\". Eisenkot told his cabinet Israel is \"strong and determined against enemies\", and he and Avigdor Liberman jointly commended the military and Shin Bet for \"the successful eliminations\" of Abu Issa and of Shakib Awiwi, Hamas's West Bank headquarters commander, killed in Gaza City's al-Rimal district.",
+    "Hezbollah suspended the protests blocking the road to Beirut-Rafic Hariri airport so supporters could attend the funeral; Saturday's sit-in behind a sand berm was the longest yet and forced the cancellation of more than 30 Sunday flights."
+   ],
+   "geopolitical": "Israel has killed two Hezbollah military chiefs in thirteen months and extended the campaign from a Beirut suburb to the Bekaa in one weekend, Washington told in advance each time — making the June ceasefire a licence for Israeli targeting rather than a constraint, days before UNIFIL's drawdown begins.",
+   "socioeconomic": "Lebanon's recovery depends on an airport Hezbollah can close at will: more than 30 cancellations in a day, in the one season the diaspora returns and spends, is the cost of a ceasefire neither party treats as binding."
+  },
+  {
+   "headline": "A SECRET REPORT SAYS THE AIR FORCE WENT TO WAR WITH IRAN UNREADY",
+   "breaking": false,
+   "summary": [
+    "A roughly 80-page study by RAND analysts for Air Combat Command, \"Lessons Learned from Operation Epic Fury\", found that in the Iran war's first 40 days the Air Force spent about twice the munitions US Central Command had forecast, and that replenishing certain offensive weapons to the level a war with China would need could take five to 10 years. Reported by the New York Times from people who read it, the study also found too few personnel to vet targets and plan operations, and battle damage assessment so slow that Iran dug out and reused one bombed missile base before the assessment finished two to three days later. Communications outages, in one account up to 24 hours, pushed officers to pass targeting data over the commercial Signal app.",
+    "RAND and Pentagon spokesmen declined to confirm the contents and the Air Force declined to comment. The findings land ten months into a war Congress has never publicly examined: Jack Reed has summoned Pete Hegseth for 12 January, the NDAA died 56-42 over a limit on offensive Iran operations, and Trump told Eisenkot last week there is \"no immediate plan\" for further action."
+   ],
+   "geopolitical": "The report turns the deterrence argument into an inventory problem: if the stockpile is five to 10 years from what a China contingency requires, every further month of strikes on Iran is spent from the same magazine, and January's hearings become an argument about arithmetic rather than aims.",
+   "socioeconomic": "Replenishment on that scale is a decade of guaranteed munitions orders, and officers working around their own communications on a commercial app is the kind of finding that moves procurement money toward networks rather than airframes."
+  },
+  {
+   "headline": "UKRAINE HITS RUSSIA WITH ITS OWN BALLISTIC MISSILES FOR THE FIRST TIME",
+   "breaking": false,
+   "summary": [
+    "Zelensky said Ukraine struck a facility producing \"critical components\" for Russian missiles at Karachev in Bryansk region using exclusively its \"own missile and ballistic capabilities\" — a combination of FP-5, Neptune, Sapsan and FP-7 weapons — meeting the goal of putting Ukrainian ballistic missiles into operational use by the end of the year. The FP-7, built by Fire Point, has a reported range of about 200km and, per one Ukrainian military blog, travels at 1,500m a second, far harder to intercept than drones and more accurate than the Sapsan. Bryansk governor Egor Kovalchuk said three men were injured and more than 160 homes, two kindergartens, two schools and part of a university damaged, without mentioning the facility.",
+    "The Institute for the Study of War's Kateryna Stepanenko said owning them \"allows Ukraine to determine its own targets\", unregulated by partner countries. Russian drones killed one and injured six in Kyiv, one and injured 29 in Kremenchuk, and a pregnant woman in Mykolaiv region; Moldova reported four Russian drone violations of its airspace."
+   ],
+   "geopolitical": "Western capitals have governed Ukraine's deep strikes by controlling the missiles, as SpaceX did with Starlink in October; a home-built ballistic weapon removes that veto, and allied restraint over range and target sets becomes advisory the moment production scales.",
+   "socioeconomic": "Kyiv has built the one supply line no ally can switch off, and the damage at Karachev — kindergartens, schools and a university alongside the plant — is the accuracy still being bought at the cost of the civilian harm Ukraine protests when Russia inflicts it."
+  },
+  {
+   "headline": "A CARIBBEAN BLOC OFFERS TO MEDIATE AS TRUMP TALKS OF FREEING CUBA",
+   "breaking": false,
+   "summary": [
+    "Trump told Fox News \"we have a chance to free Cuba\" and said he was \"not happy\" about drones and missiles \"all over their country\", having said on Thursday he would decide within \"the next couple of weeks\" whether military action is necessary. An AFP analysis of flight data counted at least 22 tanker aircraft moved to Florida in recent days, alongside exercises near Guantanamo Bay and a Navy ship off the coast. CARICOM's 15 heads of government offered to act as interlocutor to \"avert military confrontation\", warning of \"serious impact\" on the region — but Guyana reserved its position and Trinidad and Tobago, which downgraded relations with Havana this week, dissociated itself. Mexico and Brazil also reject intervention.",
+    "Congressional opposition widened: incoming House speaker Hakeem Jeffries wrote that \"a war of aggression is not the answer\", Cory Booker warned against \"another unconstitutional and ill-conceived military conflict\", and Rand Paul asked \"can we not start a new war please, some of us are still trying to stop the last one\". Republican Carlos Gimenez, the only Cuban-born member of Congress, said toppling Havana would make Trump a hero. The Dominican Republic seized more than 70,000 gallons of diesel bound for Cuba aboard the Comoros-flagged MV Grace, inspected with help from US Customs and Border Protection and Homeland Security Investigations."
+   ],
+   "geopolitical": "The dissent runs through the hemisphere's own institutions: a bloc that cannot issue a unanimous statement about its neighbour carries no mediating weight, and Washington's Shield of the Americas partners are the ones who broke the consensus.",
+   "socioeconomic": "An oil embargo enforced by third-country seizures is already doing what an invasion is being debated for — blackouts, transport breakdown, a fuel economy run on smuggling — and each cargo stopped at a Dominican port deepens the humanitarian case CARICOM, Mexico and Jeffries cite against striking."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "A BANK LOSES CUSTOMERS' MONEY AND THE STATE NAMES THE AI TOOL",
+   "breaking": true,
+   "summary": [
+    "Maybank said the Maybank2u SG web banking platform was hit by a cybersecurity incident affecting about 1,160 customers, 138 of whom suffered unauthorised transfers totalling S$227,000; it will reimburse them. It detected \"unusual activities and transactions\" on 24 December, suspended web banking while keeping mobile, card and ATM services running, and cut individual transfer limits to S$800 for Fast, PayNow, Scan & Pay, telegraphic and overseas transfers, with the corporate daily online limit cut to S$50,000. MAS said just after midnight it is \"following up closely\" on containment and remediation and has alerted all financial institutions to exercise heightened vigilance.",
+    "Separately, the police and CSA said the recent breaches used AI-enabled agentic offensive frameworks including Artex — blamed for attacks on South Korean banks and Japanese companies and a campaign against hundreds of organisations worldwide — deployed by suspects based overseas, whose identities the police say they have established in some cases. The frameworks automate credential abuse, scanning, exploitation of misconfigurations and exposed API keys, and data extraction, letting one actor hit many organisations at once. Malaysia raised its own threat level to \"caution\" and its banks capped transfers at RM10,000 (S$3,100) on 19 December."
+   ],
+   "geopolitical": "Singapore and Malaysia raised alert levels in the same fortnight against the same tooling, and naming a framework used by identified people abroad turns a domestic breach wave into a question of foreign police cooperation — the one lever CSA cannot pull itself.",
+   "socioeconomic": "The wave has crossed from records to money: NHG Health's 1.1 million files cost patients their data, but S$227,000 left 138 accounts, and a bank that answers by cutting transfer limits to S$800 is rationing the payments system to buy time."
+  },
+  {
+   "headline": "NEARLY 19,000 FLATS REACH RESALE AGE IN 2027",
+   "breaking": false,
+   "summary": [
+    "18,939 HDB flats across 28 projects in 11 towns complete their five-year minimum occupation period in 2027, a 40 per cent rise on 2026's 13,480. Yishun has the largest supply at 3,638 across four projects, then Tampines North with 2,691, Punggol Northshore with 2,672 and Bidadari with 1,694. Four- and five-room flats are 11,266 of the cohort, nearly 60 per cent, with 5,577 two-room and 2,096 three-room units. Chee Hong Tat said this month that more than 34,000 flats reach MOP across 2027 and 2028, and that BTO launches from 2025 to 2027 will exceed the 55,000 target at more than 59,000.",
+    "Resale prices fell between 0.1 and 0.3 per cent over the first nine months of 2026, the first decline since the second quarter of 2019. Analysts expect the supply to moderate rather than reverse prices: 99.co's Luqman Hakim notes only 3 to 8 per cent of flats are resold in their MOP year, rising to 14 to 18 per cent by the end of the next, with 21,400 more due in 2028. Million-dollar deals ran to 1,497 in the first three quarters, 7.36 per cent of transactions against 6.35 per cent for all of 2025; a five-room flat at SkyParc @ Dawson set a record S$1.818 million in October."
+   ],
+   "geopolitical": "Singapore's housing settlement rests on the state controlling supply rather than prices, and a 40 per cent jump in MOP completions arriving with income ceilings raised to S$16,000 for families tests whether a market can be cooled without a cooling measure.",
+   "socioeconomic": "Two markets are separating inside one scheme: resale growth is flat while 26 per cent of newly MOP-ed flats resold this year fetched at least S$1 million against 8 per cent of all resales, so the supply arriving in Tampines, Punggol and Bidadari widens choice and the gap between flats at once."
+  }
+ ],
+ "word": {
+  "word": "peripeteia",
+  "pos": "noun",
+  "pronunciation": "per-uh-puh-TY-uh",
+  "definition": "A sudden reversal of fortune or circumstance, especially one that turns an action into its opposite; in criticism, the point at which a plot swings the other way.",
+  "etymology": "Greek peripeteia, a sudden change, from peripetes, falling around or suddenly changed — peri-, around, plus piptein, to fall. English took it in the 1590s from Aristotle's Poetics, where it names the turn on which a tragedy hinges.",
+  "example": "Serbia's presidency passing to a chemistry professor two months after students removed a fourteen-year ruling party is a peripeteia; Trump announcing on Sunday that he will not sign the chip law he promised on Wednesday to sign is merely a reversal."
+ }
+}
