@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T07:10:00+08:00",
+ "coverage": {
+  "from": "2026-12-28T07:00:00+08:00",
+  "to": "2026-12-29T07:00:00+08:00",
+  "label": "Monday 28 December 2026, 0700 SGT → Tuesday 29 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "AMERICAN WARPLANES BOMB HAVANA, AND THE BRIEFERS CONCEDE THERE WAS NO IMMINENT THREAT",
+   "breaking": true,
+   "summary": [
+    "US warplanes struck Havana shortly before 3am Cuban time on Monday (3pm SGT), hitting four warehouse units; Trump said a military facility and naval shipyard in the Port of Havana, 90 miles off Florida, were destroyed, and Reuters verified the images he posted as the Casablanca shipyards. He called it a \"precision strike\" on Cuba's \"offensive drone and missile program\" and \"a direct threat to our homeland\", but would not detail that programme, confirmed there was no sign of an imminent attack while saying \"something would have happened at some point\", warned \"if they don't come up with the right answer, we're not finished\", and said \"we want to see, ideally, a free Cuba\". Rubio telephones Cuban officials this week.",
+    "Miguel Díaz-Canel said one person was injured, called the rationale \"a ridiculous and pathetic story\" built as a pretext, said Cuba \"has neither acquired nor developed offensive weaponry to attack US territory\" and denied any talks with Washington. Cuba suspended diplomatic relations, will set a departure deadline for American diplomats and is ending US deportation flights. Russia, China, Iran and Macron condemned the strike, Guterres called it a violation of international law, and the Security Council meets in emergency session on Tuesday at 3pm GMT at Russian, Chinese and Cuban request. Weapons experts put Cuba's arsenal at Soviet-era missiles and short-range drones, and said those Trump pictured lacked the range to reach the mainland.",
+    "Rubio, Hegseth, DNI Jay Clayton and CIA director John Ratcliffe briefed the Gang of Eight on Monday and argued that the mere existence of Cuban drone capability justified force; lawmakers objected that the test would license strikes almost anywhere, and were told Cuba is unique by proximity. Schumer said nobody on the hour-long call \"could point to a shred of any direct or imminent threat\", nor explain the absence of consultation, and that from 3 January Trump will \"face a very different United States Senate\". Incoming Senate Foreign Relations chairman Chris Coons put war-powers measures, appropriations and nominations in play: \"This all comes down to funding.\" The Nasdaq and S&P 500 closed lower."
+   ],
+   "geopolitical": "Capability without imminence is the broadest use-of-force standard this administration has put to Congress, and the briefers' only limiting principle was geography. After capturing Venezuela's leader in January, Washington has now established that proximity is itself grounds for attack — a doctrine right-wing Latin American governments objected to alongside the left, which the Venezuela operation did not produce.",
+   "socioeconomic": "Of this Congress's war-powers resolutions only a non-binding one on Iran passed both chambers, so the Democrats' answer from 3 January is money rather than text: Pentagon appropriations and the confirmation queue become the instruments of a foreign-policy dispute, and a Caribbean strike a question about funding the government."
+  },
+  {
+   "headline": "TRUMP PUTS TAIWAN INSIDE CHINA AND TAIPEI CALLS IT ERRONEOUS",
+   "breaking": true,
+   "summary": [
+    "Taiwan's foreign ministry on Monday called the president's treatment of the island as Chinese territory \"erroneous\", said it does nothing for supply-chain cooperation with Washington, and restated that the People's Republic has never governed Taiwan and that neither is subordinate to the other. The trigger was Sunday's Truth Social post against the chip export law, in which Trump wrote that \"almost all Chips are made in China (Taiwan!)\"; Axios then obtained a text sent on his behalf to Republican lawmakers saying Taiwan \"is considered by everyone to be a part of China, whether you like it or not\".",
+    "It is the second time this month he has placed Taiwan in China and the second Taiwanese rebuke. Official US policy acknowledges Beijing's claim without endorsing it, and Washington remains the island's principal arms supplier; the State Department has not amended that language. Mao Ning restated Beijing's position, Nikki Haley said flatly that Taiwan is not part of China, and the British MP Alicia Kearns called the president \"utterly mistaken\"."
+   ],
+   "geopolitical": "Acknowledging Beijing's claim and endorsing it are the hinge of half a century of deterrence, and a president saying twice in a month that Taiwan is Chinese hands the Communist Party a concession no negotiation extracted. Whether or not the policy text changes, Taipei must now plan on the possibility that American ambiguity has become American agreement.",
+   "socioeconomic": "The remark came while opposing export controls on Taiwanese-fabricated chips, which is the commercial problem beneath it: the administration is treating Taiwan's foundries as a Chinese asset to bargain over rather than an allied one to protect. Taipei's reply pointedly tied the error to supply-chain cooperation, the one leverage it holds."
+  },
+  {
+   "headline": "TEHRAN READS A LEAKED AMERICAN OFFER AS PREPARATION FOR THE NEXT STRIKE",
+   "breaking": false,
+   "summary": [
+    "Foreign ministry spokesman Esmaeil Baghaei said on Monday that a leaked American proposal for direct negotiations was \"a piece of propaganda designed to prepare the ground for another attack on Iran\", called the leak part of Washington's \"cognitive warfare\", and described it as a message sent about three weeks ago rather than a formal letter. Axios and Israel's Channel 12 reported it as a confidential message from Vice-President Vance and Treasury Secretary Bessent dated 5 December, seeking talks without intermediaries such as Pakistan and Qatar. Fars said Iran never answered it.",
+    "Tehran's condition is unchanged — sanctions and the naval blockade come off before talks begin — and Baghaei objected that the American terms excluded sanctions relief from the opening stages. The Guardian reads the message as leaked to test whether economic pressure alone would bring Iran to a table where nothing was promised; Italy and France have separately approached Tehran about a European channel. Iran cited the Havana strike as further evidence of American disregard for the law on the use of force. Nothing new came from Hormuz in window, where CENTCOM's tally has stood at 174 vessels redirected since 20 December."
+   ],
+   "geopolitical": "This is the first American approach to Tehran since the July ceasefire collapse to be documented rather than rumoured, and it went over the heads of the intermediaries who have carried every message since. That Iran answered the leak instead of the message, and read it as cover for a strike, measures how little either side expects a channel to open.",
+   "socioeconomic": "Nothing moves in the strait while sequencing is the dispute: Washington wants talks before relief, Tehran relief before talks, and the blockade that cut oil exports to China stays either way. The IMF still assumes Hormuz shipments resume by March 2027 — a channel this leak did not create."
+  },
+  {
+   "headline": "PUTIN APOLOGISES FOR THE MISSILE FINLAND SHOT DOWN",
+   "breaking": false,
+   "summary": [
+    "Putin telephoned President Alexander Stubb on Monday, a call Stubb said Moscow initiated and that ran about 45 minutes, and admitted that the cruise missile Finland destroyed over its own territory on 23 December was Russian, blaming a technical malfunction. He said Russia \"recognises its responsibility and the seriousness of the incident\" and promised a thorough investigation; Stubb was blunter — \"he apologised to Finland for what had happened\". Putin also confirmed that a Russian An-124 crossed into Finnish airspace over the Gulf of Finland for about three minutes before correcting course for Kaliningrad, an incursion Finland dates to 25 December.",
+    "The Kh-101 was the first Russian cruise missile shot down by a NATO member over its own territory since the invasion began; similar missiles crashed in Poland at least twice this year. Stubb added that Russian forces had tried and failed to destroy it themselves over Lake Ladoga. Finland's foreign ministry summoned the Russian ambassador on Monday for the second time in under a week, its Border Guard is treating the violation as a crime and still investigating intent, and the two sides' officials meet on Tuesday."
+   ],
+   "geopolitical": "Moscow has refused to concede a single airspace violation in Poland, Romania or the Baltic states; conceding this one by telephone, with an apology, suggests it judged a NATO member's successful shoot-down worth settling rather than contesting. The explanation offered — malfunction — is also the one that keeps the incident out of Article 4.",
+   "socioeconomic": "An admitted malfunction is cheaper than an admitted attack but harder to repeat: Finland holds a Russian acknowledgement on the record, and the next object over the 1,340km border will be measured against a promise that such incidents will not recur."
+  },
+  {
+   "headline": "SEVEN RESEARCHERS PUT THE AI LABS' SAFETY REVIEWS UNDER OATH",
+   "breaking": false,
+   "summary": [
+    "Reuters reported on Monday the contents of sworn declarations by seven researchers who work at or left OpenAI, Anthropic or Meta this year, filed publicly by four state attorneys general alongside their December lawsuit. Made under penalty of perjury, they allege that the companies waived safety reviews, failed to build meaningful safeguards against espionage, and quietly abandoned commitments they were unlikely to meet. One former Anthropic employee said chief executive Dario Amodei had written internally that a standard meant to guard against models substantially aiding the production of advanced weapons was \"held together with bobby pins and duct tape\"; Anthropic declined to comment on the remark.",
+    "A former OpenAI employee said a safety researcher there circulated an internal post calling the forthcoming GPT-5.6 Sol \"the most misaligned model OpenAI has ever released\" and was later told he would not be promoted partly because of it; OpenAI denied this and Reuters could not identify the researcher. Both companies disputed rushing releases or ignoring internal criticism; Meta declined to comment. The suit by Rhode Island, Kentucky, New Hampshire and New Mexico, filed on 17 December, pleads public nuisance and strict liability for an \"ultrahazardous\" activity and asks the court to bar release of more advanced models until an independent process certifies them safe."
+   ],
+   "geopolitical": "Export controls govern where models are built; this filing is the first attempt to govern whether they are released at all, through a tort doctrine written for blasting and wild animals rather than any technology statute. A court that accepted it would set a standard no legislature has voted for, binding companies headquartered in none of the four states.",
+   "socioeconomic": "The evidence is now sworn testimony rather than reporting, which changes what plaintiffs, insurers and auditors may rely on. For a sector valued on the pace of model releases, an injunction pending certification is the first legal mechanism capable of stopping the release calendar."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "SINGAPORE CHARGES MEGASPEED OVER S$210 MILLION OF SERVERS",
+   "breaking": true,
+   "summary": [
+    "Megaspeed International took two charges in court on Monday over dealing with the benefits of criminal conduct, three days after summonses were served by e-mail. The first alleges that between about 11 January and 4 May 2024 it conspired with Aperia International for Aperia to transfer 512 Dell H800 servers worth US$142.8 million (S$186 million) to a firm called Superphi, representing Aperia's alleged criminal benefits; the second covers the same period to 16 February and 64 Asus H800 servers worth US$19.04 million representing the benefits of Aperia Cloud Services (II) — S$210.4 million of hardware in all. Senior Counsel Sreenivasan Narayanan appeared before District Judge Ng Cheng Thiam; the case was adjourned to 22 February.",
+    "Each count carries a fine of up to S$1 million or twice the value of the benefit, whichever is higher. The police said Megaspeed is the seventh company charged in the Nvidia chip investigations, that the cases are transnational across several jurisdictions, and that the Commercial Affairs Department began with suspected fraud by false representation before reconstructing the chain from purchase to transfer. Both Aperia entities were charged earlier over false declarations made when buying the servers. Alice Huang, Megaspeed's managing director from March 2023, was given a stern warning and barred from re-entry in November."
+   ],
+   "geopolitical": "Shanmugam said a week ago that Singapore would not enforce American law but would act against the abuse of another country's export conditions, and this is what that looks like: a money-laundering prosecution built on false declarations rather than US export rules, eight days before the Section 301 comment period closes. It answers the \"broad-brush\" complaint without conceding jurisdiction.",
+   "socioeconomic": "The quantified charge sheet — 576 servers, a named buyer, dates — is the first public account of how the diversion worked, and it describes a chain that ran through Singapore on paper. Seven companies charged sets the scale against which the inspector's report on Megaspeed and three related firms will be read."
+  },
+  {
+   "headline": "A SECOND HOSPITAL PUTS A NUMBER ON ITS BREACH",
+   "breaking": false,
+   "summary": [
+    "Mount Alvernia Hospital said on Monday that about 12,300 patient records may have been accessed without authorisation through an online services portal, exposing names, phone numbers, encrypted NRIC numbers and dates of birth. It became aware on 24 December, disclosed an unspecified \"IT security incident\" on Facebook on 26 December and gave the figure two days later, without saying when the access occurred. It found no evidence that medical records or financial information were taken, said patient care was unaffected, appointed forensic specialists and notified the PDPC, the police, CSA and the health ministry.",
+    "It is the second healthcare operator breached inside a week, after NHG Health and Synapxe disclosed on 25 December that about 1.1 million people's records were accessed between August and September. The PDPC is contacting the hospital for more information and CSA has given remediation advice. Providers stop accepting NRIC numbers as standalone proof of identity on 1 January."
+   ],
+   "geopolitical": "The police and CSA said on Sunday that this wave used agentic offensive frameworks run by suspects identified overseas, and a 12,300-record private hospital is the kind of target that only becomes worth attacking once the attacking is automated.",
+   "socioeconomic": "Four days from discovery to a published number is faster than the fortnight NHG Health and Koufu took, and with the PDPC promising stepped-up enforcement the interval is now itself being judged. These are also the first records in the wave where the NRIC number was encrypted, days before it stops being accepted as proof of identity anyway."
+  }
+ ],
+ "word": {
+  "word": "adventurism",
+  "pos": "noun",
+  "pronunciation": "ad-VEN-chuh-riz-uhm",
+  "definition": "The pursuit of risky or reckless action in politics or foreign policy, especially armed action taken for its anticipated effect rather than from necessity or a sober reading of the odds.",
+  "etymology": "From adventure, via French aventure and Latin adventura, 'things about to happen'. The political sense is a calque of the Russian avantyurizm, a Bolshevik term of abuse for revolutionary action undertaken without the conditions to sustain it, and it entered English through translations of Lenin and Trotsky in the 1920s.",
+  "example": "Briefers told the Gang of Eight that the mere existence of Cuban drones justified bombing Havana, a test lawmakers said would license adventurism almost anywhere; proximity was the only limit offered."
+ }
+}
