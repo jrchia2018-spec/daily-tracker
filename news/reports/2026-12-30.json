@@ -1,0 +1,103 @@
+{
+ "schema": 1,
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T07:08:00+08:00",
+ "coverage": {
+  "from": "2026-12-29T07:00:00+08:00",
+  "to": "2026-12-30T07:00:00+08:00",
+  "label": "Tuesday 29 December 2026, 0700 SGT → Wednesday 30 December 2026, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "BRITAIN AND FRANCE REFUSE TO BACK THE HAVANA STRIKE, AND THE HOUSE SETS A WAR-POWERS VOTE FOR 5 JANUARY",
+   "breaking": true,
+   "summary": [
+    "Both European permanent members broke with Washington at Tuesday's emergency Security Council session. Britain's ambassador Sarah MacIntosh said \"we have not seen the evidence that would justify, in international law, the military action taken on 28 December, and consequently cannot support it\", adding that \"Cuba's issues are not going to be solved militarily\". France's envoy said Macron \"deplored the US's military action against Cuba, which was undertaken in violation of international law\" — a line Trump had already dismissed by telling \"Emmanuel\" to attend to protests at home.",
+    "US ambassador Mike Waltz said Trump \"acted to protect the American homeland from a growing offensive military threat just 90 miles off of my home state of Florida\", and refused to \"dignify getting lectured on international law from a serial human rights abuser\". Cuba's Ernesto Soberón Guzmán accused Washington of \"using lies\" to justify an \"illegal military attack\". China's Fu Cong warned that substituting \"brute might for justice\" would \"be met with pushback\"; Russia and China both attacked the economic blockade. Guterres urged restraint days before leaving office as the first UN chief to depart with no successor chosen.",
+    "Waltz, who becomes White House press secretary on 1 January, told Fox News beforehand that \"all options are on the table\" and that Trump was \"determined one way or another to see a free Cuba on his watch\". Incoming Foreign Affairs chairman Gregory Meeks said a House war-powers resolution would be voted on \"January the 5, and we will pass it\", attached to rules legislation on the new Congress's first day; Schumer will file a Senate companion directing removal of US forces from hostilities with Cuba, and Kaine, Gallego and Schiff have introduced a privileged one. Senate Republican leader John Thune called neutralising the Cuban threat a national security imperative."
+   ],
+   "geopolitical": "Two allies have now put on the Security Council record that they cannot find a legal basis for an American strike — not a condemnation, but the harder statement that the evidence does not exist. That is a precedent other governments will cite the next time Washington asks them to accept a capability-based justification.",
+   "socioeconomic": "A joint resolution can be vetoed, so the 5 January vote is a rebuke rather than a brake: blocking the next strike would take roughly 30 House and 11 Senate Republicans, which nobody currently claims to have."
+  },
+  {
+   "headline": "SAUDI AIR STRIKES KILL UP TO 37 IN A YEMENI PORT CITY, WITH 238 STRIKES CLAIMED IN A DAY",
+   "breaking": true,
+   "summary": [
+    "The Houthi-run health department raised the toll from Monday's strikes on Mocha, a Red Sea port in Taiz province, to 35 dead and 12 wounded; Reuters put it at 37 and said it could rise further, and earlier counts ran at 15 and 28. Houthi military spokesman Yahya Saree said Saudi forces had flown 238 air and missile strikes across Sanaa and nine provinces in 24 hours. Al-Masirah reported strikes on the Ras Issa oil port in Hodeidah province and on schools. The figures come from Houthi-run bodies and none has been independently verified.",
+    "A Saudi-backed government official told Reuters \"we are targeting groups of armed Houthis\" and denied civilians were being hit; government forces separately claimed 36 strikes on fighters, reinforcements and vehicles in Taiz. The exchange follows the interception over Riyadh on 26 December whose debris killed two women, and Houthi claims of strikes on Jazan Port, Aramco facilities and the Uthmaniyah gas plant on 22 December. The 2022 UN-brokered truce, which had largely stopped coalition-Houthi fighting for four years, is now effectively finished."
+   ],
+   "geopolitical": "Saudi Arabia is fighting a second war while the Iranian one is unresolved, and it is doing so without the American air cover the 2015 coalition had — which is why a single day's tally is now counted in hundreds of sorties rather than in negotiated pauses.",
+   "socioeconomic": "Strikes on Ras Issa and Mocha put Yemen's two functioning Red Sea import points at risk in a country that buys almost all its grain and fuel abroad, so the cost lands first on food prices for a population already mostly dependent on aid."
+  },
+  {
+   "headline": "THREE TANKERS HIT MINES IN HORMUZ AND A QATARI GAS CARRIER IS STRUCK, AS TRUMP CLAIMS TOTAL CONTROL",
+   "breaking": false,
+   "summary": [
+    "The IRGC Navy said three tankers caught fire after striking naval mines in transit — one north of Khasab, two in the western strait — without naming the ships, their flags, cargoes or any casualties, and said they had been under US fighter cover. CENTCOM said an American aircraft destroyed an IRGC uncrewed surface vessel with precision-guided munitions on 28 December as it tried to lay mines after launching from Iran's central coast, and that technical work continues on whether it had already deployed any. The Guard dismissed CENTCOM's accounts as cover for an inability to control the waterway.",
+    "Qatar's Nakilat said its Q-Max carrier Bu Samra was struck by several unidentified objects while transiting on 28 December, damaging the vessel without injuring the crew; it named neither weapon nor culprit, and it is the fourth Nakilat LNG carrier reported hit this month. Trump said the United States has \"total control\" of the strait and that Iran is in its \"final period\". Tehran's position is unchanged: Esmaeil Baghaei called the American offer of direct talks \"not diplomacy\" while it excludes the blockade and sanctions, and its terms remain an end to fighting on all fronts, the lifting of the naval blockade and oil sanctions, and the release of frozen assets. United Against Nuclear Iran counts at least 53 laden tankers idling off the Iranian coast and transits averaging 35 vessels a day from 24 to 26 December."
+   ],
+   "geopolitical": "Mining is the one tactic that works whether or not Iran can contest the strait with ships: a hull holed by a mine under American air cover makes the claim of \"total control\" unsustainable at the exact moment it is made.",
+   "socioeconomic": "A fourth Qatari carrier hit in a month turns a shipping risk into a contractual one — insurers and buyers now price Qatari LNG on the assumption that any given cargo may not sail, which is a durable premium rather than a spike."
+  },
+  {
+   "headline": "FIVE AI CHIEFS AGREE TO TESTIFY TOGETHER ON 9 FEBRUARY",
+   "breaking": false,
+   "summary": [
+    "Incoming House Energy and Commerce chairman Frank Pallone set a 9 February hearing with Elon Musk, Sam Altman, Mark Zuckerberg, Sundar Pichai and Dario Amodei — the first time the five have shared a witness table. A committee spokesman said all agreed to appear voluntarily, with no subpoena issued. Separately, Senator Bernie Sanders invited six executives, Microsoft's Satya Nadella among them, to a Senate HELP hearing and said he would use subpoena power if they declined.",
+    "The hearing was fixed a day after sworn declarations by seven current and former researchers at OpenAI, Anthropic and Meta were filed with the four-state suit of 17 December, alleging waived safety reviews and quietly abandoned commitments. The New York Times reported on Tuesday that Meta's artificial-intelligence chief told a private company retreat that humans were \"retards\" whom AI would supplant. Anthropic is among the companies named, a conflict of interest for this pipeline."
+   ],
+   "geopolitical": "A voluntary appearance is a negotiated one, and the absence of subpoenas tells you the committee wanted attendance more than it wanted leverage — the firms arrive having set the terms of their own first joint questioning.",
+   "socioeconomic": "A hearing in February and an injunction sought in court aim at the same thing from opposite directions: testimony shapes any statute that follows, while the certification bar the states want would stop releases years before Congress writes one."
+  },
+  {
+   "headline": "GREECE SWITCHES OFF SOCIAL MEDIA FOR THE UNDER-15s FROM NEW YEAR'S DAY",
+   "breaking": false,
+   "summary": [
+    "Kyriakos Mitsotakis confirmed on Tuesday that Greece will bar under-15s from social media from 1 January 2027, a measure he announced in April on TikTok itself as \"difficult but necessary\". Age is set by birth year, so everyone born in 2013 or later is covered. Instagram, Facebook and TikTok fall inside the ban; messaging apps do not. Platforms, not parents, must enforce it through proportionate and reliable age verification, using \"age tokens\" that confirm age without exposing identity, with non-compliance exposed to penalties under the EU's Digital Services Act.",
+    "The digital governance ministry said Meta and TikTok have pledged to implement the rules; deactivation of under-age accounts begins in early January and is meant to finish by the end of February, with a first progress report on 15 January. Mitsotakis said Greece is the first European country to win European Commission approval for such a ban, and has pressed for an EU-wide rule. His New Democracy party carried the bill alone: the socialist Pasok abstained after proposing an under-13 ban with parental controls for 13- and 14-year-olds, and left-wing and nationalist parties voted against."
+   ],
+   "geopolitical": "Commission approval is the part that travels: it converts a national ban from a probable single-market infringement into a template, which is why Mitsotakis is selling the mechanism rather than the age.",
+   "socioeconomic": "Shifting enforcement onto platforms and giving them eight weeks to delete existing accounts makes age verification a routine condition of service in Europe, and the cost of building it falls on every platform, not only the three named."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "AN HIV TESTING DATABASE IS OFFERED FOR S$2,600 AS FOUR MORE BREACHES LAND IN A SINGLE DAY",
+   "breaking": true,
+   "summary": [
+    "Action for AIDS Singapore said it received an anonymous email on the afternoon of 28 December claiming data had been taken from the registration systems of its anonymous HIV testing and mobile testing services, with a ransom demand attached. The Straits Times found a dark web post uploaded on 27 December offering the database for US$2,000 (S$2,600) and claiming 16,853 anonymous test bookings between 1 July 2024 and 27 December 2026, holding email addresses, phone numbers, test results, sexual history, gender and age range; of 16,765 results listed, the seller claimed 132 were positive. The charity has notified its IT vendor, the police, the Communicable Diseases Agency and MOH, and is still verifying the claim.",
+    "Singapore Pools said close to half a million customers — about 494,000 — had names, identification numbers, addresses, dates of birth and nationalities accessed in an incident detected on 26 December, along with around 500 verification documents; the affected system was built by an unnamed third-party vendor, Singpass-verified users were unaffected, no ransom was demanded and betting accounts, passwords and balances were not touched. Endowus told clients an intruder used the access privileges of vendor Nightfall to download files on 24 December containing names, emails, residency status, broker account numbers and funding sources. IHH Healthcare, the country's largest private provider, restricted access to the Gleneagles, Mount Elizabeth, Mount Elizabeth Novena and Parkway East websites from 25 December after finding unauthorised access to contact-form submissions; clinical operations continue.",
+    "The four follow Mount Alvernia's 12,300 patient records on 28 December and NHG Health's 1.1 million. MOH disclosed in January 2019 that the records of 14,200 people diagnosed with HIV had been leaked by Mikhy Farrera-Brochez, who was jailed in the United States for using the stolen database to extort the Singapore government."
+   ],
+   "geopolitical": "Nothing.",
+   "socioeconomic": "Two of the four breaches ran through a third-party vendor, which is where the regulatory question now sits: Singapore's rules make the data holder accountable, but the holders here were compromised through software they bought, and nobody has yet been penalised for that chain."
+  },
+  {
+   "headline": "A SECOND FINANCE MINISTER WILL DELIVER THE BUDGET FOR THE FIRST TIME SINCE 2007",
+   "breaking": false,
+   "summary": [
+    "MOF said on Tuesday that Second Finance Minister Jeffrey Siow will deliver the Budget 2027 statement in Parliament on 12 February, covering the financial year from 1 April 2027. It is the first time since 2007 that the speech has fallen to the second finance minister rather than the finance minister — a portfolio PM Wong has held since May 2021. Tharman Shanmugaratnam did it in 2007 for then-PM Lee Hsien Loong; before him, Tony Tan stood in for Hon Sui Sen in 1983. Siow, 48, entered politics in May 2025 as an MP for Chua Chu Kang GRC and became Transport Minister and Second Finance Minister at the July 2026 reshuffle. Public consultations run to 6 January.",
+    "Analysts read it as deliberate exposure of fifth-generation leaders. Felix Tan said it distributes responsibility across the Cabinet and gives younger office-holders time to build their own credentials; NUS's Elvin Ong called it a test of whether their words land with Singaporeans; SMU's Eugene Tan said Wong wants to move quickly on renewal and noted the Budget statement is the year's second most important political speech after the National Day Rally. In a video on Tuesday Siow called 2026 a year of \"great uncertainty and volatility\" — the Middle East conflict, transboundary haze, higher US tariffs — while pointing to the Economic Strategy Review as the long-term work."
+   ],
+   "geopolitical": "Nothing.",
+   "socioeconomic": "Handing over the Budget separates the authorship of fiscal policy from the Prime Minister for the first time in five years, so February's reception is a readable verdict on Siow rather than on Wong."
+  },
+  {
+   "headline": "SINGAPORE OPPOSES THE USE OF FORCE AGAINST ANY STATE AND TELLS ITS CITIZENS TO LEAVE CUBA ALONE",
+   "breaking": false,
+   "summary": [
+    "MFA said on Tuesday it is \"deeply concerned\" by the 28 December strikes and opposes \"the threat or use of force against any state in contravention of international law and the principles of the UN Charter\", urging all parties to exercise restraint, avoid further escalation and resolve differences through dialogue. It confirmed no Singaporeans are e-registered in Cuba, and issued a separate advisory the same day telling Singaporeans to defer all travel there, to avoid military installations, government facilities and large gatherings, and to expect flight schedules to change at short notice."
+   ],
+   "geopolitical": "The formula is the one Singapore used on Ukraine and on Iran, and it is being applied to the United States: a small state's whole case is that the Charter rule binds the strong, so the statement costs nothing to make and everything to skip.",
+   "socioeconomic": "Nothing."
+  }
+ ],
+ "word": {
+  "word": "jus ad bellum",
+  "pos": "noun phrase",
+  "pronunciation": "yoos ad BEL-uhm",
+  "definition": "The body of international law governing whether a resort to armed force is lawful at all — who may use force, on what grounds and with what authority — as distinct from jus in bello, the law governing how a war once begun must be fought.",
+  "etymology": "Latin, literally 'right to war': jus, law or right, and bellum, war. Medieval canon lawyers and later Grotius used the phrase for just-war doctrine; the modern split between jus ad bellum and jus in bello hardened only in the twentieth century, once the UN Charter made the decision to go to war itself a legal question rather than a sovereign prerogative.",
+  "example": "Britain's ambassador did not argue that the Havana strike was disproportionate but that no evidence justified it \"in international law\" — a jus ad bellum objection, aimed at the decision to strike rather than at how it was carried out."
+ }
+}
