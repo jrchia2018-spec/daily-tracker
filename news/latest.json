@@ -1,102 +1,102 @@
 {
  "schema": 1,
- "date": "2026-12-31",
- "generatedAt": "2026-12-31T07:08:00+08:00",
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T07:10:00+08:00",
  "coverage": {
-  "from": "2026-12-30T07:00:00+08:00",
-  "to": "2026-12-31T07:00:00+08:00",
-  "label": "Wednesday 30 December 2026, 0700 SGT → Thursday 31 December 2026, 0700 SGT"
+  "from": "2026-12-31T07:00:00+08:00",
+  "to": "2027-01-01T07:00:00+08:00",
+  "label": "Thursday 31 December 2026, 0700 SGT → Friday 1 January 2027, 0700 SGT"
  },
  "global": [
   {
-   "headline": "SOMEONE WALKS OUT OF GOOGLE WITH THE CODE OF TWO FRONTIER MODELS",
+   "headline": "TRUMP WEIGHS A NEW BOMBING ROUND AND TEHRAN SAYS IT IS LOCKED AND LOADED",
    "breaking": true,
    "summary": [
-    "Google disclosed in a blog post on Tuesday that an attacker accessed and copied software code for two of its recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, from a cloud-based testing environment on 24 and 25 December — the first disclosed theft of AI technology from a major Silicon Valley firm, on experts' account. Alphabet filed under the SEC's material-cybersecurity-incident rules that it found \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data\". It has not said what was taken.",
-    "Google said it knew of attempts at other AI companies without naming them. A source told Reuters on Wednesday that Anthropic — a conflict of interest for this pipeline, so only listed sources are used here — detected and foiled similar attempts, with no indication anything was stolen and no impact to code, models or weights; Reuters could not establish a common actor. Mistral disclosed a \"security incident\" in its testing environments two days earlier. French Prime Minister Sébastien Lecornu said the same day that France faced an \"unprecedented wave in scale and intensity\", after a hacker defaced the National Assembly's website and took down an elections information site; a press-card body lost data on nearly 157,000 people on 22 December and a state property registry 81 million records the next day."
+    "Trump convened his national security principals on Wednesday, Pete Hegseth and Joint Chiefs chairman Dan Caine among them, to weigh resuming major combat operations; CENTCOM met on military options the same day. One option is Pickaxe Mountain, a suspected underground nuclear site, believed unfinished and never struck, where Israel thinks part of Iran's enriched uranium stockpile and advanced centrifuges are held. Trump told Axios on Thursday: \"We haven't made a decision.\" Foreign Minister Abbas Araghchi said Iran's military is \"locked and loaded\", and a senior Iranian security source promised \"a painful and full-scale, extra-regional war\".",
+    "December was the worst month for shipping since the war began: the Joint Maritime Information Centre counted at least 22 vessels struck in the Strait of Hormuz and the consultancy Marisks 44 across the Gulf and Gulf of Oman, with seven deaths. Iran has begun hitting ships it once spared, including Chinese-linked vessels, Iraqi tankers and those of mediating states. Brent closed about 7 per cent higher at US$90.33 a barrel, ending 2026 up 48 per cent. Iran lost its oil revenue this month for the first time in the Islamic Republic's history, and still demands the blockade and some sanctions go first."
    ],
-   "geopolitical": "Model weights are the asset every export control was built to protect; code taken from a testing environment routes around chips, licences and entity lists entirely, making the labs themselves the counter-intelligence problem rather than the shipping lanes.",
-   "socioeconomic": "Alain Bouillé of Cesin put the success rate of commodity AI attack tools against internet-facing systems at \"close to 100 per cent\" — which prices security as a permanent operating cost, not a one-off upgrade."
+   "geopolitical": "The timing is the argument: Democrats take both chambers on 3 January with war-powers resolutions drafted, so the window for unauthorised action closes this week — and the Crisis Group's Hamidreza Azizi reads a strike as an attempt to force talks with the instrument eleven months of war has shown fails.",
+   "socioeconomic": "A 7 per cent move on a rumour rather than an event shows how little slack the oil market has left, and the premium now arrives as bills — Singapore's electricity tariff rose 7.3 per cent this quarter on exactly this."
   },
   {
-   "headline": "RUSSIA TAKES OUT THE HEATING, THEN STOPS FIRING FOR FORTY-EIGHT HOURS",
-   "breaking": true,
-   "summary": [
-    "Russia launched what its defence ministry called a \"massive\" strike on Ukrainian energy, heating and water infrastructure in the early hours of Wednesday, hours before the second holiday ceasefire began at 11.01pm Kyiv time and ran to the evening of 1 January. At least eight civilians were killed and dozens injured; Kyiv, Odesa, Kryvyi Rih and Kharkiv lost power, heat and water, the whole Kharkiv region was cut off, Dnipropetrovsk went dark on DTEK's account, and more than 300 miners were briefly trapped underground. Zelensky said Ukraine had to cut nuclear generation after transmission lines were damaged, and that Putin \"wants people to feel no real relief from the ceasefire\". A Ukrainian strike on a grocery store and police station at Lgov in Kursk killed 15 by the governor's count, which Moscow called a \"heinous crime\".",
-    "Trump said he had spoken to Putin, who had released 1,000 prisoners and would swap 1,404 more, 702 a side, before the new year: \"I get the strong feeling that President Putin would like to end the War.\" The Kremlin said it initiated the call and that Trump \"insistently stressed\" his interest in ending it; aide Yuri Ushakov said Witkoff and Kushner would organise a fresh round in Abu Dhabi as early as January. The exchanges remain the only tangible result of the American effort."
-   ],
-   "geopolitical": "Striking the grid in the hours before a truce he agreed to sets the pattern: Moscow treats each window as a scheduled pause inside a campaign it still controls — the opposite of the confidence-building an Abu Dhabi round would need.",
-   "socioeconomic": "A grid attacked faster than it can be repaired turns a winter of outages into lasting de-industrialisation: Ukraine is cutting nuclear output for want of transmission lines, not fuel."
-  },
-  {
-   "headline": "THE CIA SAID CUBA'S DRONES COULD NOT REACH AMERICA",
-   "breaking": true,
-   "summary": [
-    "A CIA assessment from the last two months found that Cuba's homemade drones could not reach the continental United States and that Havana had not developed long-range capability, three sources told CNN, undercutting Trump's justification for Monday's strikes — \"not some remote or theoretical danger thousands of miles away. It was a direct threat to our homeland\". The drones were meant to defend against a US incursion, some Cuban officials opposed long-range weapons as a pretext for attack, and the photographs Washington published came from disaffected officials. The airframes use off-the-shelf Chinese commercial components, Beijing and Moscow being reluctant to ship drone technology there at all. Trump said on Tuesday that newer weapons \"could have been Iran\", whose IRGC keeps a limited presence there; Reuters reported he received Israeli intelligence last year claiming Iran had delivered drones to Cuba and that Mar-a-Lago might be a target.",
-    "Díaz-Canel told Radio Rebelde that surrender \"would be betraying all the generations that came before us\" and called the bombing \"totally ridiculous\". Germany joined Britain and France in finding the strike unlawful on the information presented, and ten independent UN experts called it an act of aggression. Trump hailed \"extremely good talks\" between Rubio and unnamed Cuban officials \"on an hourly basis\" while warning his patience is \"not unlimited\", hosting Shield of Americas leaders at Mar-a-Lago, where Milei gave \"full support\"."
-   ],
-   "geopolitical": "An hourly back channel while the president reserves the right to strike again is coercive diplomacy whose stated cause his own agencies contradict — and every state watching now knows capability, not conduct, is the threshold.",
-   "socioeconomic": "The demand is not disarmament but a change of government, with the blockade and sanctions still the instrument — which makes Cuba's fuel and food crisis the negotiating position rather than a side effect."
-  },
-  {
-   "headline": "A TANKER BURNS AT A SAUDI REFINERY AS THE HOUTHIS HIT FOUR SITES",
-   "breaking": true,
-   "summary": [
-    "The UK Maritime Trade Operations agency said a tanker was struck by an unidentified projectile at 1.46am GMT on Wednesday at the Aramco refinery in Jazan, near the Yemeni border, with the crew safe and no environmental impact found; the refinery processes 400,000 barrels a day. The Houthis then said they had hit four Saudi sites — two ports, Abha airport and a Riyadh power station — unconfirmed by Riyadh. The coalition said a projectile landed in Jazan region and damage was being assessed, after two civil-defence warnings in a day.",
-    "It follows Monday's Saudi strikes on the Houthi-held port of Mocha, put at 35 to 37 dead by Houthi-run bodies and Reuters, and the 26 December interception over Riyadh whose debris killed two women. Fighting between Riyadh and the Houthis resumed in July after four years of relative calm, a spillover from the war that began when the United States and Israel attacked Iran in February. The group has lately aimed at the Aramco and Public Investment Fund towers in the King Abdullah financial district; finance minister Mohammed al-Jadaan said last month the kingdom is \"resilient enough to withstand a prolonged conflict\". Nothing new came from Hormuz in window for a sixth day."
-   ],
-   "geopolitical": "With Hormuz shut the Red Sea coast is the alternative, and a refinery and an airport inside the kingdom are now routine targets — which turns Vision 2030 from a diversification programme into a defence budget.",
-   "socioeconomic": "Attacks on the second outlet for Gulf crude are what quarterly fuel contracts price; Singapore's regulator named exactly this when it raised the tariff hours later."
-  },
-  {
-   "headline": "THE NSA NAMES THE CURVES THAT AI HAS WEAKENED",
+   "headline": "THE CASE FOR THE HAVANA STRIKE SHRINKS AGAIN AND THOUSANDS CANNOT GET OFF THE ISLAND",
    "breaking": false,
    "summary": [
-    "The National Security Agency publicly identified on Wednesday the cryptographic algorithms it considers vulnerable to AI-assisted discoveries, urging organisations to abandon them for stronger encryption. It named a family based on elliptic curve cryptography — above all P-256, which secures traffic between users and much of the web — plus deprecated algorithms such as DSA and little-used pairing-based schemes. It puts specifics behind a cryptic 2 December announcement that AI companies had found a \"significant threat\" to encryption without saying where, which prompted American tech bodies to call for migration \"as soon as possible\" and sent Google and Mozilla off P-256-derived algorithms that week.",
-    "A senior administration official said the threat has not escalated since 2 December and that the purpose was to give less well-resourced organisations a road map, while declining to say whether adversaries have been observed breaking any of the algorithms; the official line that the threat is not \"immediate and widespread\" has never been explained. Google, Anthropic and OpenAI have restricted users' advanced cryptographic research since, and the NSA is weighing security clearances for AI-assisted codebreaking. Researchers have kept refining attacks on P-256 anyway, one announced this week; Bart Preneel of KU Leuven called it \"substantial progress in a short time\", none of it yet practical."
+    "Trump said on Thursday the United States is working to get stranded Americans out of Cuba, four days after the strikes halted commercial flights. Project DYNAMO estimates 5,000 to 12,000 are still there; the State Department will give no figure, saying it cannot reliably count citizens abroad, and advises sheltering in place and taking \"flights with connections in a safe third country\". American Airlines does not expect to reach Havana before Saturday. Travellers said US sanctions stop their cards working, and House Foreign Affairs Democrats accused the administration of failing to protect citizens.",
+    "The justification thinned again. Trump's claim that Cuba spent \"a lot of money\" in Minnesota and on Black Lives Matter rests on a 100-page State Department report of July that never alleges Cuba funded the organisation and mentions drones once, sourced to a Jerusalem Post aggregation of an Axios report. The FBI is not investigating the allegation and Minnesota investigators know of no link to protests there; the state's BLM chapter called the claim \"defamatory\". Miguel Diaz-Canel said Cuba \"will not kneel before the empire\", and Havana released a dissident arrested after the attack. Trump named EPA administrator Lee Zeldin acting UN ambassador \"effective immediately\" as Waltz becomes press secretary on 1 January."
    ],
-   "geopolitical": "An agency that hoarded cryptanalytic advantage for eighty years is publishing target lists, which is what a state does when it no longer believes the capability is exclusive — and clearances for codebreaking research would make mathematics a controlled technology.",
-   "socioeconomic": "P-256 sits in payment terminals, biometric passports and fare gates as well as browsers, so the migration cost falls hardest on those least able to find it, years before a practical attack exists."
+   "geopolitical": "Zeldin needs no new confirmation because the Senate already confirmed him for the EPA — a workaround that matters with Democrats taking that chamber within days, leaving the American case on Cuba argued by someone no senator has vetted for the job.",
+   "socioeconomic": "Up to 12,000 citizens are stuck in a country where their own government's sanctions stop their cards working, and the official answer is a third-country connection they buy themselves."
+  },
+  {
+   "headline": "AMERICA SHUTS ITS CAR MARKET TO CHINA FOR FIFTEEN YEARS AND TAXES CANADA'S AT 35 PER CENT",
+   "breaking": false,
+   "summary": [
+    "The White House said Trump signed the Connected Vehicle Security Act of 2026 on Wednesday after a near-unanimous vote in Congress. It bars the import, manufacture and sale of motor vehicles and related technologies associated with China, Russia, Iran or North Korea until 2042, extendable, hardening a shutout built from 2024's 100 per cent tariffs on Chinese electric vehicles and the Commerce Department's 2025 connected-car rule. Mao Ning said Washington had \"overstretched the concept of national security, and politicized and weaponized economic and trade issues\". China's car exports rose 52 per cent year on year through November, and its dealers' association expects 12 million exported this year against one million in 2019.",
+    "Hours later a White House fact sheet put another 10 percentage points on Canadian cars and parts, taking them to 35 per cent, effective in at least a week; Mark Carney has promised dollar-for-dollar retaliation, as he matched the summer duties on C$20 billion of goods. American-made content stays exempt, but the most exposed models are Canadian-built mass-market cars — the Honda Civic, CR-V and Toyota RAV4 Hybrid — whose thin margins leave least room to absorb a duty."
+   ],
+   "geopolitical": "A fifteen-year statutory ban is a different instrument from a tariff: the next president cannot lift it with a pen, and it tells allies weighing Chinese electric vehicles that the American market is shut to them until 2042.",
+   "socioeconomic": "\"Tariffs can take effect overnight, but automotive supply chains take months or years to reorganize,\" said former Ford executive Terence Lau — so the cost lands as sticker prices, then as repair bills and insurance premiums for people buying no car at all."
+  },
+  {
+   "headline": "THE NEW YEAR TRUCE HOLDS AND THE GRID DOES NOT",
+   "breaking": false,
+   "summary": [
+    "The second of three American-brokered 48-hour ceasefires largely held through Thursday. Russia's defence ministry alleged 420 Ukrainian violations while conceding an overall \"decrease in the intensity of fire\" along the whole front, and Kharkiv mayor Ihor Terekhov said a Russian drone killed a child in a car. Both sides pressed on with the exchange that is the only concrete product of recent US diplomacy: Zelensky said 350 Ukrainian servicemen came home on its second day and Russia said it received 700 of its own over 30 and 31 December, the fourth phase since 15 December. In a New Year's Eve address the president called the pause a chance \"to feel the silence\".",
+    "Most of the country entered 2027 on power cuts. The energy ministry said some consumers in the Donetsk and Kharkiv regions had been without electricity for over 24 hours after Wednesday's pre-truce strike on energy, heating and water infrastructure, which killed at least eight civilians; Kyiv was worst hit and industry is rationed. Russia's Investigative Committee raised the toll from Ukraine's strike on Lgov in Kursk to at least 23 dead and more than 39 injured, against the governor's 15 a day earlier. The third pause is set for 6 and 7 January."
+   ],
+   "geopolitical": "Moscow logged 420 violations and admitted the fighting fell anyway, which is the pattern of these windows: observed enough to be worth repeating, breached enough to be deniable — so each buys a holiday rather than a step toward the Abu Dhabi round the Kremlin promises.",
+   "socioeconomic": "Hitting the grid in the hours before a truce turns two days of ceasefire into two days without heat, and the damage outlasts the pause by weeks."
+  },
+  {
+   "headline": "NIGER'S DEADLINE ARRIVES WITH AN ENTIRE COMMUNITY ALREADY OUTSIDE ITS BORDERS",
+   "breaking": false,
+   "summary": [
+    "The junta's deadline for the Mahamid Arabs to leave Niger fell on 31 December, and tens of thousands had already gone. Interior Minister General Mohamed Toumba announced the expulsion in April, alleging that some of the community backed armed groups in the Lake Chad basin; state television alleged ties to Sudan's Rapid Support Forces, which the Mahamid deny. Officials in Nigeria's Yobe state say about 27,000 have crossed by camel and on foot and another 10,000 have gone to Chad; Human Rights Watch and the pastoralist group Observatoire Kisal, on 22 December, put the number driven out by then at up to 14,000 and said security forces had taken as many as 2,000 identity cards.",
+    "Rights groups call the order unlawful and warn it could leave thousands stateless, Observatoire Kisal's Binta Sidibe Gascon saying the authorities are \"punishing the actions of a few by unlawfully expelling the entire Mahamid community\". The Mahamid, also called the Diffa Arabs, are nomadic pastoralists who came from Chad and Sudan in the early 1970s fleeing conflict and drought, and some hold Nigerien citizenship. Bola Tinubu has closed selected crossings on the 999-mile border and a task force under security adviser Nuhu Ribadu is profiling the arrivals, who are living in makeshift tents. Niger tried to expel roughly 150,000 Mahamid two decades ago, and regional diplomatic pressure stopped it."
+   ],
+   "geopolitical": "The pressure that halted the 2006 order came from Niger's neighbours and its Western partners, and the junta has since traded those partners for Russia — so the test is whether Abuja and N'Djamena, now absorbing the people, can impose a cost Paris and Washington cannot.",
+   "socioeconomic": "The confiscated papers are the durable part: a pastoralist without civil status cannot register a birth, enrol a child or hold land on either side of the border, so an order dated to one day creates a cohort that outlives it."
   }
  ],
  "singapore": [
   {
-   "headline": "THE BREACH WAVE REACHES THE POLICE, AND THE BANKS PROMISE TO PAY",
+   "headline": "THE PRIME MINISTER MAKES CYBER DEFENCE HIS NEW YEAR MESSAGE AS FOUR MORE BREACHES LAND",
    "breaking": true,
    "summary": [
-    "The police said on Wednesday that more than 200 people's data was taken from two e-services — the Electronic Driver Data Information and Enquiry System and the Suspicious Transaction Reporting Office's SONAR — through a vendor's misconfiguration, EDDIES accessed on 5 October and 3, 25 and 26 December and SONAR on 25 and 26 December; names, NRIC numbers, dates of birth, licence classes, suspensions and disqualifications went. NHG Health and Synapxe said a further 246,000 of the 1.1 million already affected lost Healthier SG records — blood pressure, glucose and cholesterol readings, exercise and weight plans, vaccinations — traced to overseas IP addresses misusing a legitimate vendor session key. NTUC Health reported about 4,000 client, visitor and staff profiles from its six nursing homes' visitor system, found on 18 December; Thomson Medical disclosed an intrusion late on Wednesday without stating its scope.",
-    "MAS and CSA said the Maybank attack exploited a weakness in that bank's proprietary web banking authentication and a second that bypassed two-factor verification, that other key banks show no similar flaw, and that customers should keep PayNow, cash or cards available. The Association of Banks said banks will compensate customers for losses from a breach of their own or their providers' defences, and consider goodwill payouts otherwise. The LTA told motor dealers and scrapyard operators on 24 December to report suspected incidents immediately rather than verify them first."
+    "Lawrence Wong gave much of his third New Year message, on 31 December, to the attacks. Singapore is mobilising \"all available resources\", with officers working round the clock on critical infrastructure, but \"we must be prepared for more frequent and sophisticated attacks\", and hackers \"may well launch more damaging attacks aimed at disrupting essential services\" rather than stopping at the data used in scams. December brought more cyberincidents than the preceding four months combined; the Cyber Security Agency says monthly reports since September run at three times the January-to-August average, and it raised the National Cyber Threat Alert Level on 21 December. Health Minister Ong Ye Kung said healthcare is a \"key area of attack\", that ransom demands were made and that no provider paid, since paying \"does not stop the attacker from still selling the information online\"; internet-facing systems linked to core ones may be disabled, and Tan Kiat How will make a ministerial statement in January.",
+    "Four more disclosures followed. Action for AIDS put about 2,100 clients' \"potentially identifiable information\" in the breached registration system — mobile numbers, e-mails, HIV and sexually transmitted infection results and sexual-health data, most results negative, names and NRIC numbers not routinely collected — and has stopped collecting contact details. Cordlife shut a business application after the same dark-web seller listed 513 of its records, with delivery locations and pregnancy notes, beside Mount Alvernia's 12,253 patients and Lending Bee's 15,968 borrowers at US$2,000 (S$2,602) a set, taken by the seller's own account through web gaps that returned backend records without any login. A breach at vendor MHC Medical Network exposed Income Insurance and MSIG policyholders' names, NRIC numbers, bank account numbers and diagnoses, and IMDA's Pick! Network lost 224 parcel transaction records and 50 driver records."
    ],
-   "geopolitical": "The session key and the misconfiguration were both a vendor's, in a police system and a hospital cluster alike — so what Singapore has to defend is its suppliers' perimeter, which no national alert level reaches.",
-   "socioeconomic": "A sector-wide compensation pledge arrives before any statutory disclosure deadline: the banks have taken on liability the regulator has not yet written, and are buying it with lower limits and extra checks the customer pays for in friction."
+   "geopolitical": "Singapore takes the ASEAN chair having just shown the problem it must put on the agenda: most of the week's disclosures came through vendors, so a digital economy framework that does not reach third-party processors regulates the wrong party.",
+   "socioeconomic": "Refusing the ransoms and publishing them is a bet that transparency makes the country a worse target — but it also guarantees the files surface, and that cost falls on the 2,100 whose test results are in them."
   },
   {
-   "headline": "THE WAR SHOWS UP IN JANUARY'S ELECTRICITY BILL",
+   "headline": "THE CROSS-BORDER LINK CLEARS ITS TESTS AND NOW WAITS FOR A CERTIFICATE",
    "breaking": false,
    "summary": [
-    "SP Group said household electricity tariffs rise 7.3 per cent to 30.68 cents per kWh before GST for January to March 2027, from 28.59 cents, about S$7.86 more a month on an average four-room HDB bill; the overall tariff including non-households rises 2.09 cents. City Energy raised piped town gas 4.1 per cent, to 22.32 cents per kWh from 21.45. The Energy Market Authority attributed both to \"heightened tensions in the Middle East and renewed attacks on energy infrastructure and shipping\" raising fourth-quarter fuel costs, and said quarterly adjustments will keep tracking them. It reverses October's 10.4 per cent cut; 60.2 per cent of households were on the regulated tariff at 1 December.",
-    "The Finance Ministry said more than a million Singaporean HDB households get U-Save rebates of up to S$190 and up to half a month of service and conservancy charges in January, part of up to S$760 and 3.5 months across the financial year. FairPrice extended cut prices on fresh eggs and frozen chicken to end-February. In a video message PM Wong previewed additional support for households and businesses at the 12 February Budget alongside longer-term spending, arguing for buffers built now, in \"a position of fiscal strength\": \"We do not know when the next crisis will hit us.\""
+    "RTS Operations, the SMRT-Prasarana joint venture, said on 31 December that trial runs and system testing on the Johor Bahru-Singapore Rapid Transit System Link are complete and that the next step is third-party safety certification and operating licences from the two grantors, Singapore's Land Transport Authority and Malaysia's Transport Ministry. Needing more time for those approvals is why the opening slipped from December to February 2027, seventeen years after the link was first mooted. Trains will run from 6am to midnight, about five minutes each way.",
+    "The fares remain the contested part: S$9 from Woodlands North and RM9 (S$2.80) from Bukit Chagar, set on ridership studies and financial modelling. Malaysia's Transport Ministry said on 28 December it is preparing a Cabinet paper proposing a monthly pass for Malaysians who commute daily to Singapore, after complaints about cost; Singapore's Transport Ministry said on 30 December it has no plans to subsidise fares. Both noted that RTSO sets fares under the project's bilateral agreements."
    ],
-   "geopolitical": "Lawrence Loh's formulation is the honest one — the tariff outlook is the Iran conflict outlook — making a quarterly utility bill the most widely felt instrument of a war Singapore is not in.",
-   "socioeconomic": "Rebates and tariffs both move quarterly, so the offset holds only while fuel does; the Budget's choice is whether support stays a rebate indexed to nothing or becomes structural."
+   "geopolitical": "The risk is regulatory and bilateral at once: two national regulators must certify the same system, so the first deadline this project would meet rests on a certificate nobody has issued.",
+   "socioeconomic": "A daily commuter pays RM9 one way where a Singaporean pays S$9, and only one government is considering a pass, so the cheaper side of the border is also the side getting relief."
   },
   {
-   "headline": "THREE THOUSAND EIGHT HUNDRED SINGAPOREANS SAY THE GRADES MATTER TOO MUCH",
+   "headline": "SCHOOL BUS FARES ARE NOW TIED TO THE PRICE OF DIESEL",
    "breaking": false,
    "summary": [
-    "The Education Ministry said more than 3,800 people have taken part in its Education Conversations since the series began in April, with more than 600 written submissions, and that there was broad agreement that less emphasis should fall on academic results and that students need more room to pursue interests beyond the classroom. Participants raised the high-stakes nature of the PSLE and Direct School Admission and possible refinements to both, and argued co-curricular activities should not become another arena for competition; the ministry said a fast-changing future demands empathy, curiosity and working with others.",
-    "MOE acknowledged that the competition is driven by labour-market conditions and a premium on particular schools and pathways, and that \"many parents would like their children to have more room to learn, explore and grow, but worry about their children's future if they ease off\" — tied to a 2026 Institute of Policy Studies study. Addressing it needs changes beyond schools, it said, to build confidence in many paths to success. The series continues into 2027 with a public session on 30 January, alongside talks with the youth group MAJU, REACTOR School, parent support groups, teachers and academics."
+    "The Education Ministry is replacing ad hoc fuel surcharges with a formula from January. Operators bidding for primary school bus contracts must propose both a maximum fare and a fixed percentage surcharge cap for every 50-cent rise in diesel above an October 2026 baseline, both weighed in awarding the contract; the ministry will review monthly Department of Statistics diesel data each quarter and tell operators, through their schools, whether a surcharge may be levied. None is allowed if diesel has risen less than 50 cents. About 50 primary schools whose contracts expire at the end of 2026 come under it first, and every government and government-aided primary school follows as its contract is retendered.",
+    "Operators on existing contracts may charge up to 19 per cent from January to March, against 17 per cent in September and October; Tao Nan School told parents on 29 December that its operator, F1 Transport, will charge 17 per cent for the first quarter. Pupils on the ministry's Financial Assistance Scheme keep subsidies covering any surcharge increase in full."
    ],
-   "geopolitical": "A state that recruits on credentials is asking parents to stop optimising for them, which is a credibility problem rather than a curriculum one — and the answer MOE points to lies in hiring and wages, not exams.",
-   "socioeconomic": "The DSA is where the resource advantage is sharpest and a refinement would bite first; until one is specified the signal to a parent is that the PSLE still decides, so the tuition spend stays rational."
+   "geopolitical": "The mechanism imports the Strait of Hormuz into a primary school fee: a quarterly diesel reading set by a war 6,000km away now decides what a parent pays, and the ministry has chosen to pass it through by rule rather than absorb it.",
+   "socioeconomic": "A formula is more predictable than a negotiation but in a year of rising fuel moves one way only, and because caps are set contract by contract two children at neighbouring schools can face different increases at the same diesel price."
   }
  ],
  "word": {
-  "word": "adduce",
-  "pos": "verb",
-  "pronunciation": "uh-DYOOS",
-  "definition": "To put forward evidence or a reason in support of a claim — to cite something as proof, especially in argument before a court or a deliberative body.",
-  "etymology": "From Latin adducere, 'to lead to' or 'bring forward', from ad- ('to') and ducere ('to lead'); the same root gives deduce, induce and conduct. In English from the early 17th century, almost always of evidence rather than of objects.",
-  "example": "Three sources told CNN the CIA had assessed that Cuba's drones could not reach the continental United States — which leaves the evidence adduced for Monday's strike contradicted by the government that gathered it."
+  "word": "ultima ratio",
+  "pos": "noun phrase",
+  "pronunciation": "UL-tih-muh RAT-ee-oh",
+  "definition": "The final argument; the last resort — especially force turned to when every other means of persuasion has failed.",
+  "etymology": "Latin, 'the last reasoning', from ultimus ('last') and ratio ('reckoning, argument'). It survives chiefly through ultima ratio regum, 'the last argument of kings', which Richelieu had cast on French cannon and Louis XIV kept there; Frederick the Great used ultima ratio regis on Prussian guns.",
+  "example": "Eleven months of blockade and bombardment have not moved Tehran, yet Washington is weighing the ultima ratio once more — an instrument the Crisis Group's Iran analyst says has failed every time it has been used."
  }
 }

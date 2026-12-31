@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T07:10:00+08:00",
+ "coverage": {
+  "from": "2026-12-31T07:00:00+08:00",
+  "to": "2027-01-01T07:00:00+08:00",
+  "label": "Thursday 31 December 2026, 0700 SGT → Friday 1 January 2027, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "TRUMP WEIGHS A NEW BOMBING ROUND AND TEHRAN SAYS IT IS LOCKED AND LOADED",
+   "breaking": true,
+   "summary": [
+    "Trump convened his national security principals on Wednesday, Pete Hegseth and Joint Chiefs chairman Dan Caine among them, to weigh resuming major combat operations; CENTCOM met on military options the same day. One option is Pickaxe Mountain, a suspected underground nuclear site, believed unfinished and never struck, where Israel thinks part of Iran's enriched uranium stockpile and advanced centrifuges are held. Trump told Axios on Thursday: \"We haven't made a decision.\" Foreign Minister Abbas Araghchi said Iran's military is \"locked and loaded\", and a senior Iranian security source promised \"a painful and full-scale, extra-regional war\".",
+    "December was the worst month for shipping since the war began: the Joint Maritime Information Centre counted at least 22 vessels struck in the Strait of Hormuz and the consultancy Marisks 44 across the Gulf and Gulf of Oman, with seven deaths. Iran has begun hitting ships it once spared, including Chinese-linked vessels, Iraqi tankers and those of mediating states. Brent closed about 7 per cent higher at US$90.33 a barrel, ending 2026 up 48 per cent. Iran lost its oil revenue this month for the first time in the Islamic Republic's history, and still demands the blockade and some sanctions go first."
+   ],
+   "geopolitical": "The timing is the argument: Democrats take both chambers on 3 January with war-powers resolutions drafted, so the window for unauthorised action closes this week — and the Crisis Group's Hamidreza Azizi reads a strike as an attempt to force talks with the instrument eleven months of war has shown fails.",
+   "socioeconomic": "A 7 per cent move on a rumour rather than an event shows how little slack the oil market has left, and the premium now arrives as bills — Singapore's electricity tariff rose 7.3 per cent this quarter on exactly this."
+  },
+  {
+   "headline": "THE CASE FOR THE HAVANA STRIKE SHRINKS AGAIN AND THOUSANDS CANNOT GET OFF THE ISLAND",
+   "breaking": false,
+   "summary": [
+    "Trump said on Thursday the United States is working to get stranded Americans out of Cuba, four days after the strikes halted commercial flights. Project DYNAMO estimates 5,000 to 12,000 are still there; the State Department will give no figure, saying it cannot reliably count citizens abroad, and advises sheltering in place and taking \"flights with connections in a safe third country\". American Airlines does not expect to reach Havana before Saturday. Travellers said US sanctions stop their cards working, and House Foreign Affairs Democrats accused the administration of failing to protect citizens.",
+    "The justification thinned again. Trump's claim that Cuba spent \"a lot of money\" in Minnesota and on Black Lives Matter rests on a 100-page State Department report of July that never alleges Cuba funded the organisation and mentions drones once, sourced to a Jerusalem Post aggregation of an Axios report. The FBI is not investigating the allegation and Minnesota investigators know of no link to protests there; the state's BLM chapter called the claim \"defamatory\". Miguel Diaz-Canel said Cuba \"will not kneel before the empire\", and Havana released a dissident arrested after the attack. Trump named EPA administrator Lee Zeldin acting UN ambassador \"effective immediately\" as Waltz becomes press secretary on 1 January."
+   ],
+   "geopolitical": "Zeldin needs no new confirmation because the Senate already confirmed him for the EPA — a workaround that matters with Democrats taking that chamber within days, leaving the American case on Cuba argued by someone no senator has vetted for the job.",
+   "socioeconomic": "Up to 12,000 citizens are stuck in a country where their own government's sanctions stop their cards working, and the official answer is a third-country connection they buy themselves."
+  },
+  {
+   "headline": "AMERICA SHUTS ITS CAR MARKET TO CHINA FOR FIFTEEN YEARS AND TAXES CANADA'S AT 35 PER CENT",
+   "breaking": false,
+   "summary": [
+    "The White House said Trump signed the Connected Vehicle Security Act of 2026 on Wednesday after a near-unanimous vote in Congress. It bars the import, manufacture and sale of motor vehicles and related technologies associated with China, Russia, Iran or North Korea until 2042, extendable, hardening a shutout built from 2024's 100 per cent tariffs on Chinese electric vehicles and the Commerce Department's 2025 connected-car rule. Mao Ning said Washington had \"overstretched the concept of national security, and politicized and weaponized economic and trade issues\". China's car exports rose 52 per cent year on year through November, and its dealers' association expects 12 million exported this year against one million in 2019.",
+    "Hours later a White House fact sheet put another 10 percentage points on Canadian cars and parts, taking them to 35 per cent, effective in at least a week; Mark Carney has promised dollar-for-dollar retaliation, as he matched the summer duties on C$20 billion of goods. American-made content stays exempt, but the most exposed models are Canadian-built mass-market cars — the Honda Civic, CR-V and Toyota RAV4 Hybrid — whose thin margins leave least room to absorb a duty."
+   ],
+   "geopolitical": "A fifteen-year statutory ban is a different instrument from a tariff: the next president cannot lift it with a pen, and it tells allies weighing Chinese electric vehicles that the American market is shut to them until 2042.",
+   "socioeconomic": "\"Tariffs can take effect overnight, but automotive supply chains take months or years to reorganize,\" said former Ford executive Terence Lau — so the cost lands as sticker prices, then as repair bills and insurance premiums for people buying no car at all."
+  },
+  {
+   "headline": "THE NEW YEAR TRUCE HOLDS AND THE GRID DOES NOT",
+   "breaking": false,
+   "summary": [
+    "The second of three American-brokered 48-hour ceasefires largely held through Thursday. Russia's defence ministry alleged 420 Ukrainian violations while conceding an overall \"decrease in the intensity of fire\" along the whole front, and Kharkiv mayor Ihor Terekhov said a Russian drone killed a child in a car. Both sides pressed on with the exchange that is the only concrete product of recent US diplomacy: Zelensky said 350 Ukrainian servicemen came home on its second day and Russia said it received 700 of its own over 30 and 31 December, the fourth phase since 15 December. In a New Year's Eve address the president called the pause a chance \"to feel the silence\".",
+    "Most of the country entered 2027 on power cuts. The energy ministry said some consumers in the Donetsk and Kharkiv regions had been without electricity for over 24 hours after Wednesday's pre-truce strike on energy, heating and water infrastructure, which killed at least eight civilians; Kyiv was worst hit and industry is rationed. Russia's Investigative Committee raised the toll from Ukraine's strike on Lgov in Kursk to at least 23 dead and more than 39 injured, against the governor's 15 a day earlier. The third pause is set for 6 and 7 January."
+   ],
+   "geopolitical": "Moscow logged 420 violations and admitted the fighting fell anyway, which is the pattern of these windows: observed enough to be worth repeating, breached enough to be deniable — so each buys a holiday rather than a step toward the Abu Dhabi round the Kremlin promises.",
+   "socioeconomic": "Hitting the grid in the hours before a truce turns two days of ceasefire into two days without heat, and the damage outlasts the pause by weeks."
+  },
+  {
+   "headline": "NIGER'S DEADLINE ARRIVES WITH AN ENTIRE COMMUNITY ALREADY OUTSIDE ITS BORDERS",
+   "breaking": false,
+   "summary": [
+    "The junta's deadline for the Mahamid Arabs to leave Niger fell on 31 December, and tens of thousands had already gone. Interior Minister General Mohamed Toumba announced the expulsion in April, alleging that some of the community backed armed groups in the Lake Chad basin; state television alleged ties to Sudan's Rapid Support Forces, which the Mahamid deny. Officials in Nigeria's Yobe state say about 27,000 have crossed by camel and on foot and another 10,000 have gone to Chad; Human Rights Watch and the pastoralist group Observatoire Kisal, on 22 December, put the number driven out by then at up to 14,000 and said security forces had taken as many as 2,000 identity cards.",
+    "Rights groups call the order unlawful and warn it could leave thousands stateless, Observatoire Kisal's Binta Sidibe Gascon saying the authorities are \"punishing the actions of a few by unlawfully expelling the entire Mahamid community\". The Mahamid, also called the Diffa Arabs, are nomadic pastoralists who came from Chad and Sudan in the early 1970s fleeing conflict and drought, and some hold Nigerien citizenship. Bola Tinubu has closed selected crossings on the 999-mile border and a task force under security adviser Nuhu Ribadu is profiling the arrivals, who are living in makeshift tents. Niger tried to expel roughly 150,000 Mahamid two decades ago, and regional diplomatic pressure stopped it."
+   ],
+   "geopolitical": "The pressure that halted the 2006 order came from Niger's neighbours and its Western partners, and the junta has since traded those partners for Russia — so the test is whether Abuja and N'Djamena, now absorbing the people, can impose a cost Paris and Washington cannot.",
+   "socioeconomic": "The confiscated papers are the durable part: a pastoralist without civil status cannot register a birth, enrol a child or hold land on either side of the border, so an order dated to one day creates a cohort that outlives it."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "THE PRIME MINISTER MAKES CYBER DEFENCE HIS NEW YEAR MESSAGE AS FOUR MORE BREACHES LAND",
+   "breaking": true,
+   "summary": [
+    "Lawrence Wong gave much of his third New Year message, on 31 December, to the attacks. Singapore is mobilising \"all available resources\", with officers working round the clock on critical infrastructure, but \"we must be prepared for more frequent and sophisticated attacks\", and hackers \"may well launch more damaging attacks aimed at disrupting essential services\" rather than stopping at the data used in scams. December brought more cyberincidents than the preceding four months combined; the Cyber Security Agency says monthly reports since September run at three times the January-to-August average, and it raised the National Cyber Threat Alert Level on 21 December. Health Minister Ong Ye Kung said healthcare is a \"key area of attack\", that ransom demands were made and that no provider paid, since paying \"does not stop the attacker from still selling the information online\"; internet-facing systems linked to core ones may be disabled, and Tan Kiat How will make a ministerial statement in January.",
+    "Four more disclosures followed. Action for AIDS put about 2,100 clients' \"potentially identifiable information\" in the breached registration system — mobile numbers, e-mails, HIV and sexually transmitted infection results and sexual-health data, most results negative, names and NRIC numbers not routinely collected — and has stopped collecting contact details. Cordlife shut a business application after the same dark-web seller listed 513 of its records, with delivery locations and pregnancy notes, beside Mount Alvernia's 12,253 patients and Lending Bee's 15,968 borrowers at US$2,000 (S$2,602) a set, taken by the seller's own account through web gaps that returned backend records without any login. A breach at vendor MHC Medical Network exposed Income Insurance and MSIG policyholders' names, NRIC numbers, bank account numbers and diagnoses, and IMDA's Pick! Network lost 224 parcel transaction records and 50 driver records."
+   ],
+   "geopolitical": "Singapore takes the ASEAN chair having just shown the problem it must put on the agenda: most of the week's disclosures came through vendors, so a digital economy framework that does not reach third-party processors regulates the wrong party.",
+   "socioeconomic": "Refusing the ransoms and publishing them is a bet that transparency makes the country a worse target — but it also guarantees the files surface, and that cost falls on the 2,100 whose test results are in them."
+  },
+  {
+   "headline": "THE CROSS-BORDER LINK CLEARS ITS TESTS AND NOW WAITS FOR A CERTIFICATE",
+   "breaking": false,
+   "summary": [
+    "RTS Operations, the SMRT-Prasarana joint venture, said on 31 December that trial runs and system testing on the Johor Bahru-Singapore Rapid Transit System Link are complete and that the next step is third-party safety certification and operating licences from the two grantors, Singapore's Land Transport Authority and Malaysia's Transport Ministry. Needing more time for those approvals is why the opening slipped from December to February 2027, seventeen years after the link was first mooted. Trains will run from 6am to midnight, about five minutes each way.",
+    "The fares remain the contested part: S$9 from Woodlands North and RM9 (S$2.80) from Bukit Chagar, set on ridership studies and financial modelling. Malaysia's Transport Ministry said on 28 December it is preparing a Cabinet paper proposing a monthly pass for Malaysians who commute daily to Singapore, after complaints about cost; Singapore's Transport Ministry said on 30 December it has no plans to subsidise fares. Both noted that RTSO sets fares under the project's bilateral agreements."
+   ],
+   "geopolitical": "The risk is regulatory and bilateral at once: two national regulators must certify the same system, so the first deadline this project would meet rests on a certificate nobody has issued.",
+   "socioeconomic": "A daily commuter pays RM9 one way where a Singaporean pays S$9, and only one government is considering a pass, so the cheaper side of the border is also the side getting relief."
+  },
+  {
+   "headline": "SCHOOL BUS FARES ARE NOW TIED TO THE PRICE OF DIESEL",
+   "breaking": false,
+   "summary": [
+    "The Education Ministry is replacing ad hoc fuel surcharges with a formula from January. Operators bidding for primary school bus contracts must propose both a maximum fare and a fixed percentage surcharge cap for every 50-cent rise in diesel above an October 2026 baseline, both weighed in awarding the contract; the ministry will review monthly Department of Statistics diesel data each quarter and tell operators, through their schools, whether a surcharge may be levied. None is allowed if diesel has risen less than 50 cents. About 50 primary schools whose contracts expire at the end of 2026 come under it first, and every government and government-aided primary school follows as its contract is retendered.",
+    "Operators on existing contracts may charge up to 19 per cent from January to March, against 17 per cent in September and October; Tao Nan School told parents on 29 December that its operator, F1 Transport, will charge 17 per cent for the first quarter. Pupils on the ministry's Financial Assistance Scheme keep subsidies covering any surcharge increase in full."
+   ],
+   "geopolitical": "The mechanism imports the Strait of Hormuz into a primary school fee: a quarterly diesel reading set by a war 6,000km away now decides what a parent pays, and the ministry has chosen to pass it through by rule rather than absorb it.",
+   "socioeconomic": "A formula is more predictable than a negotiation but in a year of rising fuel moves one way only, and because caps are set contract by contract two children at neighbouring schools can face different increases at the same diesel price."
+  }
+ ],
+ "word": {
+  "word": "ultima ratio",
+  "pos": "noun phrase",
+  "pronunciation": "UL-tih-muh RAT-ee-oh",
+  "definition": "The final argument; the last resort — especially force turned to when every other means of persuasion has failed.",
+  "etymology": "Latin, 'the last reasoning', from ultimus ('last') and ratio ('reckoning, argument'). It survives chiefly through ultima ratio regum, 'the last argument of kings', which Richelieu had cast on French cannon and Louis XIV kept there; Frederick the Great used ultima ratio regis on Prussian guns.",
+  "example": "Eleven months of blockade and bombardment have not moved Tehran, yet Washington is weighing the ultima ratio once more — an instrument the Crisis Group's Iran analyst says has failed every time it has been used."
+ }
+}
