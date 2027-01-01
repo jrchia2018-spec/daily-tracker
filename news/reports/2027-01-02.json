@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T07:05:00+08:00",
+ "coverage": {
+  "from": "2027-01-01T07:00:00+08:00",
+  "to": "2027-01-02T07:00:00+08:00",
+  "label": "Friday 1 January 2027, 0700 SGT → Saturday 2 January 2027, 0700 SGT"
+ },
+ "global": [
+  {
+   "headline": "TRUMP SAYS NOTHING IS IMMINENT, MEETS HIS COMMANDERS AGAIN, AND TEHRAN CALLS IN THE NEIGHBOURS",
+   "breaking": true,
+   "summary": [
+    "Asked on the Mar-a-Lago red carpet on Thursday whether fresh strikes were coming, Trump said: \"Well, I wouldn't tell you if we were going to be doing it — but they're misbehaving... Nothing imminent, but Iran is misbehaving.\" The Wall Street Journal then reported he met his national security team again on Friday on strike options, which Reuters could not verify. Araghchi, at a girls' school where 175 children and teachers were killed in the opening strikes, said \"we are ready for war, more ready than any time before\"; a senior official warned Washington and Israel would be \"responsible for the unprecedented global crisis\". Britain temporarily withdrew staff from its Tehran embassy and Prime Minister Andy Burnham convened a meeting on Iran.",
+    "Tehran also opened a door: its foreign ministry will host the foreign ministers of Turkey, Pakistan, Saudi Arabia, Qatar and Egypt on Sunday to show \"seriousness and good faith\", and Qatar's emir telephoned Trump about de-escalation and freedom of navigation. The strait answered after six quiet days: UKMTO logged two incidents off Sohar on Friday — a tanker hit on the port side by an unknown projectile, a second projectile landing in the sea, no casualties — while Iran's navy claimed four tankers exploded on mines. Explosions of unexplained origin were reported early on Saturday in Mashhad and Tehran."
+   ],
+   "geopolitical": "A six-nation table in Tehran is this war's first multilateral channel, and every capital invited is one the United States arms, hosts or bases in — making Sunday a test of whether Washington's partners can restrain it, two days before a Congress pledged to war-powers votes.",
+   "socioeconomic": "Oil rose more than 5 per cent on the strike reports alone, so the cost of a decision not yet taken is already in freight rates and fuel bills; Singapore's January tariff, up 7.3 per cent, was set on such a week."
+  },
+  {
+   "headline": "TRUMP'S OWN SPIES CALL CUBA'S DRONES DEFENSIVE, AND HE REACHES FOR A RED-SCARE STATUTE",
+   "breaking": false,
+   "summary": [
+    "A letter to Congress signed by CIA Director John Ratcliffe and DNI Jay Clayton, obtained by CNN from a White House official, says Cuba has accelerated a drone programme run since 2019 but is \"not capable of producing many advanced components\", depends heavily on China and possibly Russia for batteries, controls and navigation, and sees uncrewed systems as a cheap supplement to an ageing arsenal. It calls the programme defensive throughout and offers no evidence it could reach the mainland or that Havana intended to, warning only that \"if Havana perceived its regime stability were threatened, it could resort to a range of options\". Trump had called it \"a direct threat to our homeland\"; Senate Intelligence Committee chairman Mark Warner asked: \"If this was not an imminent threat, why now?\"",
+    "On Thursday Trump invoked the 1954 Communist Control Act, directing his attorney general to determine whether \"liability under the Communist Control Act may lie against persons and organizations involved with the Communist Cuban regime\", to stop \"extremist or seditious organizations\" in the United States conspiring with Havana. The Eisenhower-era law exposes party members seeking to overthrow the government to five years' imprisonment; courts narrowed it repeatedly and it has barely been used since. Raul Castro said Cubans would \"overcome all obstacles\"; Pope Leo XIV used his World Day of Peace address to urge the two capitals to talk."
+   ],
+   "geopolitical": "The stated justification has now been contradicted by the agencies that supplied it, which leaves proximity as the whole doctrine — and every government within reach of an American carrier reading the letter knows a drone workshop is now sufficient grounds.",
+   "socioeconomic": "Turning the argument inward is the durable part: threatening prosecution of Americans for an opinion about a foreign government chills speech long before any indictment, and a first-amendment challenge takes years the chill does not need."
+  },
+  {
+   "headline": "CONGO AND ITS REBELS STOP FIGHTING FOR A MONTH SO THE EBOLA RESPONSE CAN MOVE",
+   "breaking": false,
+   "summary": [
+    "The Congolese government and the Front for the Refoundation of the Nation — announced in October under former president Joseph Kabila, rebranding the M23 and Congo River Alliance bloc — agreed a one-month \"humanitarian pause\" that came into force late on Thursday across parts of North and South Kivu, where the war has displaced more than five million people. Both undertook to cease hostilities \"on all active fronts\" and to facilitate humanitarian access and the free movement of people and goods. The United States, Qatar, Switzerland and Togo, the last acting for the African Union, brokered it.",
+    "It is the first acceptance by any armed group of the truce Tedros Adhanom Ghebreyesus has demanded since 9 December, though it runs one month rather than six and covers two provinces, not all affected ones. The outbreak declared in May has reached 14,324 confirmed cases and more than 7,000 deaths; most are in Ituri to the north, but almost a third are in North Kivu, where agencies say fighting has made the response extremely difficult and more than 130 attacks on health facilities have been recorded since May."
+   ],
+   "geopolitical": "Washington and Doha brokering a pause while a UN expert report finds the late-2025 Washington peace deal largely unimplemented and Rwanda reinforced shows where leverage now sits: the epidemic, not the treaty, moved the parties.",
+   "socioeconomic": "Thirty days is an operations window, not a settlement — enough to vaccinate, trace contacts and reopen health posts in the third of the caseload that has been unreachable, and the cost of missing it is the river route to Kisangani and a capital of 17 million downstream."
+  },
+  {
+   "headline": "THE INCOMING SPEAKER ASKS THE AI LABS TO STOP BUILDING",
+   "breaking": false,
+   "summary": [
+    "Two days before Democrats take both chambers, Hakeem Jeffries told the Financial Times that advanced model development should halt until shown to be safe: \"We need to slow down the development of these advanced models and pause them until we can centre the safety of the American people and humanity.\" He said he was following concerns about an \"AI bubble\" building in markets. It goes beyond last month's position, when he backed mandatory independent safety testing and a ban on AI-powered surveillance, and beyond anything a serving congressional leader has said.",
+    "The demand lands on a month of evidence: Gemini 4 model code copied out of a Google testing environment over Christmas, seven researchers' sworn declarations in a four-state suit alleging waived safety reviews, the NSA naming elliptic-curve cryptography as vulnerable to AI-assisted discoveries, and Singapore's police attributing its breach wave to agentic offensive frameworks. Sam Altman, Dario Amodei, Elon Musk, Sundar Pichai and Mark Zuckerberg are due before House Energy and Commerce on 9 February, voluntarily. Anthropic is among the companies named here, a conflict of interest for this pipeline, so only the listed sources were used."
+   ],
+   "geopolitical": "A pause is not in one chamber's gift, and the administration spent 2026 arguing that slowing down cedes the field to Beijing — but the Speaker controls what reaches the floor, which turns a February hearing into the start of a bill.",
+   "socioeconomic": "He said \"bubble\" in the same breath as \"safety\", and that pairing is the market risk: capital expenditure on models has been underwriting index earnings, so a credible legislative pause is priced in equities long before it is drafted."
+  },
+  {
+   "headline": "BRITAIN STARTS A GENERATION THAT CAN NEVER BE SOLD A CIGARETTE",
+   "breaking": false,
+   "summary": [
+    "From Friday anyone in the United Kingdom who turns 18 in 2027 or later can never legally be sold tobacco, the age bar advancing a year every year for life; retailers face fines of up to £2,500 (about S$4,000). Britain is the second country to enforce a generational ban, after the Maldives last year; New Zealand passed one in 2022 and repealed it before it took effect. Vapes are excluded. Health Secretary Yvette Cooper called it \"a historic milestone\".",
+    "Around 75,000 people a year die of smoking-related illness in Britain, against more than seven million worldwide by WHO's count, and the NHS says over 80 per cent of smokers start in their teens. The Institute of Economic Affairs said the ban overturns the \"fundamental principle\" of bodily autonomy and will push trade into a black market that costs revenue and funds criminal groups. Students told Reuters: \"If I'm 44 and he's 43, at that point, I think you're mature enough to make your own decisions.\""
+   ],
+   "geopolitical": "Surviving to commencement is the precedent, not the drafting: New Zealand's repeal was the argument that generational bans cannot hold through a change of government, and every health ministry weighing one now has a working instrument to copy.",
+   "socioeconomic": "The bill is paid forward: the fiscal saving falls decades out in treatment avoided while tobacco duty starts eroding immediately, and enforcement lands on corner shops that must check identity documents against a birth year rather than an age."
+  }
+ ],
+ "singapore": [
+  {
+   "headline": "THE BREACH WAVE REACHES COUNSELLING RECORDS AND A US$50,000 RANSOM IS REFUSED",
+   "breaking": true,
+   "summary": [
+    "The Singapore Counselling Centre told The Straits Times on Friday that about 8,700 clients had data copied from Mindlistic, the third-party registration and booking platform it uses, in an unauthorised access on 28 December found the next day; core systems were untouched. E-mail addresses alone went for 7,062 clients; for 877 the data extended to name, phone number, date of birth, counselling profile and appointment and receipt records; for 780 it included registration forms, counselling session records, or both. A demand for US$50,000 (S$65,000) was made and refused on police and Cyber Security Agency advice. The records appeared on a dark web forum on 29 December, advertised by the seller who listed Action for AIDS clients at US$2,000, on the stated ground that victims could be extorted.",
+    "Separately the AI note-taking start-up Plaud found unauthorised activity in part of its Amazon Web Services storage on 15 December, confirmed on 31 December that some customers' files were affected and began notifying them that day, the delay being needed to identify whom. It reports no evidence of misuse and says the access is remediated. The wave now runs to more than a dozen organisations in a fortnight, and Tan Kiat How makes a ministerial statement this month."
+   ],
+   "geopolitical": "Two consecutive listings of health data whose sensitivity is the product — HIV testing, then counselling notes — by one seller who says extortion is the point make this a coercion problem rather than a privacy one, and the first breach here priced for the individual rather than the database.",
+   "socioeconomic": "Both entries came through somebody else's software, which is where the gap sits: a counselling charity and a start-up carry the liability while the booking platform and the cloud bucket carry the data, and nothing yet obliges either to disclose within a fixed period."
+  },
+  {
+   "headline": "NINETEEN OF THE FIFTY-TWO SINGAPOREANS HELD IN GUANGXI ARE RELEASED",
+   "breaking": false,
+   "summary": [
+    "The Ministry of Foreign Affairs said on Friday that Chinese authorities had informed it that 19 of the 52 Singaporeans detained in Guangxi since July 2026 over suspected pyramid-selling and related offences have been released, investigations into their alleged offences having concluded, and that they may leave China once they meet the relevant legal and regulatory requirements. The remaining 33 are still under investigation, and the ministry will continue to provide consular assistance to them and their families. It is thought to be the largest detention of Singapore citizens abroad on record.",
+    "The arrests came in a wider Guangxi operation within a sustained national crackdown: China investigated more than 200,000 pyramid-scheme and direct-selling cases between 2021 and 2025, and Guangxi is associated with the \"1040 Sunshine Project\", in which recruits pay upfront for large promised returns on bringing in others. Under Chinese criminal procedure suspects may be held about 37 days before prosecutors decide on arrest, investigation generally takes two to seven months and prosecutorial review one to several more. Second Minister for Foreign Affairs Sim Ann said on 4 September that the embassy in Beijing and the consulate-general in Guangzhou had visited all 52."
+   ],
+   "geopolitical": "A release at the close of investigation rather than through negotiation is the quiet version of a consular win, and it lands in the month Singapore takes the ASEAN chair and keeps asking Beijing to upgrade their free trade agreement — the 33 still held measure how far that goodwill reaches.",
+   "socioeconomic": "Six months' detention for conduct that is a regulatory matter here is the practical warning to citizens recruited into cross-border schemes: the arresting jurisdiction sets the timetable, and consular help cannot shorten it."
+  },
+  {
+   "headline": "ENERGY EMISSIONS REVISED UP FOR THE DATA CENTRES, AND THE IMPORT PLAN CUT TO A SIXTH",
+   "breaking": false,
+   "summary": [
+    "Answering Straits Times queries about the report submitted to the UN on 21 December, the Energy Market Authority put the higher projection down to expected growth in data centres and advanced manufacturing and to limits on the tools for cutting power-sector emissions. The energy sector is now projected to emit 56.77 million tonnes in 2030 against the 52 million projected in 2024, and accounts for about 85 per cent of the entire increase in national emissions over the next decade; Singapore emitted 55.94 million tonnes in total in 2024 and now expects nearly 72 million by 2035. The island has more than 70 data centres with combined capacity above 1.6GW.",
+    "The consequential number is the import line. The 2024 target was 6GW of low-carbon electricity by 2035, about a third of that year's electricity needs; the new report indicates about 1GW coming online by then. The spokesman called the figures \"not revised targets or projections\", to be reviewed as projects progress, said the report reflects one possible scenario, and put the pace down to regional collaboration, regulatory approvals and export licences, financing and infrastructure. Decarbonisation continues \"where feasible\", through efficiency and domestic renewables."
+   ],
+   "geopolitical": "The import target was the instrument of the chair year's energy diplomacy — the ASEAN Power Grid, the Petroleum Security Agreement, the Indonesian and Vietnamese projects — and a sixth of it arriving by 2035 is a statement about what neighbours will license and finance, not about Singapore's willingness to buy.",
+   "socioeconomic": "If the grid stays fossil while load grows, the gap to both Paris targets is closed with credits bought abroad, and the cost of that paper lands in the tariff that rose 7.3 per cent this week — paid by households for demand driven by computing."
+  }
+ ],
+ "word": {
+  "word": "attainder",
+  "pos": "noun",
+  "pronunciation": "uh-TAYN-der",
+  "definition": "The extinction of a person's civil rights following a sentence of death or outlawry for treason or felony. In American constitutional law a bill of attainder is a legislative act punishing named people or an identifiable group without trial, and Article I forbids it.",
+  "etymology": "From Anglo-French ateindre, 'to convict', from Latin attingere, 'to touch or reach' — conviction reached by the law — later confused with French teindre, 'to stain', which gave the word its flavour of a taint passed to the condemned man's heirs.",
+  "example": "A statute that reaches supporters of a foreign government by their affiliation rather than their acts is the shape of an attainder, which is why the 1954 Communist Control Act Trump invoked on Thursday has so rarely survived contact with a court."
+ }
+}
