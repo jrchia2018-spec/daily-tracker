@@ -70,6 +70,11 @@
 // wrong too. The 20 Feb checkpoint judges the goal instead. Push sits on
 // Friday, the owner's rule until February. The backDec2026 migration in
 // store.js moves the planner's runs to match.
+// 1 Jan 2027: 4–24 Jan is no longer off. The owner can run 2–3 easy runs in
+// each of those weeks, so each asks for two (11, 12 and 13 km, the second run
+// stepping 6 → 7 → 8 towards 25 Jan's 10 km long run) and the note allows a
+// third. They aren't put in the planner: the free days aren't known ahead, so
+// they wait under "Not in your planner yet". Text only, no migration.
 //
 // The owner's, plus any friend who switches on a copy. A friend can instead
 // load a plan of their own from a file: that lives only on their phone (see
@@ -143,7 +148,7 @@ const drop = s => ({ ...s, dropped: true });
 
 const PEAK_FOOD = 'Biggest training weeks: don\'t cut food. Extra carbs around Tuesday and Saturday.';
 const TT_NOTE = 'Early, before the heat; a flat route or the treadmill at 1%. Put the time and average HR in the run notes: the paces get reset from them.';
-const JAN = 'Off 4–24 Jan. If you can run at all, two 30-min easy runs a week — it decides how steep February is. Never restart on 25 Jan at December volume.';
+const JAN = 'Two easy runs are the target, on whichever days you\'re free. A third (4–5 km easy) only if your legs are fresh. Go by heart rate, not pace: under about 150, a pace you could chat at, and slower than usual is right in the heat. Worn out or short of sleep from training? Shorten it or skip it, and don\'t make it up. No hard running until February.';
 
 // One entry per Monday. Distances on Tuesdays include a 2 km warm-up and
 // 1–2 km cool-down.
@@ -167,9 +172,9 @@ const HM_WEEKS = [
     sessions: [push(), tue('5 km easy — only after a full day without symptoms; otherwise rest', 'run-easy'), lower(2), thu('6 km easy'), sat('12 km easy — practise a gel')].map(drop) },
   { mon: '2026-12-28', phase: 'Comeback', note: 'First week back after nine days sick, so everything is easy and there\'s no 10k trial. Monday\'s run is a test: if anything has moved to your chest, you\'re feverish, or it feels much harder than it should, stop and rest. Every run after it depends on the one before feeling normal. Strides on Thursday only if you feel completely normal (add them with + Strides). Long run heavy? Cut it to 8 km.',
     sessions: [S(0, 'am', 'run-easy', '5 km easy — first run back, at a pace you could chat at'), drop(tue(`10k TIME TRIAL: 2 km easy + 4 strides, then 10 km at even effort, 1 km easy — 13 km. ${TT_NOTE}`)), S(2, 'night', 'pull', `${lower(2).text}. Light weights: first gym session back`), thu('6 km easy'), S(4, 'night', 'push', 'Push — keep it light'), sat('10 km easy')] },
-  { mon: '2027-01-04', phase: 'Off', sessions: [], note: JAN },
-  { mon: '2027-01-11', phase: 'Off', sessions: [], note: JAN },
-  { mon: '2027-01-18', phase: 'Off', sessions: [], note: JAN },
+  { mon: '2027-01-04', phase: 'Easy runs only', note: JAN, sessions: [tue('5 km easy (about 35 min)', 'run-easy'), fri('6 km easy (about 45 min)')] },
+  { mon: '2027-01-11', phase: 'Easy runs only', note: JAN, sessions: [tue('5 km easy (about 35 min)', 'run-easy'), fri('7 km easy (about 50 min)')] },
+  { mon: '2027-01-18', phase: 'Easy runs only', note: JAN, sessions: [tue('5 km easy (about 35 min)', 'run-easy'), fri('8 km easy (about 1 hour)')] },
   { mon: '2027-01-25', phase: 'Rebuild', sessions: [push(), tue('5 km easy', 'run-easy'), lower(3), thu('6 km easy + strides'), sat('10 km easy')] },
   { mon: '2027-02-01', phase: 'Rebuild', sessions: [push(), tue('6×400m @ 4:25, 90 s rest — 6 km'), lower(3), thu('6 km easy'), fri('3 km easy'), sat('12 km easy')] },
   { mon: '2027-02-08', phase: 'Specific', note: PEAK_FOOD, sessions: [push(), tue('3×2 km @ 5:00, 90 s jog — 9 km'), lower(3), thu('7 km easy'), fri('4 km easy'), sat('14 km — practise a gel')] },

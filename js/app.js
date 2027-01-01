@@ -1799,7 +1799,7 @@ function renderPlan() {
 
     ${hm && !target.gym && !target.run ? `<p class="small muted" style="margin:12px 0 0">Off week in the race plan — nothing to hit.</p>` : `
     <div class="row between" style="margin-top:12px">
-      <span class="small ${counts.gym === target.gym ? '' : 'muted'}">🏋️ <b style="color:${counts.gym === target.gym ? 'var(--green)' : 'var(--text)'}">${counts.gym}</b>/${target.gym} gym</span>
+      <span class="small ${counts.gym === target.gym ? '' : 'muted'} ${target.gym || counts.gym ? '' : 'hidden'}">🏋️ <b style="color:${counts.gym === target.gym ? 'var(--green)' : 'var(--text)'}">${counts.gym}</b>/${target.gym} gym</span>
       <span class="small ${counts.run === target.run ? '' : 'muted'}">🏃 <b style="color:${counts.run === target.run ? 'var(--green)' : 'var(--text)'}">${counts.run}</b>/${target.run} runs</span>
     </div>${hm ? hmKmLine(hm, week, today) : ''}`}
     ${warnings.length ? `<div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--line)">
@@ -1892,7 +1892,7 @@ function hmOfferCard() {
   <div class="card">
     <h2 style="margin:0 0 6px">🏁 Half marathon plan available</h2>
     <p class="small" style="margin:0 0 8px">A 23-week plan for a half marathon on <b>Sun 21 Mar 2027</b>, aiming for sub-1:50. Switching it on fills your planner from today, writes out each session, and adds the race paces and a treadmill chart.</p>
-    <p class="small muted" style="margin:0 0 12px">It's a copy of the app owner's plan: the paces come from their fitness, and the three weeks off (4–24 Jan) from their schedule — adjust if those don't fit you.</p>
+    <p class="small muted" style="margin:0 0 12px">It's a copy of the app owner's plan: the paces come from their fitness, and the three light weeks (4–24 Jan) from their schedule — adjust if those don't fit you.</p>
     <button class="btn primary block" id="hm-start">Use this plan</button>
     ${planFileButton}
   </div>`;
