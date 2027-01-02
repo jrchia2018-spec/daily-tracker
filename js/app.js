@@ -478,22 +478,7 @@ function renderHome() {
     render();
   });
   view.querySelector('#home-news').addEventListener('click', () => { tab = 'news'; render(); });
-  loadLatestReport()
-    .then(rep => {
-      const badge = view.querySelector('#home-news-badge');
-      const line = view.querySelector('#home-news-line');
-      if (!badge || !line) return;
-      const isToday = rep.date === dateKey();
-      badge.textContent = isToday ? 'Today' : fmtDate(rep.date, { weekday: false });
-      const top = rep.global?.[0]?.headline || rep.singapore?.[0]?.headline || '';
-      line.textContent = top || 'Open the briefing →';
-    })
-    .catch(() => {
-      const badge = view.querySelector('#home-news-badge');
-      const line = view.querySelector('#home-news-line');
-      if (badge) badge.textContent = '—';
-      if (line) line.textContent = 'No briefing in the last 3 days.';
-    });
+  paintHomeNews();
   view.querySelector('#q-meal').addEventListener('click', () => { tab = 'meals'; mealDate = today; render(); });
   view.querySelector('#q-run').addEventListener('click', () => openRunModal()); // not the bare function: it'd receive the click event as a run to edit
   view.querySelector('#q-gym').addEventListener('click', () => { tab = 'train'; trainSub = 'gym'; render(); });
@@ -3577,22 +3562,31 @@ function weightChart() {
 // ---------- news ----------
 
 // Per-date report cache. A published report never changes, so a hit lives
-// for the whole session; a miss (not yet published, or offline) is retried
-// after a minute. Reports are fetched by their own dated file — never a
-// shared "latest" pointer — so a briefing can't render under the wrong day.
+// for the whole session. Reports are fetched by their own dated file — never
+// a shared "latest" pointer — so a briefing can't render under the wrong day.
+//
+// No report comes back as one of two reasons, never mixed up (2 Jan 2027: a
+// weak signal used to read "Not published yet"): 'missing' is the site saying
+// there's no such file, remembered for a minute; 'failed' is any other
+// trouble reaching it, which says nothing about the report and is never
+// remembered.
 const newsReports = new Map();
 let newsSel = null; // date selected in the News tab
+let newsToday = null; // the day newsSel was last checked against
+let newsTimer = 0;
 
-async function loadReport(date) {
+async function loadReport(date, force = false) {
   const hit = newsReports.get(date);
-  if (hit && (hit.rep || Date.now() - hit.at < 60 * 1000)) return hit.rep;
-  let rep = null;
+  if (hit?.rep || (hit && !force && Date.now() - hit.at < 60 * 1000)) return hit;
+  let got = { rep: null, why: 'failed' };
   try {
     const res = await fetch(`news/reports/${date}.json`, { cache: 'no-store' });
-    if (res.ok) rep = await res.json();
-  } catch { /* offline and not in the service-worker cache — treat as missing */ }
-  newsReports.set(date, { rep, at: Date.now() });
-  return rep;
+    if (res.ok) got = { rep: await res.json() };
+    else if (res.status === 404) got = { rep: null, why: 'missing', at: Date.now() };
+  } catch { /* offline, or cut off halfway: 'failed' */ }
+  if (got.why === 'failed') newsReports.delete(date);
+  else newsReports.set(date, got);
+  return got;
 }
 
 function newsDays() {
@@ -3604,13 +3598,32 @@ function newsDays() {
   ];
 }
 
-// Newest of the last three daily reports — for the home-screen card.
-async function loadLatestReport() {
+// Newest of the last three daily reports, on the home-screen card.
+async function paintHomeNews() {
+  let rep = null, failed = false;
   for (const d of newsDays()) {
-    const rep = await loadReport(d.date);
-    if (rep) return rep;
+    const got = await loadReport(d.date);
+    failed ||= got.why === 'failed';
+    if (got.rep) { rep = got.rep; break; }
   }
-  throw new Error('No report in the last 3 days');
+  const badge = view.querySelector('#home-news-badge');
+  const line = view.querySelector('#home-news-line');
+  if (!badge || !line) return;
+  if (!rep) {
+    badge.textContent = '—';
+    line.textContent = failed ? "Couldn't load the news just now. Tap to try again." : 'No briefing in the last 3 days.';
+    return;
+  }
+  badge.textContent = rep.date === dateKey() ? 'Today' : fmtDate(rep.date, { weekday: false });
+  line.textContent = rep.global?.[0]?.headline || rep.singapore?.[0]?.headline || 'Open the briefing →';
+}
+
+// Back in the app, or back online: a news page still waiting for a report
+// looks again by itself, and one left open overnight moves to the new day.
+function newsWake() {
+  if (!state.profile) return;
+  if (tab === 'home') paintHomeNews();
+  else if (tab === 'news' && (newsToday !== dateKey() || !newsReports.get(newsSel)?.rep)) renderNews();
 }
 
 // ---------- skincare ----------
@@ -3857,7 +3870,8 @@ function renderSkincare() {
 
 function renderNews() {
   const days = newsDays();
-  if (!days.some(d => d.date === newsSel)) newsSel = days[0].date;
+  if (newsToday !== days[0].date || !days.some(d => d.date === newsSel)) newsSel = days[0].date;
+  newsToday = days[0].date;
   view.innerHTML = `
   <h1 style="margin-bottom:14px">News</h1>
   <div class="subtabs">
@@ -3874,22 +3888,41 @@ function renderNews() {
   }
   const body = view.querySelector('#news-body');
   const date = newsSel;
-  loadReport(date).then(rep => {
+  // Until the report is in, keep looking while the page is open: soon after
+  // a failed load, every minute for one that isn't out yet.
+  let tries = 0;
+  const show = async force => {
+    clearTimeout(newsTimer);
+    const { rep, why } = await loadReport(date, force);
     if (tab !== 'news' || newsSel !== date || !body.isConnected) return;
-    body.innerHTML = rep ? newsHtml(rep) : missingNewsHtml(date);
-  });
+    if (rep) { body.innerHTML = newsHtml(rep); return; }
+    body.innerHTML = missingNewsHtml(date, why);
+    body.querySelector('#news-retry').addEventListener('click', e => {
+      e.currentTarget.disabled = true;
+      e.currentTarget.textContent = 'Checking…';
+      show(true);
+    });
+    clearTimeout(newsTimer);
+    if (why === 'failed' || date === dateKey()) {
+      newsTimer = setTimeout(() => show(true), why === 'failed' ? [2, 5, 15, 30][tries++] * 1000 || 60000 : 60000);
+    }
+  };
+  show(false);
 }
 
-function missingNewsHtml(date) {
+function missingNewsHtml(date, why) {
   const isToday = date === dateKey();
+  const [icon, title, text] = why === 'failed'
+    ? ['📡', "Couldn't load the briefing", "The phone couldn't reach the news just now, so this doesn't say whether it's out. It keeps trying while this page is open."]
+    : isToday
+      ? ['⏳', 'Not published yet', "Today's briefing usually lands between 7:15 and 7:30am, and this page checks again every minute. If it's well past that, the morning run may have been missed — yesterday's report is one tap away."]
+      : ['📭', 'No briefing this day', `No report was published on ${esc(fmtDate(date))} — that morning's run was missed.`];
   return `
   <div class="card center" style="padding:38px 20px">
-    <div style="font-size:40px;margin-bottom:10px">${isToday ? '⏳' : '📭'}</div>
-    <h2>${isToday ? 'Not published yet' : 'No briefing this day'}</h2>
-    <p class="muted small" style="max-width:300px;margin:6px auto 0">${
-      isToday
-        ? "Today's briefing usually lands around 7:15am. If it's well past that, the morning run may have been missed — yesterday's report is one tap away."
-        : `No report was published on ${esc(fmtDate(date))} — that morning's run was missed.`}</p>
+    <div style="font-size:40px;margin-bottom:10px">${icon}</div>
+    <h2>${title}</h2>
+    <p class="muted small" style="max-width:300px;margin:6px auto 0">${text}</p>
+    <button class="btn small" id="news-retry" style="margin-top:14px">Check again</button>
   </div>`;
 }
 
@@ -3946,4 +3979,9 @@ const startupNote = maybeAutoRecalc();
 render();
 if (startupNote) toast('📈 Targets auto-updated');
 garminPull();
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') garminPull(); });
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState !== 'visible') return;
+  newsWake();
+  garminPull();
+});
+window.addEventListener('online', newsWake);
